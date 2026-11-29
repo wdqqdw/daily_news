@@ -2659,6 +2659,42 @@
         "url:https://doi.org/10.1056/nejmoa2508959"
       ],
       "doi": "10.1056/nejmoa2508959"
+    },
+    {
+      "first_pushed": "2026-11-29",
+      "title": "Can large language models be viewed as a cognitive model of human language? Not yet, regardless of reasoning capability and size",
+      "url": "https://doi.org/10.1016/j.actpsy.2026.107025",
+      "keys": [
+        "doi:10.1016/j.actpsy.2026.107025",
+        "title:canlargelanguagemodelsbeviewedasacognitivemodelofhumanlanguagenotyetregardlessofreasoningcapabilityandsize",
+        "title:llm能否作为人类语言认知模型语法与理解测试给出不同答案",
+        "url:https://doi.org/10.1016/j.actpsy.2026.107025"
+      ],
+      "doi": "10.1016/j.actpsy.2026.107025"
+    },
+    {
+      "first_pushed": "2026-11-29",
+      "title": "LLM-generated messages can persuade humans on policy issues",
+      "url": "https://doi.org/10.1038/s41467-025-61345-5",
+      "keys": [
+        "doi:10.1038/s41467-025-61345-5",
+        "title:llmgeneratedmessagescanpersuadehumansonpolicyissues",
+        "title:三项人类实验检验llm文本如何影响政策态度",
+        "url:https://doi.org/10.1038/s41467-025-61345-5"
+      ],
+      "doi": "10.1038/s41467-025-61345-5"
+    },
+    {
+      "first_pushed": "2026-11-29",
+      "title": "CD19 CAR-T cells for treatment-refractory autoimmune diseases: the phase 1/2 CASTLE basket trial",
+      "url": "https://doi.org/10.1038/s41591-025-04185-6",
+      "keys": [
+        "doi:10.1038/s41591-025-04185-6",
+        "title:castle早期试验探索cart治疗难治性自身免疫病",
+        "title:cd19cartcellsfortreatmentrefractoryautoimmunediseasesthephase12castlebaskettrial",
+        "url:https://doi.org/10.1038/s41591-025-04185-6"
+      ],
+      "doi": "10.1038/s41591-025-04185-6"
     }
   ],
   "news": [
@@ -5761,6 +5797,28 @@
         "title:getstartedwithdaybreakblue",
         "title:openai展示daybreakblue的入门设置流程",
         "url:https://openai.com/business/learn/daybreak-blue-onboarding-demo"
+      ],
+      "company": "OpenAI"
+    },
+    {
+      "first_pushed": "2026-11-29",
+      "title": "Qwen Code · Release v0.29.0",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.0",
+      "keys": [
+        "title:qwencodereleasev0290",
+        "title:qwencodev0290加强任务恢复历史搜索与工作区记忆",
+        "url:https://github.com/QwenLM/qwen-code/releases/tag/v0.29.0"
+      ],
+      "company": "Qwen"
+    },
+    {
+      "first_pushed": "2026-11-29",
+      "title": "The Silent Consensus",
+      "url": "https://openai.com/index/the-silent-consensus",
+      "keys": [
+        "title:openai网站刊文ai发展中的人类制度掌控问题",
+        "title:thesilentconsensus",
+        "url:https://openai.com/index/the-silent-consensus"
       ],
       "company": "OpenAI"
     }

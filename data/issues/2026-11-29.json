@@ -1,0 +1,305 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T09:44:17+08:00",
+  "label": "DAILY EDITION",
+  "papers": [
+    {
+      "type": "journal-article",
+      "title": "Can large language models be viewed as a cognitive model of human language? Not yet, regardless of reasoning capability and size",
+      "doi": "10.1016/j.actpsy.2026.107025",
+      "url": "https://doi.org/10.1016/j.actpsy.2026.107025",
+      "journal": "Acta Psychologica",
+      "publisher": "Elsevier BV",
+      "published": "2026-05-18",
+      "authors": "Hwang",
+      "citations": 0,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1016%2Fj.actpsy.2026.107025",
+      "publication_date_source": "https://research.cuhk.edu.hk/en/publications/can-large-language-models-be-viewed-as-a-cognitive-model-of-human/",
+      "slot": 1,
+      "freshness": "延伸阅读 · 较早发表 · 其他期刊补充",
+      "reason": "题录涉及语言模型与人的认知、行为或神经表征，适合追踪 LLM 对人的理解与建模。",
+      "evidence": "检索时间：2026-11-29；来源：Crossref；引用数 0，距发表 195 天。优先匹配期刊品牌与主题，再考虑新近程度和引用。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。发表日期已按经来源核实的首次在线日期校正。",
+      "summary": "研究比较10个语言模型的4000次回答与94名人类参与者的3760次回答，考察五类涉及省略成分的语法判断和句意解释。模型总体能区分部分正确与错误形式，但在较少见的结构上仍会误判。增大模型规模有助于语法判断，却未改善这组任务中的句意解释；人类对这些差异更敏感。结论限于所测试的模型与语言现象，提示表面语言表现不能直接等同于人类的语言理解机制。",
+      "tag": "认知与行为建模",
+      "ranking_score": 3.0154,
+      "title_zh": "LLM 能否作为人类语言认知模型？语法与理解测试给出不同答案",
+      "summary_source": "https://research.cuhk.edu.hk/en/publications/can-large-language-models-be-viewed-as-a-cognitive-model-of-human/",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "type": "journal-article",
+      "title": "LLM-generated messages can persuade humans on policy issues",
+      "doi": "10.1038/s41467-025-61345-5",
+      "url": "https://doi.org/10.1038/s41467-025-61345-5",
+      "journal": "Nature Communications",
+      "publisher": "Springer Science and Business Media LLC",
+      "published": "2025-07-01",
+      "authors": "Bai et al.",
+      "citations": 95,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1038%2Fs41467-025-61345-5",
+      "slot": 2,
+      "freshness": "延伸阅读 · 较早发表",
+      "reason": "使用人工智能研究人的认知、行为或脑机制，综合主题匹配、引用数与发表时间入选。",
+      "evidence": "检索时间：2026-11-29；来源：Crossref；引用数 95，距发表 516 天。评分依据公开题录、引用总数与发表时间。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。",
+      "summary": "三项预注册随机实验共纳入4829名参与者。相较阅读无关中性文本，阅读 LLM 生成的政策说服文本使参与者的即时支持态度出现小幅变化，效果总体与普通人撰写的文本相当。对模型文本事实性和逻辑性的感知与说服效果相关，但不能据此确认因果中介机制。研究测量的是特定实验中的自报态度，不能直接推断长期信念、真实投票或所有人群的反应。",
+      "tag": "研究人的人工智能工作",
+      "ranking_score": 14.8637,
+      "title_zh": "三项人类实验检验 LLM 文本如何影响政策态度",
+      "summary_source": "https://www.nature.com/articles/s41467-025-61345-5",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "type": "journal-article",
+      "title": "CD19 CAR-T cells for treatment-refractory autoimmune diseases: the phase 1/2 CASTLE basket trial",
+      "doi": "10.1038/s41591-025-04185-6",
+      "url": "https://doi.org/10.1038/s41591-025-04185-6",
+      "journal": "Nature Medicine",
+      "publisher": "Springer Science and Business Media LLC",
+      "published": "2026-01-07",
+      "authors": "Müller et al.",
+      "citations": 117,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1038%2Fs41591-025-04185-6",
+      "slot": 3,
+      "freshness": "延伸阅读 · 较早发表",
+      "reason": "本次跨领域候选中热度评分最高的未读研究：公开记录 117 次引用，约 10.77 次 / 月。",
+      "evidence": "检索时间：2026-11-29；来源：Crossref；引用数 117，距发表 326 天。评分依据公开题录、引用总数与发表时间。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。",
+      "summary": "这项无对照的1/2a期篮式试验纳入24名难治性狼疮、系统性硬化症或炎性肌病患者，接受一次 CD19 CAR-T 细胞输注。24周时22人达到各病种预设疗效终点。研究未观察到三级及以上细胞因子释放综合征或相关神经毒性，但仍发生严重不良事件，包括一例肾损伤。小样本、缺少对照与有限随访意味着结果仅提供初步安全性和疗效证据，不能视为已证实长期治愈。",
+      "tag": "跨学科 / 引用热度",
+      "ranking_score": 12.2483,
+      "title_zh": "CASTLE 早期试验探索 CAR-T 治疗难治性自身免疫病",
+      "summary_source": "https://www.nature.com/articles/s41591-025-04185-6",
+      "summary_method": "人工核对公开原文"
+    }
+  ],
+  "news": [
+    {
+      "company": "Qwen",
+      "kind": "产品更新",
+      "published": "2026-11-28",
+      "title": "Qwen Code · Release v0.29.0",
+      "summary": "通义发布 Qwen Code v0.29.0。官方更新说明列出中断任务在服务故障切换后的恢复能力、归档对话的本地搜索与筛选，以及跨任务工作树保留工作区记忆。网页会话还可管理定时任务，自定义模型接口配置支持自动获取候选模型。这些属于工具功能更新，发布说明未给出统一的性能提升测试结果。",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.0",
+      "source_feed": "https://github.com/QwenLM/qwen-code/releases.atom",
+      "title_zh": "Qwen Code v0.29.0 加强任务恢复、历史搜索与工作区记忆",
+      "summary_source": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.0",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "company": "OpenAI",
+      "kind": "观点文章",
+      "published": "2026-11-18",
+      "title": "The Silent Consensus",
+      "summary": "Dean Ball 在《沉默的共识》中讨论一种可能性：企业和社会逐步将决策交给 AI，即使每次授权都有局部收益，长期也可能削弱人类对经济与制度的实质掌控。文章改写自演讲，提出对未来制度安排的思考，属于作者个人观点；页面明确说明其不一定代表 OpenAI 或其他员工的立场。",
+      "url": "https://openai.com/index/the-silent-consensus",
+      "source_feed": "https://openai.com/news/rss.xml",
+      "title_zh": "OpenAI 网站刊文：AI 发展中的人类制度掌控问题",
+      "summary_source": "https://openai.com/index/the-silent-consensus",
+      "summary_method": "人工核对公开原文"
+    }
+  ],
+  "notices": [
+    "有 1 条新动态缺少可用原文，暂未收录。",
+    "本期有 1 个来源暂时不可用，内容来自其余可用来源。"
+  ],
+  "sources": [
+    {
+      "source": "Human decision models",
+      "ok": true,
+      "items": 123
+    },
+    {
+      "source": "AI cognitive strategies",
+      "ok": true,
+      "items": 65
+    },
+    {
+      "source": "AI personality correlations",
+      "ok": true,
+      "items": 77
+    },
+    {
+      "source": "AI human judgement",
+      "ok": true,
+      "items": 85
+    },
+    {
+      "source": "LLM human modelling",
+      "ok": true,
+      "items": 74
+    },
+    {
+      "source": "Human reasoning models",
+      "ok": true,
+      "items": 81
+    },
+    {
+      "source": "LLM human concepts",
+      "ok": true,
+      "items": 114
+    },
+    {
+      "source": "Human visual representations",
+      "ok": true,
+      "items": 118
+    },
+    {
+      "source": "Human concept formation",
+      "ok": true,
+      "items": 102
+    },
+    {
+      "source": "Human sentence representations",
+      "ok": true,
+      "items": 102
+    },
+    {
+      "source": "Indexed LLM human research",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "source": "LLM social norms",
+      "ok": true,
+      "items": 73
+    },
+    {
+      "source": "LLM belief modelling",
+      "ok": true,
+      "items": 101
+    },
+    {
+      "source": "LLM social experiments",
+      "ok": true,
+      "items": 71
+    },
+    {
+      "source": "AI human empathy",
+      "ok": true,
+      "items": 72
+    },
+    {
+      "source": "LLM human memory",
+      "ok": true,
+      "items": 101
+    },
+    {
+      "source": "Indexed AI human research",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "source": "LLM cognition",
+      "ok": true,
+      "items": 83
+    },
+    {
+      "source": "Human interaction",
+      "ok": true,
+      "items": 70
+    },
+    {
+      "source": "AI human behaviour",
+      "ok": true,
+      "items": 75
+    },
+    {
+      "source": "LLM brain alignment",
+      "ok": true,
+      "items": 92
+    },
+    {
+      "source": "AI human decisions",
+      "ok": true,
+      "items": 117
+    },
+    {
+      "source": "AI personality prediction",
+      "ok": true,
+      "items": 120
+    },
+    {
+      "source": "LLM personality inference",
+      "ok": true,
+      "items": 53
+    },
+    {
+      "source": "LLM social reaction prediction",
+      "ok": true,
+      "items": 75
+    },
+    {
+      "source": "Human representational alignment",
+      "ok": true,
+      "items": 73
+    },
+    {
+      "source": "Neural models of cognition",
+      "ok": true,
+      "items": 138
+    },
+    {
+      "source": "News OpenAI",
+      "ok": true,
+      "items": 62
+    },
+    {
+      "source": "News Google DeepMind",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "source": "News NVIDIA",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "source": "News Microsoft Research",
+      "ok": true,
+      "items": 4
+    },
+    {
+      "source": "Cross-discipline annual citations",
+      "ok": true,
+      "items": 72
+    },
+    {
+      "source": "Page https://www.anthropic.com/news",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "source": "Page https://deepseek.com/en/news/",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "source": "Cross-discipline recent citations",
+      "ok": true,
+      "items": 11
+    },
+    {
+      "source": "News Qwen",
+      "ok": true,
+      "items": 3
+    },
+    {
+      "source": "Page https://api-docs.deepseek.com/news/",
+      "ok": false,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "AI human cognition impact",
+      "ok": true,
+      "items": 73
+    },
+    {
+      "source": "Verified full-text methods",
+      "ok": true,
+      "items": 2
+    }
+  ],
+  "candidate_count": 1979
+}
