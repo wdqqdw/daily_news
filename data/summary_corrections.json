@@ -2256,5 +2256,32 @@
     "summary": "OpenAI 发布 Daybreak Blue 的产品演示，带用户了解初次使用时的设置与上手过程。公开页面将内容定位为入门流程展示，未给出性能评测、技术架构或量化效果数据。该条作为公司产品动态收录。",
     "summary_source": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
     "kind": "产品演示"
+  },
+  "doi:10.1016/j.actpsy.2026.107025": {
+    "title_zh": "LLM 能否作为人类语言认知模型？语法与理解测试给出不同答案",
+    "summary": "研究比较10个语言模型的4000次回答与94名人类参与者的3760次回答，考察五类涉及省略成分的语法判断和句意解释。模型总体能区分部分正确与错误形式，但在较少见的结构上仍会误判。增大模型规模有助于语法判断，却未改善这组任务中的句意解释；人类对这些差异更敏感。结论限于所测试的模型与语言现象，提示表面语言表现不能直接等同于人类的语言理解机制。",
+    "summary_source": "https://research.cuhk.edu.hk/en/publications/can-large-language-models-be-viewed-as-a-cognitive-model-of-human/"
+  },
+  "doi:10.1038/s41467-025-61345-5": {
+    "title_zh": "三项人类实验检验 LLM 文本如何影响政策态度",
+    "summary": "三项预注册随机实验共纳入4829名参与者。相较阅读无关中性文本，阅读 LLM 生成的政策说服文本使参与者的即时支持态度出现小幅变化，效果总体与普通人撰写的文本相当。对模型文本事实性和逻辑性的感知与说服效果相关，但不能据此确认因果中介机制。研究测量的是特定实验中的自报态度，不能直接推断长期信念、真实投票或所有人群的反应。",
+    "summary_source": "https://www.nature.com/articles/s41467-025-61345-5"
+  },
+  "doi:10.1038/s41591-025-04185-6": {
+    "title_zh": "CASTLE 早期试验探索 CAR-T 治疗难治性自身免疫病",
+    "summary": "这项无对照的1/2a期篮式试验纳入24名难治性狼疮、系统性硬化症或炎性肌病患者，接受一次 CD19 CAR-T 细胞输注。24周时22人达到各病种预设疗效终点。研究未观察到三级及以上细胞因子释放综合征或相关神经毒性，但仍发生严重不良事件，包括一例肾损伤。小样本、缺少对照与有限随访意味着结果仅提供初步安全性和疗效证据，不能视为已证实长期治愈。",
+    "summary_source": "https://www.nature.com/articles/s41591-025-04185-6"
+  },
+  "url:https://github.com/QwenLM/qwen-code/releases/tag/v0.29.0": {
+    "title_zh": "Qwen Code v0.29.0 加强任务恢复、历史搜索与工作区记忆",
+    "summary": "通义发布 Qwen Code v0.29.0。官方更新说明列出中断任务在服务故障切换后的恢复能力、归档对话的本地搜索与筛选，以及跨任务工作树保留工作区记忆。网页会话还可管理定时任务，自定义模型接口配置支持自动获取候选模型。这些属于工具功能更新，发布说明未给出统一的性能提升测试结果。",
+    "summary_source": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.0",
+    "kind": "产品更新"
+  },
+  "url:https://openai.com/index/the-silent-consensus": {
+    "title_zh": "OpenAI 网站刊文：AI 发展中的人类制度掌控问题",
+    "summary": "Dean Ball 在《沉默的共识》中讨论一种可能性：企业和社会逐步将决策交给 AI，即使每次授权都有局部收益，长期也可能削弱人类对经济与制度的实质掌控。文章改写自演讲，提出对未来制度安排的思考，属于作者个人观点；页面明确说明其不一定代表 OpenAI 或其他员工的立场。",
+    "summary_source": "https://openai.com/index/the-silent-consensus",
+    "kind": "观点文章"
   }
 }

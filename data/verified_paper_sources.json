@@ -688,5 +688,21 @@
     "checked_on": "2026-11-28",
     "discover": true,
     "notes": "A preregistered experiment includes 410 human participants after exclusions. Participants rate mental state attributions to an LLM, then complete a decision-making task with general knowledge questions and the opportunity to revise answers based on ChatGPT advice. Bayesian analyses find strong evidence against a positive correlation of consciousness attribution with advice-taking. Experience-related attributions are negatively associated with advice acceptance, while intelligence attributions are strongly positively associated. These associations concern human beliefs and trust behavior, not whether an LLM actually has consciousness, and do not establish causal effects of attributions. Communications Psychology identifies this as an original Article published on 25 May 2025."
+  },
+  "10.1016/j.actpsy.2026.107025": {
+    "doi": "10.1016/j.actpsy.2026.107025",
+    "title": "Can large language models be viewed as a cognitive model of human language? Not yet, regardless of reasoning capability and size",
+    "source": "https://research.cuhk.edu.hk/en/publications/can-large-language-models-be-viewed-as-a-cognitive-model-of-human/",
+    "notes": "This original research compares 10 large language models (4000 responses) with 94 human participants (3760 responses) on grammaticality judgments and sentence interpretations. Five linguistic phenomena involving missing material test models of human language cognition. LLMs show overall sensitivity but struggle with infrequent constructions such as gapping and sluicing, accepting impossible interpretations and rejecting some grammatical sentences. Larger model size helps grammaticality judgments, but size and reasoning capability do not improve interpretation performance in this evaluation. Humans show clearer sensitivity to these distinctions. Results concern the tested models and linguistic tasks, not every aspect of language competence. The author institution and Europe PMC identify first online publication on 18 May 2026.",
+    "checked_on": "2026-11-29",
+    "discover": true
+  },
+  "10.1038/s41467-025-61345-5": {
+    "doi": "10.1038/s41467-025-61345-5",
+    "title": "LLM-generated messages can persuade humans on policy issues",
+    "source": "https://www.nature.com/articles/s41467-025-61345-5",
+    "notes": "Three preregistered randomized experiments with 4829 human participants test whether LLM-generated persuasive messages change human political attitudes. Participants read messages supporting policies or unrelated neutral control messages. LLM messages produce small immediate shifts in policy support relative to control and comparable effects to lay human-written messages. Perceived reliance on facts and reasoning is associated with LLM message persuasion, whereas perceived uniqueness relates to human message persuasion. The experiments measure reported attitudes, not votes or durable real-world political behavior; perceived mechanisms do not themselves establish causal mediation. Nature Communications identifies this as an original Article published on 1 July 2025.",
+    "checked_on": "2026-11-29",
+    "discover": true
   }
 }

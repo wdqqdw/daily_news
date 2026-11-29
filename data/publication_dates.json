@@ -130,5 +130,10 @@
     "published": "2026-01-21",
     "source": "https://www.nejm.org/doi/10.1056/NEJMoa2508959",
     "reason": "Publisher history identifies first online publication on 21 January 2026, one day before the issue date supplied by Crossref."
+  },
+  "10.1016/j.actpsy.2026.107025": {
+    "published": "2026-05-18",
+    "source": "https://research.cuhk.edu.hk/en/publications/can-large-language-models-be-viewed-as-a-cognitive-model-of-human/",
+    "reason": "The author institution records an early online date of 18 May 2026, also confirmed by Europe PMC. Crossref supplies only the July 2026 issue month; no day is inferred from that month."
   }
 }
