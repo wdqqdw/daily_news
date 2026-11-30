@@ -1,0 +1,307 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T10:08:18+08:00",
+  "label": "DAILY EDITION",
+  "papers": [
+    {
+      "type": "journal-article",
+      "title": "FIA-LLM: feedback conditioned learning state estimation with large language models",
+      "doi": "10.1038/s41598-026-74388-5",
+      "url": "https://doi.org/10.1038/s41598-026-74388-5",
+      "journal": "Scientific Reports",
+      "publisher": "Springer Science and Business Media LLC",
+      "published": "2026-11-06",
+      "authors": "Jin et al.",
+      "citations": 0,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1038%2Fs41598-026-74388-5",
+      "slot": 1,
+      "freshness": "近期研究 · 其他期刊补充",
+      "reason": "题录涉及语言模型与人的认知、行为或神经表征，适合追踪 LLM 对人的理解与建模。",
+      "evidence": "检索时间：2026-11-30；来源：Crossref；引用数 0，距发表 24 天。优先匹配期刊品牌与主题，再考虑新近程度和引用。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。",
+      "summary": "研究使用 EdNet-KT1 与 ASSISTments-2017 的真实学生交互记录，将行为历史和反馈线索输入冻结的 Qwen2.5-7B，联合预测学习状态代理指标及后续作答表现。系统结合2000条教师标注与模型伪标签，在保留的专家标注测试集上，相较最强基线的宏平均均方根误差降低8.6%，AUC提高1.2个百分点。反馈部分来自合成文本，目标也是专家评分的代理指标，不能据此认定模型测得真实心理动机或已改善实际学习效果。",
+      "tag": "认知与行为建模",
+      "ranking_score": 2.6255,
+      "title_zh": "FIA-LLM 用学习记录与反馈线索估计学生学习状态",
+      "summary_source": "https://www.nature.com/articles/s41598-026-74388-5",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "type": "journal-article",
+      "title": "Biased AI writing assistants shift users’ attitudes on societal issues",
+      "doi": "10.1126/sciadv.adw5578",
+      "url": "https://doi.org/10.1126/sciadv.adw5578",
+      "journal": "Science Advances",
+      "publisher": "American Association for the Advancement of Science (AAAS)",
+      "published": "2026-03-11",
+      "authors": "Williams-Ceci et al.",
+      "citations": 32,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1126%2Fsciadv.adw5578",
+      "publication_date_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12978215/",
+      "slot": 2,
+      "freshness": "延伸阅读 · 较早发表",
+      "reason": "使用人工智能研究人的认知、行为或脑机制，综合主题匹配、引用数与发表时间入选。",
+      "evidence": "检索时间：2026-11-30；来源：Crossref；引用数 32，距发表 264 天。评分依据公开题录、引用总数与发表时间。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。发表日期已按经来源核实的首次在线日期校正。",
+      "summary": "两项预注册随机实验共纳入2582名参与者，比较使用带有立场偏向的 LLM 自动补全文本与不接受建议时的写作表现。使用建议后，参与者对相关社会议题的即时自报态度出现小幅同向变化，许多人没有察觉偏向及其影响。实验中的事前提醒和事后说明未显著减小这一变化，但这不证明所有提醒都无效。结果限于所测任务与即时问卷，不能直接推断长期信念或真实政治行为。",
+      "tag": "研究人的人工智能工作",
+      "ranking_score": 11.1816,
+      "title_zh": "带有立场偏向的 AI 写作建议会改变用户的即时态度",
+      "summary_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12978215/",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "type": "journal-article",
+      "title": "EgoPlan-Bench: Benchmarking Multimodal Large Language Models for Human-Level Planning",
+      "doi": "10.1007/s11263-025-02676-0",
+      "url": "https://doi.org/10.1007/s11263-025-02676-0",
+      "journal": "International Journal of Computer Vision",
+      "publisher": "Springer Science and Business Media LLC",
+      "published": "2026-02-12",
+      "authors": "Chen et al.",
+      "citations": 13,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1007%2Fs11263-025-02676-0",
+      "publication_types": [],
+      "slot": 3,
+      "freshness": "延伸阅读 · 较早发表",
+      "reason": "本次跨领域候选中热度评分最高的未读研究：公开记录 13 次引用，约 1.34 次 / 月。",
+      "evidence": "检索时间：2026-11-30；来源：Crossref；引用数 13，距发表 291 天。评分依据公开题录、引用总数与发表时间。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。",
+      "summary": "研究引入了EgoPlan-Bench，这是一个全面的基准测试，用于从第一人称视角评估多模态大语言模型在现实场景中的规划能力。研究发现，当前的多模态大语言模型在实现人类级任务规划方面仍面临重大挑战。",
+      "tag": "跨学科 / 引用热度",
+      "ranking_score": 5.2891,
+      "title_zh": "EgoPlan-Bench：评估多模态大语言模型的人类级规划能力",
+      "summary_method": "AI 根据公开摘要整理",
+      "summary_source": "https://api.crossref.org/works/10.1007%2Fs11263-025-02676-0",
+      "summary_model": "Qwen/Qwen2.5-7B-Instruct-GGUF"
+    }
+  ],
+  "news": [
+    {
+      "company": "Qwen",
+      "kind": "产品更新",
+      "published": "2026-11-29",
+      "title": "Qwen Code · Release v0.29.1",
+      "summary": "通义发布 Qwen Code v0.29.1，为代码合并请求的自动修复加入一键操作、多轮审查和本地验证，并扩展基于微型虚拟机的验证流程。多个会话可以复用共享工作区，用户也可配置工作树目录。移动端新增更易触控的侧边栏操作、命令菜单及输入历史浏览。以上为官方发布说明列出的功能变更，未附统一性能对比结果。",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.1",
+      "source_feed": "https://github.com/QwenLM/qwen-code/releases.atom",
+      "title_zh": "Qwen Code v0.29.1 改进代码审查自动修复与移动端操作",
+      "summary_source": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.1",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "company": "OpenAI",
+      "kind": "企业应用案例",
+      "published": "2026-11-18",
+      "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
+      "summary": "OpenAI 发布住友生命的客户案例：规划团队用 ChatGPT Enterprise 整理保险业资料并准备管理层提案，投资团队用它辅助起草风险分析代码。高管率先试用及内部倡导推动了员工采用。案例称每周使用率超过80%；文中投资回报估算基于员工自报节省的时间，属于企业案例披露，不能当作独立实验验证的效率提升。",
+      "url": "https://openai.com/business/customer-stories/sumitomo-life",
+      "source_feed": "https://openai.com/news/rss.xml",
+      "title_zh": "住友生命分享 ChatGPT Enterprise 在研究、提案和代码起草中的应用",
+      "summary_source": "https://openai.com/business/customer-stories/sumitomo-life",
+      "summary_method": "人工核对公开原文"
+    }
+  ],
+  "notices": [
+    "有 1 条新动态缺少可用原文，暂未收录。",
+    "本期有 1 个来源暂时不可用，内容来自其余可用来源。"
+  ],
+  "sources": [
+    {
+      "source": "Human decision models",
+      "ok": true,
+      "items": 123
+    },
+    {
+      "source": "AI cognitive strategies",
+      "ok": true,
+      "items": 65
+    },
+    {
+      "source": "AI human judgement",
+      "ok": true,
+      "items": 85
+    },
+    {
+      "source": "AI personality correlations",
+      "ok": true,
+      "items": 76
+    },
+    {
+      "source": "LLM human modelling",
+      "ok": true,
+      "items": 75
+    },
+    {
+      "source": "Human reasoning models",
+      "ok": true,
+      "items": 81
+    },
+    {
+      "source": "LLM human memory",
+      "ok": true,
+      "items": 101
+    },
+    {
+      "source": "Human visual representations",
+      "ok": true,
+      "items": 118
+    },
+    {
+      "source": "Human concept formation",
+      "ok": true,
+      "items": 102
+    },
+    {
+      "source": "Human sentence representations",
+      "ok": true,
+      "items": 102
+    },
+    {
+      "source": "LLM social norms",
+      "ok": true,
+      "items": 73
+    },
+    {
+      "source": "LLM belief modelling",
+      "ok": true,
+      "items": 100
+    },
+    {
+      "source": "LLM social experiments",
+      "ok": true,
+      "items": 71
+    },
+    {
+      "source": "AI human empathy",
+      "ok": true,
+      "items": 72
+    },
+    {
+      "source": "LLM human concepts",
+      "ok": true,
+      "items": 114
+    },
+    {
+      "source": "LLM cognition",
+      "ok": true,
+      "items": 82
+    },
+    {
+      "source": "Human interaction",
+      "ok": true,
+      "items": 70
+    },
+    {
+      "source": "Indexed AI human research",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "source": "AI human behaviour",
+      "ok": true,
+      "items": 75
+    },
+    {
+      "source": "AI human cognition impact",
+      "ok": true,
+      "items": 73
+    },
+    {
+      "source": "LLM brain alignment",
+      "ok": true,
+      "items": 91
+    },
+    {
+      "source": "AI human decisions",
+      "ok": true,
+      "items": 116
+    },
+    {
+      "source": "LLM personality inference",
+      "ok": true,
+      "items": 53
+    },
+    {
+      "source": "AI personality prediction",
+      "ok": true,
+      "items": 121
+    },
+    {
+      "source": "LLM social reaction prediction",
+      "ok": true,
+      "items": 75
+    },
+    {
+      "source": "Human representational alignment",
+      "ok": true,
+      "items": 75
+    },
+    {
+      "source": "Indexed LLM human research",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "source": "News OpenAI",
+      "ok": true,
+      "items": 62
+    },
+    {
+      "source": "News Google DeepMind",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "source": "News NVIDIA",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "source": "News Microsoft Research",
+      "ok": true,
+      "items": 4
+    },
+    {
+      "source": "News Qwen",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "source": "Page https://www.anthropic.com/news",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "source": "Page https://deepseek.com/en/news/",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "source": "Cross-discipline annual citations",
+      "ok": true,
+      "items": 72
+    },
+    {
+      "source": "Cross-discipline recent citations",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "source": "Page https://api-docs.deepseek.com/news/",
+      "ok": false,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "Neural models of cognition",
+      "ok": true,
+      "items": 136
+    },
+    {
+      "source": "Verified full-text methods",
+      "ok": true,
+      "items": 2
+    }
+  ],
+  "candidate_count": 1972
+}

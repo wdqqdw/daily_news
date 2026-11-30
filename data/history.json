@@ -2695,6 +2695,42 @@
         "url:https://doi.org/10.1038/s41591-025-04185-6"
       ],
       "doi": "10.1038/s41591-025-04185-6"
+    },
+    {
+      "first_pushed": "2026-11-30",
+      "title": "FIA-LLM: feedback conditioned learning state estimation with large language models",
+      "url": "https://doi.org/10.1038/s41598-026-74388-5",
+      "keys": [
+        "doi:10.1038/s41598-026-74388-5",
+        "title:fiallmfeedbackconditionedlearningstateestimationwithlargelanguagemodels",
+        "title:fiallm用学习记录与反馈线索估计学生学习状态",
+        "url:https://doi.org/10.1038/s41598-026-74388-5"
+      ],
+      "doi": "10.1038/s41598-026-74388-5"
+    },
+    {
+      "first_pushed": "2026-11-30",
+      "title": "Biased AI writing assistants shift users’ attitudes on societal issues",
+      "url": "https://doi.org/10.1126/sciadv.adw5578",
+      "keys": [
+        "doi:10.1126/sciadv.adw5578",
+        "title:biasedaiwritingassistantsshiftusersattitudesonsocietalissues",
+        "title:带有立场偏向的ai写作建议会改变用户的即时态度",
+        "url:https://doi.org/10.1126/sciadv.adw5578"
+      ],
+      "doi": "10.1126/sciadv.adw5578"
+    },
+    {
+      "first_pushed": "2026-11-30",
+      "title": "EgoPlan-Bench: Benchmarking Multimodal Large Language Models for Human-Level Planning",
+      "url": "https://doi.org/10.1007/s11263-025-02676-0",
+      "keys": [
+        "doi:10.1007/s11263-025-02676-0",
+        "title:egoplanbenchbenchmarkingmultimodallargelanguagemodelsforhumanlevelplanning",
+        "title:egoplanbench评估多模态大语言模型的人类级规划能力",
+        "url:https://doi.org/10.1007/s11263-025-02676-0"
+      ],
+      "doi": "10.1007/s11263-025-02676-0"
     }
   ],
   "news": [
@@ -5819,6 +5855,28 @@
         "title:openai网站刊文ai发展中的人类制度掌控问题",
         "title:thesilentconsensus",
         "url:https://openai.com/index/the-silent-consensus"
+      ],
+      "company": "OpenAI"
+    },
+    {
+      "first_pushed": "2026-11-30",
+      "title": "Qwen Code · Release v0.29.1",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.1",
+      "keys": [
+        "title:qwencodereleasev0291",
+        "title:qwencodev0291改进代码审查自动修复与移动端操作",
+        "url:https://github.com/QwenLM/qwen-code/releases/tag/v0.29.1"
+      ],
+      "company": "Qwen"
+    },
+    {
+      "first_pushed": "2026-11-30",
+      "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
+      "url": "https://openai.com/business/customer-stories/sumitomo-life",
+      "keys": [
+        "title:howsumitomolifesleadershelpedteamsadoptchatgptenterprise",
+        "title:住友生命分享chatgptenterprise在研究提案和代码起草中的应用",
+        "url:https://openai.com/business/customer-stories/sumitomo-life"
       ],
       "company": "OpenAI"
     }
