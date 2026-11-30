@@ -341,6 +341,14 @@ def relevant(p, slot):
         if LLM_REPORTING_ONLY.search(p.get('abstract','')):return False
         # Require cognition/people in title, LLM signal in title or abstract.
         text = title+' '+p.get('abstract','')[:1200]
+        # Learning-state estimates model people when grounded in observed
+        # student records and human labels, not synthetic learners alone.
+        learning_state = (re.search(r'\blearning.state estimation\b',title,re.I)
+                          and observed_comparison
+                          and re.search(r'\bstudent interaction (?:records|histories)\b',text,re.I)
+                          and re.search(r'\bhuman teacher annotations\b',text,re.I)
+                          and re.search(r'\bheld.out\b',text,re.I))
+        if learning_state and LLM.search(text):return True
         # Questionnaire structure can model human psychopathology. Require
         # empirical human responses rather than model-generated symptom scores.
         psychopathology_structure = (re.search(r'\bstructure of psychopathology\b',title,re.I)
@@ -481,6 +489,15 @@ def relevant(p, slot):
         return bool((COGNITION.search(title) or LANGUAGE_COGNITION.search(title) or human_reactions or human_conversation or human_communication or human_concepts or human_affect or human_imitation or human_language_prediction or empathic_judgement or human_moral_estimation or human_lexical) and (HUMAN_SUBJECT_TITLE.search(title) or empathic_judgement or human_moral_estimation) and (PERSON_TARGET.search(text) or LANGUAGE_COGNITION.search(title) or human_reactions or human_conversation or human_communication or human_concepts or human_affect or human_imitation or human_language_prediction or empathic_judgement or human_moral_estimation or human_lexical) and (MODELLING.search(text) or empathic_judgement or human_moral_estimation or human_lexical) and LLM.search(text))
     if slot == 2:
         text = title + ' ' + p.get('abstract','')[:1400]
+        # Writing-assistant studies can measure human attitude change without
+        # naming humans in the title. Retain real-data and influence gates.
+        writing_attitudes = (re.search(r'\bwriting assistants?\b',title,re.I)
+                             and re.search(r'\battitudes\b',title,re.I)
+                             and observed_comparison
+                             and re.search(r'\bpreregistered\b',text,re.I)
+                             and re.search(r'\brandom(?:ized|ised|ly assigned)\b',text,re.I)
+                             and re.search(r'\bposttask (?:survey|attitudes)\b',text,re.I))
+        if writing_attitudes and LLM.search(text):return p.get('citations',0)>=5
         # Attributing mental states to AI is human social cognition. Require
         # an observed decision task, not a benchmark of model consciousness.
         human_trust = (re.search(r'\bmental state attributions?\b',title,re.I)

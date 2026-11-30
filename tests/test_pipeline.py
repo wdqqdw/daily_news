@@ -29,6 +29,32 @@ def paper(doi,title=None,**extra):
     p.update(extra);return p
 
 class SelectionTests(unittest.TestCase):
+    def test_learning_state_requires_student_records_and_held_out_labels(self):
+        p=paper('10.1/learning-state','Feedback conditioned learning state estimation with large language models',
+                abstract='Human participants supplied student interaction records with human teacher annotations and held-out evaluation.')
+        self.assertTrue(relevant(p,1))
+        self.assertFalse(relevant(dict(p,publication_types=['Review']),1))
+        self.assertFalse(relevant(dict(p,title=p['title'].replace('large language models','statistical rules')),1))
+        for abstract in (p['abstract'].replace('Human participants','Simulated human participants'),
+                         p['abstract'].replace('student interaction records','artificial agent records'),
+                         p['abstract'].replace('human teacher annotations','model-generated labels'),
+                         p['abstract'].replace('held-out','training-set')):
+            self.assertFalse(relevant(dict(p,abstract=abstract),1))
+
+    def test_writing_attitudes_requires_human_experiment_and_influence(self):
+        p=paper('10.1/writing-attitudes','Biased AI writing assistants shift users attitudes on societal issues',citations=5,
+                abstract='Preregistered randomized experiments with human participants use an LLM writing assistant and measure posttask attitudes.')
+        self.assertTrue(relevant(p,2))
+        self.assertFalse(relevant(p,1))
+        self.assertFalse(relevant(dict(p,citations=4),2))
+        self.assertFalse(relevant(dict(p,publication_types=['Review']),2))
+        for abstract in (p['abstract'].replace('human participants','simulated human participants'),
+                         p['abstract'].replace('human participants','artificial agents'),
+                         p['abstract'].replace('randomized','observational'),
+                         p['abstract'].replace('posttask attitudes','model accuracy'),
+                         p['abstract'].replace('LLM','scripted')):
+            self.assertFalse(relevant(dict(p,abstract=abstract),2))
+
     def test_psychopathology_structure_requires_observed_questionnaire_data(self):
         p=paper('10.1/psychopathology','The empirical structure of psychopathology is represented in large language models',
                 abstract='Human participants supplied questionnaire responses. Text embeddings predict empirical item associations.')

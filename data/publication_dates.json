@@ -135,5 +135,10 @@
     "published": "2026-05-18",
     "source": "https://research.cuhk.edu.hk/en/publications/can-large-language-models-be-viewed-as-a-cognitive-model-of-human/",
     "reason": "The author institution records an early online date of 18 May 2026, also confirmed by Europe PMC. Crossref supplies only the July 2026 issue month; no day is inferred from that month."
+  },
+  "10.1126/sciadv.adw5578": {
+    "published": "2026-03-11",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12978215/",
+    "reason": "The publisher full text archived at PMC identifies electronic publication on 11 March 2026; 13 March is the issue collection date supplied by Crossref."
   }
 }

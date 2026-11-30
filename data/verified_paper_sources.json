@@ -704,5 +704,21 @@
     "notes": "Three preregistered randomized experiments with 4829 human participants test whether LLM-generated persuasive messages change human political attitudes. Participants read messages supporting policies or unrelated neutral control messages. LLM messages produce small immediate shifts in policy support relative to control and comparable effects to lay human-written messages. Perceived reliance on facts and reasoning is associated with LLM message persuasion, whereas perceived uniqueness relates to human message persuasion. The experiments measure reported attitudes, not votes or durable real-world political behavior; perceived mechanisms do not themselves establish causal mediation. Nature Communications identifies this as an original Article published on 1 July 2025.",
     "checked_on": "2026-11-29",
     "discover": true
+  },
+  "10.1038/s41598-026-74388-5": {
+    "doi": "10.1038/s41598-026-74388-5",
+    "title": "FIA-LLM: feedback conditioned learning state estimation with large language models",
+    "source": "https://www.nature.com/articles/s41598-026-74388-5",
+    "notes": "FIA-LLM estimates learning-state surrogates from observed human data: student interaction records from human participants in EdNet-KT1 and ASSISTments-2017. It combines 2000 human teacher annotations with LLM pseudo-labels and evaluates against held-out expert labels. Feedback proxies and behavioral histories condition a frozen Qwen2.5-7B backbone that jointly predicts a state surrogate, next-item achievement, an SDT dimension and explanatory text. The authors report an 8.6% reduction in macro-average RMSE and 1.2 percentage-point increase in AUC against the strongest baseline. Feedback is partly synthesized or based on platform hints; the target is an expert-rated surrogate, not a validated measure of psychological motivation. The study does not establish causal effects of feedback or improved real-world learning. Scientific Reports identifies an original Article published on 6 November 2026.",
+    "checked_on": "2026-11-30",
+    "discover": true
+  },
+  "10.1126/sciadv.adw5578": {
+    "doi": "10.1126/sciadv.adw5578",
+    "title": "Biased AI writing assistants shift users’ attitudes on societal issues",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12978215/",
+    "notes": "Two preregistered randomized experiments with 2582 human participants examine LLM writing assistants that provide biased autocomplete suggestions about societal issues. Posttask survey attitudes shift toward the suggested position relative to writing without suggestions, with small effects. Static-text exposure has a smaller effect. Many participants do not recognize the bias or influence. Warning before the task or debriefing after it does not significantly reduce the observed shift in these experiments; this does not prove all warnings ineffective. Outcomes are immediate self-reported attitudes, not lasting beliefs or actual political behavior. The original Science Advances research article was published online on 11 March 2026, before the 13 March collection date.",
+    "checked_on": "2026-11-30",
+    "discover": true
   }
 }

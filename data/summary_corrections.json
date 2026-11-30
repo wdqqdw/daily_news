@@ -2283,5 +2283,32 @@
     "summary": "Dean Ball 在《沉默的共识》中讨论一种可能性：企业和社会逐步将决策交给 AI，即使每次授权都有局部收益，长期也可能削弱人类对经济与制度的实质掌控。文章改写自演讲，提出对未来制度安排的思考，属于作者个人观点；页面明确说明其不一定代表 OpenAI 或其他员工的立场。",
     "summary_source": "https://openai.com/index/the-silent-consensus",
     "kind": "观点文章"
+  },
+  "doi:10.1038/s41598-026-74388-5": {
+    "title_zh": "FIA-LLM 用学习记录与反馈线索估计学生学习状态",
+    "summary": "研究使用 EdNet-KT1 与 ASSISTments-2017 的真实学生交互记录，将行为历史和反馈线索输入冻结的 Qwen2.5-7B，联合预测学习状态代理指标及后续作答表现。系统结合2000条教师标注与模型伪标签，在保留的专家标注测试集上，相较最强基线的宏平均均方根误差降低8.6%，AUC提高1.2个百分点。反馈部分来自合成文本，目标也是专家评分的代理指标，不能据此认定模型测得真实心理动机或已改善实际学习效果。",
+    "summary_source": "https://www.nature.com/articles/s41598-026-74388-5"
+  },
+  "doi:10.1126/sciadv.adw5578": {
+    "title_zh": "带有立场偏向的 AI 写作建议会改变用户的即时态度",
+    "summary": "两项预注册随机实验共纳入2582名参与者，比较使用带有立场偏向的 LLM 自动补全文本与不接受建议时的写作表现。使用建议后，参与者对相关社会议题的即时自报态度出现小幅同向变化，许多人没有察觉偏向及其影响。实验中的事前提醒和事后说明未显著减小这一变化，但这不证明所有提醒都无效。结果限于所测任务与即时问卷，不能直接推断长期信念或真实政治行为。",
+    "summary_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12978215/"
+  },
+  "doi:10.1093/pnasnexus/pgag042": {
+    "title_zh": "多种语言模型的创意回答比人类回答更趋同",
+    "summary": "研究让多种语言模型与人类完成标准化创造力任务，比较群体层面回答的多样性。即使控制关键混杂因素，不同模型的回答之间仍比不同人类的回答之间更相似。这提示模型输出的同质性可能跨越单一模型，使用多个模型未必自然带来多样创意。研究直接测量的是任务回答差异，并未证明现实中长期使用 AI 必然削弱个人或社会创造力。",
+    "summary_source": "https://doi.org/10.1093/pnasnexus/pgag042"
+  },
+  "url:https://github.com/QwenLM/qwen-code/releases/tag/v0.29.1": {
+    "title_zh": "Qwen Code v0.29.1 改进代码审查自动修复与移动端操作",
+    "summary": "通义发布 Qwen Code v0.29.1，为代码合并请求的自动修复加入一键操作、多轮审查和本地验证，并扩展基于微型虚拟机的验证流程。多个会话可以复用共享工作区，用户也可配置工作树目录。移动端新增更易触控的侧边栏操作、命令菜单及输入历史浏览。以上为官方发布说明列出的功能变更，未附统一性能对比结果。",
+    "summary_source": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.1",
+    "kind": "产品更新"
+  },
+  "url:https://openai.com/business/customer-stories/sumitomo-life": {
+    "title_zh": "住友生命分享 ChatGPT Enterprise 在研究、提案和代码起草中的应用",
+    "summary": "OpenAI 发布住友生命的客户案例：规划团队用 ChatGPT Enterprise 整理保险业资料并准备管理层提案，投资团队用它辅助起草风险分析代码。高管率先试用及内部倡导推动了员工采用。案例称每周使用率超过80%；文中投资回报估算基于员工自报节省的时间，属于企业案例披露，不能当作独立实验验证的效率提升。",
+    "summary_source": "https://openai.com/business/customer-stories/sumitomo-life",
+    "kind": "企业应用案例"
   }
 }
