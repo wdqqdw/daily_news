@@ -2731,6 +2731,42 @@
         "url:https://doi.org/10.1007/s11263-025-02676-0"
       ],
       "doi": "10.1007/s11263-025-02676-0"
+    },
+    {
+      "first_pushed": "2026-12-01",
+      "title": "Large language models that replace human participants can harmfully misportray and flatten identity groups",
+      "url": "https://doi.org/10.1038/s42256-025-00986-z",
+      "keys": [
+        "doi:10.1038/s42256-025-00986-z",
+        "title:largelanguagemodelsthatreplacehumanparticipantscanharmfullymisportrayandflattenidentitygroups",
+        "title:用llm替代受试者可能歪曲身份群体并压平内部差异",
+        "url:https://doi.org/10.1038/s42256-025-00986-z"
+      ],
+      "doi": "10.1038/s42256-025-00986-z"
+    },
+    {
+      "first_pushed": "2026-12-01",
+      "title": "Large language models can segment narrative events similarly to humans",
+      "url": "https://doi.org/10.3758/s13428-024-02569-z",
+      "keys": [
+        "doi:10.3758/s13428-024-02569-z",
+        "title:gpt3划分叙事事件的边界与人类标注具有一致性",
+        "title:largelanguagemodelscansegmentnarrativeeventssimilarlytohumans",
+        "url:https://doi.org/10.3758/s13428-024-02569-z"
+      ],
+      "doi": "10.3758/s13428-024-02569-z"
+    },
+    {
+      "first_pushed": "2026-12-01",
+      "title": "Tricuspid-Valve Intervention in Heart Failure",
+      "url": "https://doi.org/10.1056/nejmoa2606934",
+      "keys": [
+        "doi:10.1056/nejmoa2606934",
+        "title:tricuspidvalveinterventioninheartfailure",
+        "title:随机试验经导管三尖瓣修复改善高风险患者的复合临床结局",
+        "url:https://doi.org/10.1056/nejmoa2606934"
+      ],
+      "doi": "10.1056/nejmoa2606934"
     }
   ],
   "news": [
@@ -5877,6 +5913,39 @@
         "title:howsumitomolifesleadershelpedteamsadoptchatgptenterprise",
         "title:住友生命分享chatgptenterprise在研究提案和代码起草中的应用",
         "url:https://openai.com/business/customer-stories/sumitomo-life"
+      ],
+      "company": "OpenAI"
+    },
+    {
+      "first_pushed": "2026-12-01",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "keys": [
+        "title:netomiunlockstheagenticwebfortheenterprise",
+        "title:netomi用openai模型动态调整企业网站与应用体验",
+        "url:https://openai.com/business/customer-stories/netomi-2026"
+      ],
+      "company": "OpenAI"
+    },
+    {
+      "first_pushed": "2026-12-01",
+      "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+      "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+      "keys": [
+        "title:forgottenorjusthiddenstresstestinghowaimodelsunlearn",
+        "title:微软研究模型通过遗忘测试后信息仍可能被对抗提问找回",
+        "url:https://microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn"
+      ],
+      "company": "Microsoft Research"
+    },
+    {
+      "first_pushed": "2026-12-01",
+      "title": "People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "keys": [
+        "title:openai提议以能力门槛与安全保障建立共享ai安全标准",
+        "title:peoplemustremainincontrolofthefuture",
+        "url:https://openai.com/index/people-must-remain-in-control-of-the-future"
       ],
       "company": "OpenAI"
     }

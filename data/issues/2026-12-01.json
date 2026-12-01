@@ -1,0 +1,318 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T10:41:37+08:00",
+  "label": "DAILY EDITION",
+  "papers": [
+    {
+      "type": "journal-article",
+      "title": "Large language models that replace human participants can harmfully misportray and flatten identity groups",
+      "doi": "10.1038/s42256-025-00986-z",
+      "url": "https://doi.org/10.1038/s42256-025-00986-z",
+      "journal": "Nature Machine Intelligence",
+      "publisher": "Springer Science and Business Media LLC",
+      "published": "2025-02-17",
+      "authors": "Wang et al.",
+      "citations": 162,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1038%2Fs42256-025-00986-z",
+      "publication_types": [],
+      "slot": 1,
+      "freshness": "延伸阅读 · 较早发表",
+      "reason": "题录涉及语言模型与人的认知、行为或神经表征，适合追踪 LLM 对人的理解与建模。",
+      "evidence": "检索时间：2026-12-01；来源：Crossref；引用数 162，距发表 652 天。优先匹配期刊品牌与主题，再考虑新近程度和引用。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。",
+      "summary": "研究结合理论分析与人类实验，比较4个语言模型和覆盖16种人口身份的3200名参与者，考察模型能否代表不同群体的经验与观点。结果显示，模型可能歪曲群体表征，并削弱同一群体内部的差异；身份提示也可能把复杂身份固化为简单标签。作者提出的推理阶段方法能减轻、但未消除这些问题。结论针对所测模型与任务，提示模拟调查参与者时不能把看似合理的回答等同于真实人群。",
+      "tag": "认知与行为建模",
+      "ranking_score": 16.3614,
+      "title_zh": "用 LLM 替代受试者，可能歪曲身份群体并压平内部差异",
+      "summary_source": "https://www.nature.com/articles/s42256-025-00986-z",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "type": "journal-article",
+      "title": "Large language models can segment narrative events similarly to humans",
+      "doi": "10.3758/s13428-024-02569-z",
+      "url": "https://doi.org/10.3758/s13428-024-02569-z",
+      "journal": "Behavior Research Methods",
+      "publisher": "Springer Science and Business Media LLC",
+      "published": "2025-01-03",
+      "authors": "Michelmann et al.",
+      "citations": 28,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.3758%2Fs13428-024-02569-z",
+      "publication_types": [],
+      "slot": 2,
+      "freshness": "延伸阅读 · 较早发表",
+      "reason": "使用人工智能研究人的认知、行为或脑机制，综合主题匹配、引用数与发表时间入选。",
+      "evidence": "检索时间：2026-12-01；来源：Crossref；引用数 28，距发表 697 天。评分依据公开题录、引用总数与发表时间。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。",
+      "summary": "研究让 GPT-3 将连续叙事文本划分为事件，再与真实人类观察者的事件边界标注比较。模型标出的边界与人类标注显著相关，并能较好逼近多人标注平均得到的共识；平均而言，它与这一共识的距离小于单个人类标注者。结果支持将语言模型作为研究人类事件知觉的自动标注工具，但不能据此认定模型具备相同的认知机制，或能够理解所有形式的真实经历。",
+      "tag": "研究人的人工智能工作",
+      "ranking_score": 11.1643,
+      "title_zh": "GPT-3 划分叙事事件的边界与人类标注具有一致性",
+      "summary_source": "https://link.springer.com/article/10.3758/s13428-024-02569-z",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "type": "journal-article",
+      "title": "Tricuspid-Valve Intervention in Heart Failure",
+      "doi": "10.1056/nejmoa2606934",
+      "url": "https://doi.org/10.1056/nejmoa2606934",
+      "journal": "New England Journal of Medicine",
+      "publisher": "Massachusetts Medical Society",
+      "published": "2026-08-30",
+      "authors": "Hausleiter et al.",
+      "citations": 24,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1056%2Fnejmoa2606934",
+      "publication_date_source": "https://www.nejm.org/doi/full/10.1056/nejmoa2606934",
+      "slot": 3,
+      "freshness": "近期研究",
+      "reason": "本次跨领域候选中热度评分最高的未读研究：公开记录 24 次引用，约 7.74 次 / 月。",
+      "evidence": "检索时间：2026-12-01；来源：Crossref；引用数 24，距发表 93 天。评分依据公开题录、引用总数与发表时间。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。发表日期已按经来源核实的首次在线日期校正。",
+      "summary": "TRIC-I-HF 试验将360名有症状的严重三尖瓣反流患者随机分配至经导管修复加药物治疗，或仅药物治疗。修复组在一年时包含死亡、心衰住院及生活质量改善的分层复合终点上更优；三年内死亡或心衰住院的复合风险比为0.40。修复组30天内有14人发生重大不良事件，占5.9%。结果适用于试验纳入的高风险患者，复合终点改善不能直接解释为每个单独结局均获得同等获益。",
+      "tag": "跨学科 / 引用热度",
+      "ranking_score": 10.0215,
+      "title_zh": "随机试验：经导管三尖瓣修复改善高风险患者的复合临床结局",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/42670975/",
+      "summary_method": "人工核对公开原文"
+    }
+  ],
+  "news": [
+    {
+      "company": "OpenAI",
+      "kind": "企业应用案例",
+      "published": "2026-11-30",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "summary": "OpenAI 发布 Netomi 的企业应用案例，介绍其 ADX Studio 如何结合访问行为、客户资料与商品状态，在品牌规则和已批准内容范围内动态组织网页体验，例如生成商品对比或调整信息展示。系统也可通过简短互动获取用户反馈。文章属于客户产品案例，展示的是企业所述能力与设计思路，并非独立对照实验验证的商业效果。",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "source_feed": "https://openai.com/news/rss.xml",
+      "title_zh": "Netomi 用 OpenAI 模型动态调整企业网站与应用体验",
+      "summary_source": "https://openai.com/business/customer-stories/netomi-2026",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "company": "Microsoft Research",
+      "kind": "研究动态",
+      "published": "2026-11-30",
+      "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+      "summary": "微软研究团队与马萨诸塞大学阿默斯特分校比较6种机器遗忘方法，在包含虚构作者资料的 TOFU 数据集和 Llama-3.2-3B-Instruct 上统一评估。常规遗忘指标表现较好的方法，在对抗提问下仍有72.8%至84.3%的目标信息恢复成功率。结果说明常规测试通过不等于信息不可恢复；这一比例来自受控模型与合成数据实验，不能直接外推至所有模型或真实用户隐私。",
+      "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+      "source_feed": "https://www.microsoft.com/en-us/research/feed/",
+      "title_zh": "微软研究：模型通过遗忘测试后，信息仍可能被对抗提问找回",
+      "summary_source": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "company": "OpenAI",
+      "kind": "治理提案",
+      "published": "2026-11-30",
+      "title": "People must remain in control of the future",
+      "summary": "OpenAI 提出两项原则：对超智能相对人类的能力设置可演进的限制，并要求跨越能力门槛前证明已有足够安全保障。文章主张企业在竞争中共同制定标准，并提出将困惑度与其他评估结合、把可监控性作为早期门槛重点。这是公司的治理提案；困惑度作为能力参考的适用性属于其主张，并非已达成共识的通用智力标准。",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "source_feed": "https://openai.com/news/rss.xml",
+      "title_zh": "OpenAI 提议以能力门槛与安全保障建立共享 AI 安全标准",
+      "summary_source": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "summary_method": "人工核对公开原文"
+    }
+  ],
+  "notices": [
+    "本期有 1 个来源暂时不可用，内容来自其余可用来源。"
+  ],
+  "sources": [
+    {
+      "source": "AI cognitive strategies",
+      "ok": true,
+      "items": 65
+    },
+    {
+      "source": "Human decision models",
+      "ok": true,
+      "items": 122
+    },
+    {
+      "source": "AI personality correlations",
+      "ok": true,
+      "items": 76
+    },
+    {
+      "source": "LLM human modelling",
+      "ok": true,
+      "items": 74
+    },
+    {
+      "source": "Human reasoning models",
+      "ok": true,
+      "items": 80
+    },
+    {
+      "source": "LLM human memory",
+      "ok": true,
+      "items": 101
+    },
+    {
+      "source": "LLM human concepts",
+      "ok": true,
+      "items": 113
+    },
+    {
+      "source": "Human visual representations",
+      "ok": true,
+      "items": 118
+    },
+    {
+      "source": "Human concept formation",
+      "ok": true,
+      "items": 102
+    },
+    {
+      "source": "AI human judgement",
+      "ok": true,
+      "items": 83
+    },
+    {
+      "source": "LLM social norms",
+      "ok": true,
+      "items": 72
+    },
+    {
+      "source": "LLM belief modelling",
+      "ok": true,
+      "items": 98
+    },
+    {
+      "source": "LLM social experiments",
+      "ok": true,
+      "items": 71
+    },
+    {
+      "source": "AI human empathy",
+      "ok": true,
+      "items": 71
+    },
+    {
+      "source": "LLM cognition",
+      "ok": true,
+      "items": 81
+    },
+    {
+      "source": "AI human behaviour",
+      "ok": true,
+      "items": 75
+    },
+    {
+      "source": "Human interaction",
+      "ok": true,
+      "items": 68
+    },
+    {
+      "source": "AI human cognition impact",
+      "ok": true,
+      "items": 73
+    },
+    {
+      "source": "LLM brain alignment",
+      "ok": true,
+      "items": 90
+    },
+    {
+      "source": "AI human decisions",
+      "ok": true,
+      "items": 116
+    },
+    {
+      "source": "AI personality prediction",
+      "ok": true,
+      "items": 120
+    },
+    {
+      "source": "LLM personality inference",
+      "ok": true,
+      "items": 53
+    },
+    {
+      "source": "Human sentence representations",
+      "ok": true,
+      "items": 100
+    },
+    {
+      "source": "Human representational alignment",
+      "ok": true,
+      "items": 75
+    },
+    {
+      "source": "Neural models of cognition",
+      "ok": true,
+      "items": 138
+    },
+    {
+      "source": "Cross-discipline annual citations",
+      "ok": true,
+      "items": 71
+    },
+    {
+      "source": "Indexed LLM human research",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "source": "News OpenAI",
+      "ok": true,
+      "items": 60
+    },
+    {
+      "source": "News Google DeepMind",
+      "ok": true,
+      "items": 9
+    },
+    {
+      "source": "News NVIDIA",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "source": "Cross-discipline recent citations",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "source": "Indexed AI human research",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "source": "News Microsoft Research",
+      "ok": true,
+      "items": 5
+    },
+    {
+      "source": "Page https://www.anthropic.com/news",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "source": "Page https://deepseek.com/en/news/",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "source": "News Qwen",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "source": "LLM social reaction prediction",
+      "ok": true,
+      "items": 75
+    },
+    {
+      "source": "Page https://api-docs.deepseek.com/news/",
+      "ok": false,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "Verified full-text methods",
+      "ok": true,
+      "items": 2
+    }
+  ],
+  "candidate_count": 1969
+}
