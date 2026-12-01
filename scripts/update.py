@@ -320,6 +320,14 @@ def relevant(p, slot):
     # These title routes require observed human comparisons, not synthetic agents.
     observed_comparison = (OBSERVED_HUMANS.search(conversation_source)
                            and human_research_source(conversation_source))
+    # Narrative boundaries model human event perception when checked against
+    # observed annotations, rather than model-generated labels alone.
+    human_event_segmentation = (re.search(r'\bnarrative events?\b',title,re.I)
+                                and observed_comparison
+                                and re.search(r'\bevent boundaries\b',conversation_source,re.I)
+                                and re.search(r'\bhuman annotations\b',conversation_source,re.I)
+                                and re.search(r'\bconsensus\b',conversation_source,re.I)
+                                and LLM.search(title+' '+conversation_source))
     human_affect = re.search(r'\bhuman (?:well[ -]?being|happiness|affects?)\b',title,re.I) and observed_comparison
     human_imitation = re.search(r'\bTuring.like tests?\b',title,re.I) and observed_comparison
     # Language prediction can compare models with human ratings and gaze.
@@ -341,6 +349,15 @@ def relevant(p, slot):
         if LLM_REPORTING_ONLY.search(p.get('abstract','')):return False
         # Require cognition/people in title, LLM signal in title or abstract.
         text = title+' '+p.get('abstract','')[:1200]
+        if human_event_segmentation:return True
+        # Population representation is a human-modelling question when real
+        # participants evaluate demographic portrayals in empirical studies.
+        identity_representation = (re.search(r'\bidentity groups\b',title,re.I)
+                                   and observed_comparison
+                                   and re.search(r'\bdemographic identities\b',text,re.I)
+                                   and re.search(r'\bhuman studies\b',text,re.I)
+                                   and re.search(r'\b(?:misportray|flatten)\b',text,re.I))
+        if identity_representation and LLM.search(text):return True
         # Learning-state estimates model people when grounded in observed
         # student records and human labels, not synthetic learners alone.
         learning_state = (re.search(r'\blearning.state estimation\b',title,re.I)
@@ -489,6 +506,7 @@ def relevant(p, slot):
         return bool((COGNITION.search(title) or LANGUAGE_COGNITION.search(title) or human_reactions or human_conversation or human_communication or human_concepts or human_affect or human_imitation or human_language_prediction or empathic_judgement or human_moral_estimation or human_lexical) and (HUMAN_SUBJECT_TITLE.search(title) or empathic_judgement or human_moral_estimation) and (PERSON_TARGET.search(text) or LANGUAGE_COGNITION.search(title) or human_reactions or human_conversation or human_communication or human_concepts or human_affect or human_imitation or human_language_prediction or empathic_judgement or human_moral_estimation or human_lexical) and (MODELLING.search(text) or empathic_judgement or human_moral_estimation or human_lexical) and LLM.search(text))
     if slot == 2:
         text = title + ' ' + p.get('abstract','')[:1400]
+        if human_event_segmentation:return p.get('citations',0)>=5
         # Writing-assistant studies can measure human attitude change without
         # naming humans in the title. Retain real-data and influence gates.
         writing_attitudes = (re.search(r'\bwriting assistants?\b',title,re.I)

@@ -29,6 +29,30 @@ def paper(doi,title=None,**extra):
     p.update(extra);return p
 
 class SelectionTests(unittest.TestCase):
+    def test_identity_representation_requires_observed_human_studies(self):
+        p=paper('10.1/identity','Language models can misportray and flatten identity groups',
+                abstract='Human studies with human participants across demographic identities evaluate LLM representations.')
+        self.assertTrue(relevant(p,1))
+        self.assertFalse(relevant(dict(p,publication_types=['Review']),1))
+        for abstract in (p['abstract'].replace('human participants','simulated human participants'),
+                         p['abstract'].replace('human participants','artificial agents'),
+                         p['abstract'].replace('Human studies','Conceptual analysis'),
+                         p['abstract'].replace('demographic identities','model architectures')):
+            self.assertFalse(relevant(dict(p,abstract=abstract),1))
+
+    def test_event_segmentation_requires_human_boundary_comparison(self):
+        p=paper('10.1/events','Large language models can segment narrative events similarly to humans',citations=5,
+                abstract='Human participants supplied human annotations of event boundaries. GPT-3 boundaries correlate with the human consensus.')
+        self.assertTrue(relevant(p,1));self.assertTrue(relevant(p,2))
+        self.assertFalse(relevant(dict(p,citations=4),2))
+        for slot in (1,2):
+            self.assertFalse(relevant(dict(p,publication_types=['Review']),slot))
+            for abstract in (p['abstract'].replace('Human participants','Simulated human participants'),
+                             p['abstract'].replace('human annotations','model-generated labels'),
+                             p['abstract'].replace('event boundaries','token labels'),
+                             p['abstract'].replace('human consensus','training targets')):
+                self.assertFalse(relevant(dict(p,abstract=abstract),slot))
+
     def test_learning_state_requires_student_records_and_held_out_labels(self):
         p=paper('10.1/learning-state','Feedback conditioned learning state estimation with large language models',
                 abstract='Human participants supplied student interaction records with human teacher annotations and held-out evaluation.')

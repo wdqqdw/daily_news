@@ -720,5 +720,21 @@
     "notes": "Two preregistered randomized experiments with 2582 human participants examine LLM writing assistants that provide biased autocomplete suggestions about societal issues. Posttask survey attitudes shift toward the suggested position relative to writing without suggestions, with small effects. Static-text exposure has a smaller effect. Many participants do not recognize the bias or influence. Warning before the task or debriefing after it does not significantly reduce the observed shift in these experiments; this does not prove all warnings ineffective. Outcomes are immediate self-reported attitudes, not lasting beliefs or actual political behavior. The original Science Advances research article was published online on 11 March 2026, before the 13 March collection date.",
     "checked_on": "2026-11-30",
     "discover": true
+  },
+  "10.1038/s42256-025-00986-z": {
+    "doi": "10.1038/s42256-025-00986-z",
+    "title": "Large language models that replace human participants can harmfully misportray and flatten identity groups",
+    "source": "https://www.nature.com/articles/s42256-025-00986-z",
+    "notes": "The original Nature Machine Intelligence article combines analytical arguments with empirical human studies. Across four LLMs and 3200 human participants representing 16 demographic identities, it tests how models misportray and flatten representations of identity groups when used to replace human participants. The authors argue that social positionality matters for representing survey populations and discuss how identity prompts can essentialize identities. Inference-time techniques reduce but do not remove the measured harms. These findings concern the tested models, prompts and identity groups, not proof that every possible model must fail. The publisher identifies an original Article published on 17 February 2025.",
+    "checked_on": "2026-12-01",
+    "discover": true
+  },
+  "10.3758/s13428-024-02569-z": {
+    "doi": "10.3758/s13428-024-02569-z",
+    "title": "Large language models can segment narrative events similarly to humans",
+    "source": "https://link.springer.com/article/10.3758/s13428-024-02569-z",
+    "notes": "Human participants provided behavioral event annotations in continuous narratives. The study uses GPT-3 to identify event boundaries and compares them with human annotations and their consensus. GPT-3 boundaries correlate significantly with human annotations and approximate the consensus obtained by averaging across observers. On average the model boundaries are closer to this consensus than those of individual human annotators. This evaluates an automated annotation approach for studying human event perception; it does not establish identical cognitive mechanisms or general human-level understanding. Behavior Research Methods identifies an Original Manuscript published on 3 January 2025.",
+    "checked_on": "2026-12-01",
+    "discover": true
   }
 }
