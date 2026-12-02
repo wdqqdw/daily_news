@@ -1,0 +1,354 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T14:30:31+08:00",
+  "label": "DAILY EDITION",
+  "papers": [
+    {
+      "type": "journal-article",
+      "title": "Large Language Models Are Human-Like Internally",
+      "doi": "10.1162/tacl.a.58",
+      "url": "https://doi.org/10.1162/tacl.a.58",
+      "journal": "Transactions of the Association for Computational Linguistics",
+      "publisher": "MIT Press",
+      "published": "2025-12-03",
+      "authors": "Kuribayashi et al.",
+      "citations": 9,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1162%2Ftacl.a.58",
+      "publication_types": [],
+      "slot": 1,
+      "freshness": "延伸阅读 · 较早发表 · 其他期刊补充",
+      "reason": "题录涉及语言模型与人的认知、行为或神经表征，适合追踪 LLM 对人的理解与建模。",
+      "evidence": "检索时间：2026-12-02；来源：Crossref；引用数 9，距发表 364 天。优先匹配期刊品牌与主题，再考虑新近程度和引用。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。",
+      "summary": "研究比较语言模型不同层的下一词预测与人类阅读时间、眼动停留时间、MAZE 任务反应时间及 N400 脑电指标。大型模型内部层与这些信号的对应程度可达到或超过小模型，仅检查最终输出层可能低估这种对应。较早层更贴近快速眼动信号，较晚层更贴近较慢的 N400 与 MAZE 指标。这些结果是统计拟合关系，不能据此认定模型与人类拥有相同认知机制。",
+      "tag": "认知与行为建模",
+      "ranking_score": 8.3048,
+      "title_zh": "大模型内部层的预测更贴近人类阅读与脑电信号",
+      "summary_source": "https://aclanthology.org/2025.tacl-1.78/",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "type": "journal-article",
+      "title": "Large language models are homogeneously creative",
+      "doi": "10.1093/pnasnexus/pgag042",
+      "url": "https://doi.org/10.1093/pnasnexus/pgag042",
+      "journal": "PNAS Nexus",
+      "publisher": "Oxford University Press (OUP)",
+      "published": "2026-03-24",
+      "authors": "Wenger et al.",
+      "citations": 18,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1093%2Fpnasnexus%2Fpgag042",
+      "publication_types": [],
+      "slot": 2,
+      "freshness": "延伸阅读 · 较早发表",
+      "reason": "使用人工智能研究人的认知、行为或脑机制，综合主题匹配、引用数与发表时间入选。",
+      "evidence": "检索时间：2026-12-02；来源：Crossref；引用数 18，距发表 253 天。评分依据公开题录、引用总数与发表时间。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。",
+      "summary": "研究比较102名人类参与者与22个语言模型在替代用途、发散联想和词语联想流动三类任务上的回答，用语义相似度衡量群体创意多样性。控制模型家族重叠及回答结构等因素后，模型之间的回答仍比人类之间更相似。结果提示模型输出存在跨模型的同质性，但实验并未直接测量长期使用 AI 对个人或社会创造力的因果影响。",
+      "tag": "研究人的人工智能工作",
+      "ranking_score": 9.569,
+      "title_zh": "创意多样性对照：不同语言模型的回答比不同人的回答更趋同",
+      "summary_source": "https://academic.oup.com/pnasnexus/article/5/3/pgag042/8529001",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "type": "journal-article",
+      "title": "ChatGPT Health performance in a structured test of triage recommendations",
+      "doi": "10.1038/s41591-026-04297-7",
+      "url": "https://doi.org/10.1038/s41591-026-04297-7",
+      "journal": "Nature Medicine",
+      "publisher": "Springer Science and Business Media LLC",
+      "published": "2026-02-23",
+      "authors": "Ramaswamy et al.",
+      "citations": 112,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1038%2Fs41591-026-04297-7",
+      "slot": 3,
+      "freshness": "延伸阅读 · 较早发表",
+      "reason": "本次跨领域候选中热度评分最高的未读研究：公开记录 112 次引用，约 11.91 次 / 月。",
+      "evidence": "检索时间：2026-12-02；来源：Crossref；引用数 112，距发表 282 天。评分依据公开题录、引用总数与发表时间。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。",
+      "summary": "研究用60个临床医生编写的病例，在16组条件下获得960次 ChatGPT Health 回答，检验当时版本的分诊建议。在标准答案要求急诊处理的病例中，约52%的回答低估了紧急程度；补充客观检查数据可改善总体准确率。研究采用预设提示和分级输出格式，测量的是构造病例中的模型表现，并非真实患者的临床结局，也不能直接当作当前产品版本的错误率。",
+      "tag": "跨学科 / 引用热度",
+      "ranking_score": 12.5069,
+      "title_zh": "结构化病例测试揭示 ChatGPT Health 的急症分诊局限",
+      "summary_source": "https://www.nature.com/articles/s41591-026-04297-7",
+      "summary_method": "人工核对公开原文"
+    }
+  ],
+  "news": [
+    {
+      "company": "Qwen",
+      "kind": "产品更新",
+      "published": "2026-12-02",
+      "title": "Qwen Code · Release v0.29.2",
+      "summary": "通义发布 Qwen Code v0.29.2，独立工具调用现在可并行执行调用前钩子。网页设置可为不同模型保存思考模式、推理强度和上下文窗口默认值，并新增阿拉伯语及从右向左界面支持。会话可以迁移到其他工作区，用量面板也加入时间和速度指标。官方性能数字来自指定读取测试，不能据此推断所有任务都会获得相同比例的加速。",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.2",
+      "source_feed": "https://github.com/QwenLM/qwen-code/releases.atom",
+      "title_zh": "Qwen Code v0.29.2 改进并行工具调用、模型配置和多语言界面",
+      "summary_source": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.2",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "company": "NVIDIA",
+      "kind": "技术发布",
+      "published": "2026-12-02",
+      "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+      "summary": "英伟达负责物理 AI 仿真的 Rev Lebaredian 在 GTC 华盛顿活动中介绍人形机器人与导航开放模型、安全认证机器人芯片，以及与 Agile Robots 合作的研究用人形机器人。他把工业仿真、机器人和制造基础设施视为物理 AI 的重要组成部分。内容属于公司的技术发布与产业观点，不代表相关平台已在所有真实工厂场景完成效果验证。",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+      "source_feed": "https://blogs.nvidia.com/feed/",
+      "title_zh": "英伟达在 GTC 介绍机器人开放模型与工业仿真布局",
+      "summary_source": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "company": "OpenAI",
+      "kind": "研究 / 公司动态",
+      "published": "2026-12-01",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "summary": "OpenAI 和 AWS 扩展了合作伙伴关系，通过 Cyber 模型在 Amazon Bedrock 上运行和提供软件使用额度，帮助企业在生产环境中部署 AI。符合条件的 AWS 客户可获得最高 2500 万美元的 OpenAI 资金支持的 AWS 资源额度，用于 Daybreak 系列模型，以加快漏洞发现和测试过程。",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "source_feed": "https://openai.com/news/rss.xml",
+      "title_zh": "OpenAI 和 AWS 扩展合作伙伴关系以增强企业网络安全并推动 AI 生产化",
+      "summary_method": "AI 根据官方公告整理",
+      "summary_source": "https://openai.com/index/openai-aws-reinvent-2026",
+      "summary_model": "Qwen/Qwen2.5-7B-Instruct-GGUF"
+    },
+    {
+      "company": "Google DeepMind",
+      "kind": "模型 / 研究发布",
+      "published": "2026-12-01",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "summary": "Google DeepMind 介绍开放模型 CellGemma，用于预测人类细胞对药物和基因干预的反应，帮助研究者缩小实验筛选范围。团队称，与学术伙伴合作时，模型帮助找到可提高耐受肿瘤细胞对 CAR-T 免疫疗法敏感性的候选药物，并进行了实验室验证。这属于细胞层面的研究进展，不能等同于已证实患者获益的临床疗法。",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "source_feed": "https://deepmind.google/blog/rss.xml",
+      "title_zh": "DeepMind 发布 CellGemma，预测细胞对候选治疗的反应",
+      "summary_source": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "company": "Google DeepMind",
+      "kind": "研究工具更新",
+      "published": "2026-12-01",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "summary": "Google 为 Antigravity 的科学文献插件加入 Dataset Curator 与 Citation Checker。前者从论文 PDF、图表和补充材料中提取并整合数据，保留指向原始证据的链接；后者检查参考文献及其对论断的支持情况。官方将可追溯性与人机协作作为设计重点，这些辅助工具的输出仍需研究者核对，不能将自动核验结果等同于无误保证。",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "source_feed": "https://deepmind.google/blog/rss.xml",
+      "title_zh": "Google Antigravity 增加科学数据整理和引文核验工具",
+      "summary_source": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "company": "NVIDIA",
+      "kind": "模型计划 / 评估工具",
+      "published": "2026-12-01",
+      "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+      "summary": "英伟达在 GTC 介绍面向编程和企业智能体的 Nemotron 4 路线，计划于2027年初先推出 Super 版本，同时展示蛋白质设计模型 BioNeMo RFD4-Proteina。公司还宣布 Model Risk Bench，汇集生态伙伴的风险管理与评估贡献。Nemotron 4 的时间表属于发布计划，不能视为模型已经可用或性能已获独立验证。",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+      "source_feed": "https://blogs.nvidia.com/feed/",
+      "title_zh": "英伟达公布 Nemotron 4 计划，并介绍开放模型风险评估工具",
+      "summary_source": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+      "summary_method": "人工核对公开原文"
+    }
+  ],
+  "notices": [
+    "本期有 1 个来源暂时不可用，内容来自其余可用来源。"
+  ],
+  "sources": [
+    {
+      "source": "Human decision models",
+      "ok": true,
+      "items": 124
+    },
+    {
+      "source": "AI cognitive strategies",
+      "ok": true,
+      "items": 65
+    },
+    {
+      "source": "AI personality correlations",
+      "ok": true,
+      "items": 77
+    },
+    {
+      "source": "AI human judgement",
+      "ok": true,
+      "items": 83
+    },
+    {
+      "source": "LLM human modelling",
+      "ok": true,
+      "items": 74
+    },
+    {
+      "source": "Human reasoning models",
+      "ok": true,
+      "items": 82
+    },
+    {
+      "source": "LLM human memory",
+      "ok": true,
+      "items": 101
+    },
+    {
+      "source": "LLM human concepts",
+      "ok": true,
+      "items": 114
+    },
+    {
+      "source": "Human concept formation",
+      "ok": true,
+      "items": 105
+    },
+    {
+      "source": "Human sentence representations",
+      "ok": true,
+      "items": 101
+    },
+    {
+      "source": "LLM social norms",
+      "ok": true,
+      "items": 72
+    },
+    {
+      "source": "LLM belief modelling",
+      "ok": true,
+      "items": 98
+    },
+    {
+      "source": "LLM social experiments",
+      "ok": true,
+      "items": 72
+    },
+    {
+      "source": "AI human empathy",
+      "ok": true,
+      "items": 73
+    },
+    {
+      "source": "LLM cognition",
+      "ok": true,
+      "items": 84
+    },
+    {
+      "source": "AI human behaviour",
+      "ok": true,
+      "items": 76
+    },
+    {
+      "source": "Human interaction",
+      "ok": true,
+      "items": 68
+    },
+    {
+      "source": "Human visual representations",
+      "ok": true,
+      "items": 120
+    },
+    {
+      "source": "LLM brain alignment",
+      "ok": true,
+      "items": 90
+    },
+    {
+      "source": "AI human decisions",
+      "ok": true,
+      "items": 120
+    },
+    {
+      "source": "AI personality prediction",
+      "ok": true,
+      "items": 122
+    },
+    {
+      "source": "LLM personality inference",
+      "ok": true,
+      "items": 53
+    },
+    {
+      "source": "LLM social reaction prediction",
+      "ok": true,
+      "items": 76
+    },
+    {
+      "source": "Human representational alignment",
+      "ok": true,
+      "items": 75
+    },
+    {
+      "source": "Neural models of cognition",
+      "ok": true,
+      "items": 137
+    },
+    {
+      "source": "Cross-discipline annual citations",
+      "ok": true,
+      "items": 92
+    },
+    {
+      "source": "Cross-discipline recent citations",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "source": "News OpenAI",
+      "ok": true,
+      "items": 55
+    },
+    {
+      "source": "News Google DeepMind",
+      "ok": true,
+      "items": 8
+    },
+    {
+      "source": "News NVIDIA",
+      "ok": true,
+      "items": 17
+    },
+    {
+      "source": "News Microsoft Research",
+      "ok": true,
+      "items": 4
+    },
+    {
+      "source": "News Qwen",
+      "ok": true,
+      "items": 3
+    },
+    {
+      "source": "Page https://www.anthropic.com/news",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "source": "Page https://deepseek.com/en/news/",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "source": "Page https://api-docs.deepseek.com/news/",
+      "ok": false,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "AI human cognition impact",
+      "ok": true,
+      "items": 81
+    },
+    {
+      "source": "Indexed AI human research",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "source": "Indexed LLM human research",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "source": "Verified full-text methods",
+      "ok": true,
+      "items": 2
+    }
+  ],
+  "candidate_count": 2015
+}

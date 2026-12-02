@@ -2767,6 +2767,42 @@
         "url:https://doi.org/10.1056/nejmoa2606934"
       ],
       "doi": "10.1056/nejmoa2606934"
+    },
+    {
+      "first_pushed": "2026-12-02",
+      "title": "Large Language Models Are Human-Like Internally",
+      "url": "https://doi.org/10.1162/tacl.a.58",
+      "keys": [
+        "doi:10.1162/tacl.a.58",
+        "title:largelanguagemodelsarehumanlikeinternally",
+        "title:大模型内部层的预测更贴近人类阅读与脑电信号",
+        "url:https://doi.org/10.1162/tacl.a.58"
+      ],
+      "doi": "10.1162/tacl.a.58"
+    },
+    {
+      "first_pushed": "2026-12-02",
+      "title": "Large language models are homogeneously creative",
+      "url": "https://doi.org/10.1093/pnasnexus/pgag042",
+      "keys": [
+        "doi:10.1093/pnasnexus/pgag042",
+        "title:largelanguagemodelsarehomogeneouslycreative",
+        "title:创意多样性对照不同语言模型的回答比不同人的回答更趋同",
+        "url:https://doi.org/10.1093/pnasnexus/pgag042"
+      ],
+      "doi": "10.1093/pnasnexus/pgag042"
+    },
+    {
+      "first_pushed": "2026-12-02",
+      "title": "ChatGPT Health performance in a structured test of triage recommendations",
+      "url": "https://doi.org/10.1038/s41591-026-04297-7",
+      "keys": [
+        "doi:10.1038/s41591-026-04297-7",
+        "title:chatgpthealthperformanceinastructuredtestoftriagerecommendations",
+        "title:结构化病例测试揭示chatgpthealth的急症分诊局限",
+        "url:https://doi.org/10.1038/s41591-026-04297-7"
+      ],
+      "doi": "10.1038/s41591-026-04297-7"
     }
   ],
   "news": [
@@ -5948,6 +5984,72 @@
         "url:https://openai.com/index/people-must-remain-in-control-of-the-future"
       ],
       "company": "OpenAI"
+    },
+    {
+      "first_pushed": "2026-12-02",
+      "title": "Qwen Code · Release v0.29.2",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.2",
+      "keys": [
+        "title:qwencodereleasev0292",
+        "title:qwencodev0292改进并行工具调用模型配置和多语言界面",
+        "url:https://github.com/QwenLM/qwen-code/releases/tag/v0.29.2"
+      ],
+      "company": "Qwen"
+    },
+    {
+      "first_pushed": "2026-12-02",
+      "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+      "keys": [
+        "title:nvidiasrevlebaredianamericasfactorycomebackpairshumanswithmachines",
+        "title:英伟达在gtc介绍机器人开放模型与工业仿真布局",
+        "url:https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian"
+      ],
+      "company": "NVIDIA"
+    },
+    {
+      "first_pushed": "2026-12-02",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "keys": [
+        "title:openaiandawsexpandpartnershipatreinvent",
+        "title:openai和aws扩展合作伙伴关系以增强企业网络安全并推动ai生产化",
+        "url:https://openai.com/index/openai-aws-reinvent-2026"
+      ],
+      "company": "OpenAI"
+    },
+    {
+      "first_pushed": "2026-12-02",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "keys": [
+        "title:cellgemmapredictingcellresponsestohelpacceleratecancerresearch",
+        "title:deepmind发布cellgemma预测细胞对候选治疗的反应",
+        "url:https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research"
+      ],
+      "company": "Google DeepMind"
+    },
+    {
+      "first_pushed": "2026-12-02",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "keys": [
+        "title:accuratescientificdatacurationandcitationverificationwithgoogleantigravity",
+        "title:googleantigravity增加科学数据整理和引文核验工具",
+        "url:https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity"
+      ],
+      "company": "Google DeepMind"
+    },
+    {
+      "first_pushed": "2026-12-02",
+      "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+      "keys": [
+        "title:nvidiaskaribriskiopenmodelsaredrivingafundamentalshiftindevelopingandbuildingsoftware",
+        "title:英伟达公布nemotron4计划并介绍开放模型风险评估工具",
+        "url:https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models"
+      ],
+      "company": "NVIDIA"
     }
   ]
 }
