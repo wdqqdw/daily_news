@@ -105,13 +105,12 @@
       "kind": "研究 / 公司动态",
       "published": "2026-12-01",
       "title": "OpenAI and AWS expand partnership at re:Invent",
-      "summary": "OpenAI 和 AWS 扩展了合作伙伴关系，通过 Cyber 模型在 Amazon Bedrock 上运行和提供软件使用额度，帮助企业在生产环境中部署 AI。符合条件的 AWS 客户可获得最高 2500 万美元的 OpenAI 资金支持的 AWS 资源额度，用于 Daybreak 系列模型，以加快漏洞发现和测试过程。",
+      "summary": "OpenAI 与 AWS 扩大合作，在 Amazon Bedrock 提供网络安全模型、联合工程支持及符合条件客户的使用额度。公告中最高2500万美元是整个补贴计划的总额上限，符合条件的单个客户可获5万美元，用于指定 Daybreak 模型；额度于2027年3月31日到期。合作还涉及把漏洞分析与修复验证连接起来，支持企业部署 AI。",
       "url": "https://openai.com/index/openai-aws-reinvent-2026",
       "source_feed": "https://openai.com/news/rss.xml",
       "title_zh": "OpenAI 和 AWS 扩展合作伙伴关系以增强企业网络安全并推动 AI 生产化",
-      "summary_method": "AI 根据官方公告整理",
-      "summary_source": "https://openai.com/index/openai-aws-reinvent-2026",
-      "summary_model": "Qwen/Qwen2.5-7B-Instruct-GGUF"
+      "summary_method": "人工核对公开原文",
+      "summary_source": "https://openai.com/index/openai-aws-reinvent-2026"
     },
     {
       "company": "Google DeepMind",
@@ -151,7 +150,8 @@
     }
   ],
   "notices": [
-    "本期有 1 个来源暂时不可用，内容来自其余可用来源。"
+    "本期有 1 个来源暂时不可用，内容来自其余可用来源。",
+    "更正：OpenAI/AWS 额度计划的2500万美元为总额上限，单个合格客户的额度为5万美元。"
   ],
   "sources": [
     {
@@ -350,5 +350,14 @@
       "items": 2
     }
   ],
-  "candidate_count": 2015
+  "candidate_count": 2015,
+  "corrections": [
+    {
+      "item_url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "corrected_at": "2026-12-02T14:33:48+08:00",
+      "reason": "Distinguish the total program cap of $25 million from the $50,000 credit per eligible customer, as stated in the official announcement.",
+      "previous_summary": "OpenAI 和 AWS 扩展了合作伙伴关系，通过 Cyber 模型在 Amazon Bedrock 上运行和提供软件使用额度，帮助企业在生产环境中部署 AI。符合条件的 AWS 客户可获得最高 2500 万美元的 OpenAI 资金支持的 AWS 资源额度，用于 Daybreak 系列模型，以加快漏洞发现和测试过程。",
+      "source": "https://openai.com/index/openai-aws-reinvent-2026"
+    }
+  ]
 }

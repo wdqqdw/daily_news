@@ -2383,5 +2383,11 @@
     "summary": "Google 为 Antigravity 的科学文献插件加入 Dataset Curator 与 Citation Checker。前者从论文 PDF、图表和补充材料中提取并整合数据，保留指向原始证据的链接；后者检查参考文献及其对论断的支持情况。官方将可追溯性与人机协作作为设计重点，这些辅助工具的输出仍需研究者核对，不能将自动核验结果等同于无误保证。",
     "summary_source": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
     "kind": "研究工具更新"
+  },
+  "url:https://openai.com/index/openai-aws-reinvent-2026": {
+    "title_zh": "OpenAI 和 AWS 扩展合作伙伴关系以增强企业网络安全并推动 AI 生产化",
+    "summary": "OpenAI 与 AWS 扩大合作，在 Amazon Bedrock 提供网络安全模型、联合工程支持及符合条件客户的使用额度。公告中最高2500万美元是整个补贴计划的总额上限，符合条件的单个客户可获5万美元，用于指定 Daybreak 模型；额度于2027年3月31日到期。合作还涉及把漏洞分析与修复验证连接起来，支持企业部署 AI。",
+    "summary_source": "https://openai.com/index/openai-aws-reinvent-2026",
+    "kind": "研究 / 公司动态"
   }
 }
