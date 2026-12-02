@@ -349,6 +349,16 @@ def relevant(p, slot):
         if LLM_REPORTING_ONLY.search(p.get('abstract','')):return False
         # Require cognition/people in title, LLM signal in title or abstract.
         text = title+' '+p.get('abstract','')[:1200]
+        # Internal-layer studies can model human language processing even
+        # when the title only calls the model human-like. Require measured
+        # reading and neural signals, not a model-only similarity analysis.
+        internal_language = (re.search(r'\bhuman.like internally\b',title,re.I)
+                             and observed_comparison
+                             and re.search(r'\binternal layers\b',text,re.I)
+                             and re.search(r'\bhuman sentence processing\b',text,re.I)
+                             and re.search(r'\b(?:reading times|gaze durations)\b',text,re.I)
+                             and re.search(r'\bN400\b',text,re.I))
+        if internal_language and LLM.search(text):return True
         if human_event_segmentation:return True
         # Population representation is a human-modelling question when real
         # participants evaluate demographic portrayals in empirical studies.
@@ -630,6 +640,14 @@ def relevant(p, slot):
                             and re.search(r'\bcompar\w*\b',judgement_source,re.I))
         if human_creativity and (LLM.search(text) or AI.search(text)):
             return p.get('citations',0) >= 5
+        # Population-level creative diversity is also human cognition. Keep
+        # observed participants and explicit human/model task comparisons.
+        creative_diversity = (re.search(r'\bhomogeneously creative\b',title,re.I)
+                              and observed_comparison
+                              and re.search(r'\bcreativity tasks\b',text,re.I)
+                              and re.search(r'\bsemantic similarity\b',text,re.I)
+                              and re.search(r'\bcompar\w*\b',text,re.I))
+        if creative_diversity and LLM.search(text):return p.get('citations',0)>=5
         # Teamwork experiments study people's performance and social responses
         # to AI. Require observed people, random assignment and both outcomes.
         human_teamwork = (re.search(r'\bteamwork\b',title,re.I)

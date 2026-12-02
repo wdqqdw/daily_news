@@ -736,5 +736,21 @@
     "notes": "Human participants provided behavioral event annotations in continuous narratives. The study uses GPT-3 to identify event boundaries and compares them with human annotations and their consensus. GPT-3 boundaries correlate significantly with human annotations and approximate the consensus obtained by averaging across observers. On average the model boundaries are closer to this consensus than those of individual human annotators. This evaluates an automated annotation approach for studying human event perception; it does not establish identical cognitive mechanisms or general human-level understanding. Behavior Research Methods identifies an Original Manuscript published on 3 January 2025.",
     "checked_on": "2026-12-01",
     "discover": true
+  },
+  "10.1162/tacl.a.58": {
+    "doi": "10.1162/tacl.a.58",
+    "title": "Large Language Models Are Human-Like Internally",
+    "source": "https://aclanthology.org/2025.tacl-1.78/",
+    "notes": "This original TACL journal article compares predictions from internal layers of large language models with observed human data on human sentence processing. The measures include human reading times, gaze durations, MAZE task processing times and N400 brain potentials. Next-word probabilities from internal layers of larger LMs align with these measurements as well as or better than those from smaller LMs, whereas final-layer-only comparisons can obscure this relationship. Earlier layers align more closely with faster gaze signals and later layers with slower N400 and MAZE signals. These statistical alignments do not establish identical cognitive mechanisms or general human-like cognition. The publisher lists this research in Transactions of the Association for Computational Linguistics volume 13, pages 1743-1766, December 2025.",
+    "checked_on": "2026-12-02",
+    "discover": true
+  },
+  "10.1093/pnasnexus/pgag042": {
+    "doi": "10.1093/pnasnexus/pgag042",
+    "title": "Large language models are homogeneously creative",
+    "source": "https://academic.oup.com/pnasnexus/article/5/3/pgag042/8529001",
+    "notes": "The original PNAS Nexus research compares 102 human participants with 22 LLMs on three verbal creativity tasks: the alternative uses task, divergent association task and forward flow. It measures population-level response diversity through semantic similarity. LLM responses resemble other LLM responses more than human responses resemble other human responses, including after controls for model-family overlap and response structure. The experiments compare outputs on standardized tasks rather than measuring the long-term causal effect of AI assistance on human creativity. The publisher records publication on 24 March 2026.",
+    "checked_on": "2026-12-02",
+    "discover": true
   }
 }

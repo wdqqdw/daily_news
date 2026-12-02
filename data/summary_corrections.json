@@ -2295,9 +2295,9 @@
     "summary_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12978215/"
   },
   "doi:10.1093/pnasnexus/pgag042": {
-    "title_zh": "多种语言模型的创意回答比人类回答更趋同",
-    "summary": "研究让多种语言模型与人类完成标准化创造力任务，比较群体层面回答的多样性。即使控制关键混杂因素，不同模型的回答之间仍比不同人类的回答之间更相似。这提示模型输出的同质性可能跨越单一模型，使用多个模型未必自然带来多样创意。研究直接测量的是任务回答差异，并未证明现实中长期使用 AI 必然削弱个人或社会创造力。",
-    "summary_source": "https://doi.org/10.1093/pnasnexus/pgag042"
+    "title_zh": "创意多样性对照：不同语言模型的回答比不同人的回答更趋同",
+    "summary": "研究比较102名人类参与者与22个语言模型在替代用途、发散联想和词语联想流动三类任务上的回答，用语义相似度衡量群体创意多样性。控制模型家族重叠及回答结构等因素后，模型之间的回答仍比人类之间更相似。结果提示模型输出存在跨模型的同质性，但实验并未直接测量长期使用 AI 对个人或社会创造力的因果影响。",
+    "summary_source": "https://academic.oup.com/pnasnexus/article/5/3/pgag042/8529001"
   },
   "url:https://github.com/QwenLM/qwen-code/releases/tag/v0.29.1": {
     "title_zh": "Qwen Code v0.29.1 改进代码审查自动修复与移动端操作",
@@ -2343,5 +2343,45 @@
     "summary": "OpenAI 提出两项原则：对超智能相对人类的能力设置可演进的限制，并要求跨越能力门槛前证明已有足够安全保障。文章主张企业在竞争中共同制定标准，并提出将困惑度与其他评估结合、把可监控性作为早期门槛重点。这是公司的治理提案；困惑度作为能力参考的适用性属于其主张，并非已达成共识的通用智力标准。",
     "summary_source": "https://openai.com/index/people-must-remain-in-control-of-the-future",
     "kind": "治理提案"
+  },
+  "doi:10.1162/tacl.a.58": {
+    "title_zh": "大模型内部层的预测更贴近人类阅读与脑电信号",
+    "summary": "研究比较语言模型不同层的下一词预测与人类阅读时间、眼动停留时间、MAZE 任务反应时间及 N400 脑电指标。大型模型内部层与这些信号的对应程度可达到或超过小模型，仅检查最终输出层可能低估这种对应。较早层更贴近快速眼动信号，较晚层更贴近较慢的 N400 与 MAZE 指标。这些结果是统计拟合关系，不能据此认定模型与人类拥有相同认知机制。",
+    "summary_source": "https://aclanthology.org/2025.tacl-1.78/"
+  },
+  "doi:10.1038/s41591-026-04297-7": {
+    "title_zh": "结构化病例测试揭示 ChatGPT Health 的急症分诊局限",
+    "summary": "研究用60个临床医生编写的病例，在16组条件下获得960次 ChatGPT Health 回答，检验当时版本的分诊建议。在标准答案要求急诊处理的病例中，约52%的回答低估了紧急程度；补充客观检查数据可改善总体准确率。研究采用预设提示和分级输出格式，测量的是构造病例中的模型表现，并非真实患者的临床结局，也不能直接当作当前产品版本的错误率。",
+    "summary_source": "https://www.nature.com/articles/s41591-026-04297-7"
+  },
+  "url:https://github.com/QwenLM/qwen-code/releases/tag/v0.29.2": {
+    "title_zh": "Qwen Code v0.29.2 改进并行工具调用、模型配置和多语言界面",
+    "summary": "通义发布 Qwen Code v0.29.2，独立工具调用现在可并行执行调用前钩子。网页设置可为不同模型保存思考模式、推理强度和上下文窗口默认值，并新增阿拉伯语及从右向左界面支持。会话可以迁移到其他工作区，用量面板也加入时间和速度指标。官方性能数字来自指定读取测试，不能据此推断所有任务都会获得相同比例的加速。",
+    "summary_source": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.2",
+    "kind": "产品更新"
+  },
+  "url:https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian": {
+    "title_zh": "英伟达在 GTC 介绍机器人开放模型与工业仿真布局",
+    "summary": "英伟达负责物理 AI 仿真的 Rev Lebaredian 在 GTC 华盛顿活动中介绍人形机器人与导航开放模型、安全认证机器人芯片，以及与 Agile Robots 合作的研究用人形机器人。他把工业仿真、机器人和制造基础设施视为物理 AI 的重要组成部分。内容属于公司的技术发布与产业观点，不代表相关平台已在所有真实工厂场景完成效果验证。",
+    "summary_source": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+    "kind": "技术发布"
+  },
+  "url:https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research": {
+    "title_zh": "DeepMind 发布 CellGemma，预测细胞对候选治疗的反应",
+    "summary": "Google DeepMind 介绍开放模型 CellGemma，用于预测人类细胞对药物和基因干预的反应，帮助研究者缩小实验筛选范围。团队称，与学术伙伴合作时，模型帮助找到可提高耐受肿瘤细胞对 CAR-T 免疫疗法敏感性的候选药物，并进行了实验室验证。这属于细胞层面的研究进展，不能等同于已证实患者获益的临床疗法。",
+    "summary_source": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+    "kind": "模型 / 研究发布"
+  },
+  "url:https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models": {
+    "title_zh": "英伟达公布 Nemotron 4 计划，并介绍开放模型风险评估工具",
+    "summary": "英伟达在 GTC 介绍面向编程和企业智能体的 Nemotron 4 路线，计划于2027年初先推出 Super 版本，同时展示蛋白质设计模型 BioNeMo RFD4-Proteina。公司还宣布 Model Risk Bench，汇集生态伙伴的风险管理与评估贡献。Nemotron 4 的时间表属于发布计划，不能视为模型已经可用或性能已获独立验证。",
+    "summary_source": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+    "kind": "模型计划 / 评估工具"
+  },
+  "url:https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity": {
+    "title_zh": "Google Antigravity 增加科学数据整理和引文核验工具",
+    "summary": "Google 为 Antigravity 的科学文献插件加入 Dataset Curator 与 Citation Checker。前者从论文 PDF、图表和补充材料中提取并整合数据，保留指向原始证据的链接；后者检查参考文献及其对论断的支持情况。官方将可追溯性与人机协作作为设计重点，这些辅助工具的输出仍需研究者核对，不能将自动核验结果等同于无误保证。",
+    "summary_source": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+    "kind": "研究工具更新"
   }
 }

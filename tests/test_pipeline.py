@@ -29,6 +29,29 @@ def paper(doi,title=None,**extra):
     p.update(extra);return p
 
 class SelectionTests(unittest.TestCase):
+    def test_internal_layers_require_human_reading_and_neural_measures(self):
+        p=paper('10.1/internal','Large Language Models Are Human-Like Internally',
+                abstract='Observed human data measure human sentence processing: reading times, gaze durations and N400 EEG signals. Internal layers of LLMs predict these measurements.')
+        self.assertTrue(relevant(p,1))
+        self.assertFalse(relevant(dict(p,publication_types=['Review']),1))
+        for abstract in (p['abstract'].replace('Observed human data','Model data').replace('EEG','model'),
+                         p['abstract'].replace('Internal layers','Final outputs'),
+                         p['abstract'].replace('reading times, gaze durations','token scores'),
+                         p['abstract'].replace('N400','token')):
+            self.assertFalse(relevant(dict(p,abstract=abstract),1))
+
+    def test_creative_diversity_requires_observed_human_comparison(self):
+        p=paper('10.1/diversity','Large language models are homogeneously creative',citations=5,
+                abstract='We compare human participants and LLMs on creativity tasks using semantic similarity.')
+        self.assertTrue(relevant(p,2));self.assertFalse(relevant(p,1))
+        self.assertFalse(relevant(dict(p,citations=4),2))
+        self.assertFalse(relevant(dict(p,publication_types=['Review']),2))
+        for abstract in (p['abstract'].replace('human participants','simulated human participants'),
+                         p['abstract'].replace('human participants','artificial agents'),
+                         p['abstract'].replace('creativity tasks','arithmetic tasks'),
+                         p['abstract'].replace('semantic similarity','model accuracy')):
+            self.assertFalse(relevant(dict(p,abstract=abstract),2))
+
     def test_identity_representation_requires_observed_human_studies(self):
         p=paper('10.1/identity','Language models can misportray and flatten identity groups',
                 abstract='Human studies with human participants across demographic identities evaluate LLM representations.')
