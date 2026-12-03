@@ -1,0 +1,340 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T09:43:23+08:00",
+  "label": "DAILY EDITION",
+  "papers": [
+    {
+      "type": "journal-article",
+      "title": "Constituent-constrained word prediction during language comprehension",
+      "doi": "10.1038/s41593-026-02272-6",
+      "url": "https://doi.org/10.1038/s41593-026-02272-6",
+      "journal": "Nature Neuroscience",
+      "publisher": "Springer Science and Business Media LLC",
+      "published": "2026-04-21",
+      "authors": "Zou et al.",
+      "citations": 10,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1038%2Fs41593-026-02272-6",
+      "slot": 1,
+      "freshness": "延伸阅读 · 较早发表",
+      "reason": "题录涉及语言模型与人的认知、行为或神经表征，适合追踪 LLM 对人的理解与建模。",
+      "evidence": "检索时间：2026-12-03；来源：Crossref；引用数 10，距发表 226 天。优先匹配期刊品牌与主题，再考虑新近程度和引用。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。",
+      "summary": "研究将大语言模型计算的词语惊异度与人类语言理解时的神经信号比较。三项普通话脑磁图实验发现，同一语法成分内部的惊异度相关反应强于跨越主要成分边界时的反应；边界确定性也会调节这一差异。行为测试和英语自然叙事的皮层电信号提供了补充证据。结果提示，人脑会按语法成分管理上下文，不能仅用最大化下一词预测准确率解释语言理解。",
+      "tag": "认知与行为建模",
+      "ranking_score": 8.0484,
+      "title_zh": "大脑的下一词预测受到语法成分边界约束",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/42014794/",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "type": "journal-article",
+      "title": "AI-mediated social support: the prospect of human–AI collaboration",
+      "doi": "10.1093/jcmc/zmaf013",
+      "url": "https://doi.org/10.1093/jcmc/zmaf013",
+      "journal": "Journal of Computer-Mediated Communication",
+      "publisher": "Oxford University Press (OUP)",
+      "published": "2025-07-14",
+      "authors": "Meng et al.",
+      "citations": 33,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1093%2Fjcmc%2Fzmaf013",
+      "publication_types": [],
+      "slot": 2,
+      "freshness": "延伸阅读 · 较早发表",
+      "reason": "使用人工智能研究人的认知、行为或脑机制，综合主题匹配、引用数与发表时间入选。",
+      "evidence": "检索时间：2026-12-03；来源：Crossref；引用数 33，距发表 507 天。评分依据公开题录、引用总数与发表时间。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。",
+      "summary": "研究观察173名参与者借助或不借助 GPT-4 撰写支持性消息，并由另外241人评价。直接采用或修改 AI 文本的消息更常包含信息和情感支持，这些特征与较高的帮助程度和真诚感评分相关；以 AI 建议为指导、由人撰写的消息比纯 AI 消息更容易包含个人经历，也被认为更真诚。研究测量的是消息特征与读者评价，未证明心理治疗效果。",
+      "tag": "研究人的人工智能工作",
+      "ranking_score": 11.7585,
+      "title_zh": "AI 辅助写安慰消息：协作方式影响读者对帮助程度与真诚感的评价",
+      "summary_source": "https://academic.oup.com/jcmc/article/30/4/zmaf013/8200809",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "type": "journal-article",
+      "title": "Global and regional cancer burden attributable to modifiable risk factors to inform prevention",
+      "doi": "10.1038/s41591-026-04219-7",
+      "url": "https://doi.org/10.1038/s41591-026-04219-7",
+      "journal": "Nature Medicine",
+      "publisher": "Springer Science and Business Media LLC",
+      "published": "2026-02-03",
+      "authors": "Fink et al.",
+      "citations": 110,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1038%2Fs41591-026-04219-7",
+      "slot": 3,
+      "freshness": "延伸阅读 · 较早发表",
+      "reason": "本次跨领域候选中热度评分最高的未读研究：公开记录 110 次引用，约 10.89 次 / 月。",
+      "evidence": "检索时间：2026-12-03；来源：Crossref；引用数 110，距发表 303 天。评分依据公开题录、引用总数与发表时间。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。",
+      "summary": "研究利用185个国家、36类癌症的 GLOBOCAN 数据，估计2022年癌症负担中30类可改变风险因素的贡献，并考虑暴露到发病的时间滞后与风险重叠。结果估计，1870万例新发病例中约710万例、即37.8%可归因于这些因素，主要贡献来自吸烟、感染和饮酒，且存在性别和地区差异。这是人群层面的归因估计，并不意味着个体病例都能通过单一措施避免。",
+      "tag": "跨学科 / 引用热度",
+      "ranking_score": 12.2298,
+      "title_zh": "全球癌症负担研究：约38%的新发病例可归因于可改变风险因素",
+      "summary_source": "https://www.nature.com/articles/s41591-026-04219-7",
+      "summary_method": "人工核对公开原文"
+    }
+  ],
+  "news": [
+    {
+      "company": "OpenAI",
+      "kind": "研究报告",
+      "published": "2026-12-02",
+      "title": "The demand for frontier intelligence",
+      "summary": "OpenAI 经济研究报告分析 ChatGPT Business 与 Enterprise 用户的模型使用。样本中，4月20日至11月22日期间，活跃用户每周向大型推理模型发送的请求增至原来的3.5倍，总请求增至1.4倍。工程和 IT 等技术岗位使用更频繁；部门基准能力提升与使用份额增长存在相关性，但不能据此证明模型升级导致生产率提高。这是公司研究报告，归入动态栏目。",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "source_feed": "https://openai.com/news/rss.xml",
+      "title_zh": "OpenAI 报告：企业用户对大型推理模型的使用增长",
+      "summary_source": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "company": "NVIDIA",
+      "kind": "科研合作进展",
+      "published": "2026-12-02",
+      "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+      "summary": "在 GTC 华盛顿活动中，美国能源部的 Darío Gil 与英伟达的 Ian Buck 回顾 Genesis Mission。官方称，70家合作方承诺提供合计25亿美元的算力、模型访问等资源，英伟达参与170多个第一阶段项目及全部14个第二阶段重大挑战。讨论聚焦开放模型、科研智能体和聚变数字孪生；这些投入承诺与研究目标不等同于已经兑现的科学成果。",
+      "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+      "source_feed": "https://blogs.nvidia.com/feed/",
+      "title_zh": "美国能源部与英伟达回顾 Genesis 科研计划首年进展",
+      "summary_source": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "company": "OpenAI",
+      "kind": "客户应用案例",
+      "published": "2026-12-02",
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "summary": "OpenAI 发布日本企业 Leave a Nest 的客户案例：其 CIO 的 dot 助手结合工作信息发现演示文稿中的过期说明，并提出修改建议。公司也在 Slack 中汇总员工 ChatGPT 用量，由 CIO 审核请求后指示助手调整个人额度。截至11月10日，集团有44个活跃 dots。内容是客户自述的工作流程案例，未提供独立对照的效率评估。",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "source_feed": "https://openai.com/news/rss.xml",
+      "title_zh": "Leave a Nest 分享用 AI 助手发现过期幻灯片和处理 IT 请求的案例",
+      "summary_source": "https://openai.com/business/customer-stories/leave-a-nest",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "company": "NVIDIA",
+      "kind": "智能体安全合作",
+      "published": "2026-12-01",
+      "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+      "summary": "英伟达在 GTC 介绍 OpenShell 与自托管 Claude Managed Agents 的集成，用权限控制限制智能体访问企业系统、数据及外部服务。CrowdStrike 也在评估 Groq 3 LPX 对 SafeMind 安全模型推理的加速，并推进 Falcon Guardian 与 OpenShell 的集成。相关性能数字属于公司在指定系统上的报告，不能视为所有智能体已具备同等安全保障。",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+      "source_feed": "https://blogs.nvidia.com/feed/",
+      "title_zh": "英伟达介绍 Claude 智能体权限控制与低延迟安全评估合作",
+      "summary_source": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "company": "Google DeepMind",
+      "kind": "模型 / 产品更新",
+      "published": "2026-11-18",
+      "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+      "summary": "Google 介绍 Gemini 4 Live 和 Gemini 4 Live Translate，分别面向实时语音交互与70多种语言的即时翻译。官方称，前者首段音频延迟降至0.39秒，并支持可调思考强度、主动视频和自定义声音；开发者可使用2000多种预设声音。模型正分批进入应用和开发接口，部分企业与眼镜端功能仍待推出；速度与准确率提升来自官方评测。",
+      "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+      "source_feed": "https://deepmind.google/blog/rss.xml",
+      "title_zh": "Google 发布 Gemini 4 Live 与实时语音翻译模型",
+      "summary_source": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+      "summary_method": "人工核对公开原文"
+    }
+  ],
+  "notices": [
+    "本期有 1 个来源暂时不可用，内容来自其余可用来源。"
+  ],
+  "sources": [
+    {
+      "source": "AI cognitive strategies",
+      "ok": true,
+      "items": 65
+    },
+    {
+      "source": "Human decision models",
+      "ok": true,
+      "items": 124
+    },
+    {
+      "source": "AI human judgement",
+      "ok": true,
+      "items": 83
+    },
+    {
+      "source": "AI personality correlations",
+      "ok": true,
+      "items": 77
+    },
+    {
+      "source": "LLM human modelling",
+      "ok": true,
+      "items": 74
+    },
+    {
+      "source": "Human reasoning models",
+      "ok": true,
+      "items": 81
+    },
+    {
+      "source": "LLM human memory",
+      "ok": true,
+      "items": 100
+    },
+    {
+      "source": "LLM human concepts",
+      "ok": true,
+      "items": 112
+    },
+    {
+      "source": "Human visual representations",
+      "ok": true,
+      "items": 119
+    },
+    {
+      "source": "Human sentence representations",
+      "ok": true,
+      "items": 100
+    },
+    {
+      "source": "LLM social norms",
+      "ok": true,
+      "items": 72
+    },
+    {
+      "source": "LLM belief modelling",
+      "ok": true,
+      "items": 97
+    },
+    {
+      "source": "LLM social experiments",
+      "ok": true,
+      "items": 73
+    },
+    {
+      "source": "AI human empathy",
+      "ok": true,
+      "items": 73
+    },
+    {
+      "source": "LLM cognition",
+      "ok": true,
+      "items": 84
+    },
+    {
+      "source": "AI human behaviour",
+      "ok": true,
+      "items": 76
+    },
+    {
+      "source": "Human concept formation",
+      "ok": true,
+      "items": 103
+    },
+    {
+      "source": "AI human cognition impact",
+      "ok": true,
+      "items": 81
+    },
+    {
+      "source": "LLM brain alignment",
+      "ok": true,
+      "items": 91
+    },
+    {
+      "source": "Human interaction",
+      "ok": true,
+      "items": 68
+    },
+    {
+      "source": "AI personality prediction",
+      "ok": true,
+      "items": 121
+    },
+    {
+      "source": "LLM personality inference",
+      "ok": true,
+      "items": 53
+    },
+    {
+      "source": "LLM social reaction prediction",
+      "ok": true,
+      "items": 75
+    },
+    {
+      "source": "Human representational alignment",
+      "ok": true,
+      "items": 71
+    },
+    {
+      "source": "Neural models of cognition",
+      "ok": true,
+      "items": 137
+    },
+    {
+      "source": "Cross-discipline annual citations",
+      "ok": true,
+      "items": 92
+    },
+    {
+      "source": "AI human decisions",
+      "ok": true,
+      "items": 121
+    },
+    {
+      "source": "News OpenAI",
+      "ok": true,
+      "items": 59
+    },
+    {
+      "source": "News Google DeepMind",
+      "ok": true,
+      "items": 8
+    },
+    {
+      "source": "News NVIDIA",
+      "ok": true,
+      "items": 17
+    },
+    {
+      "source": "Indexed LLM human research",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "source": "News Microsoft Research",
+      "ok": true,
+      "items": 4
+    },
+    {
+      "source": "Page https://www.anthropic.com/news",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "source": "Page https://deepseek.com/en/news/",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "source": "News Qwen",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "source": "Page https://api-docs.deepseek.com/news/",
+      "ok": false,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "Cross-discipline recent citations",
+      "ok": true,
+      "items": 14
+    },
+    {
+      "source": "Indexed AI human research",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "source": "Verified full-text methods",
+      "ok": true,
+      "items": 2
+    }
+  ],
+  "candidate_count": 2007
+}

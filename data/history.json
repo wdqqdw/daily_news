@@ -2803,6 +2803,42 @@
         "url:https://doi.org/10.1038/s41591-026-04297-7"
       ],
       "doi": "10.1038/s41591-026-04297-7"
+    },
+    {
+      "first_pushed": "2026-12-03",
+      "title": "Constituent-constrained word prediction during language comprehension",
+      "url": "https://doi.org/10.1038/s41593-026-02272-6",
+      "keys": [
+        "doi:10.1038/s41593-026-02272-6",
+        "title:constituentconstrainedwordpredictionduringlanguagecomprehension",
+        "title:大脑的下一词预测受到语法成分边界约束",
+        "url:https://doi.org/10.1038/s41593-026-02272-6"
+      ],
+      "doi": "10.1038/s41593-026-02272-6"
+    },
+    {
+      "first_pushed": "2026-12-03",
+      "title": "AI-mediated social support: the prospect of human–AI collaboration",
+      "url": "https://doi.org/10.1093/jcmc/zmaf013",
+      "keys": [
+        "doi:10.1093/jcmc/zmaf013",
+        "title:aimediatedsocialsupporttheprospectofhumanaicollaboration",
+        "title:ai辅助写安慰消息协作方式影响读者对帮助程度与真诚感的评价",
+        "url:https://doi.org/10.1093/jcmc/zmaf013"
+      ],
+      "doi": "10.1093/jcmc/zmaf013"
+    },
+    {
+      "first_pushed": "2026-12-03",
+      "title": "Global and regional cancer burden attributable to modifiable risk factors to inform prevention",
+      "url": "https://doi.org/10.1038/s41591-026-04219-7",
+      "keys": [
+        "doi:10.1038/s41591-026-04219-7",
+        "title:globalandregionalcancerburdenattributabletomodifiableriskfactorstoinformprevention",
+        "title:全球癌症负担研究约38的新发病例可归因于可改变风险因素",
+        "url:https://doi.org/10.1038/s41591-026-04219-7"
+      ],
+      "doi": "10.1038/s41591-026-04219-7"
     }
   ],
   "news": [
@@ -6050,6 +6086,61 @@
         "url:https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models"
       ],
       "company": "NVIDIA"
+    },
+    {
+      "first_pushed": "2026-12-03",
+      "title": "The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "keys": [
+        "title:openai报告企业用户对大型推理模型的使用增长",
+        "title:thedemandforfrontierintelligence",
+        "url:https://openai.com/index/the-demand-for-frontier-intelligence"
+      ],
+      "company": "OpenAI"
+    },
+    {
+      "first_pushed": "2026-12-03",
+      "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+      "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+      "keys": [
+        "title:whatmattersisdoingitusdepartmentofenergysdaríogilandnvidiasianbuckongenesismissionsfirstyear",
+        "title:美国能源部与英伟达回顾genesis科研计划首年进展",
+        "url:https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26"
+      ],
+      "company": "NVIDIA"
+    },
+    {
+      "first_pushed": "2026-12-03",
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "keys": [
+        "title:howleaveanestsciocaughtanoutdatedslidewithhisdot",
+        "title:leaveanest分享用ai助手发现过期幻灯片和处理it请求的案例",
+        "url:https://openai.com/business/customer-stories/leave-a-nest"
+      ],
+      "company": "OpenAI"
+    },
+    {
+      "first_pushed": "2026-12-03",
+      "title": "NVIDIA’s Justin Boitano: Building the Technology Foundation for Safe, Secure Agents",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+      "keys": [
+        "title:nvidiasjustinboitanobuildingthetechnologyfoundationforsafesecureagents",
+        "title:英伟达介绍claude智能体权限控制与低延迟安全评估合作",
+        "url:https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security"
+      ],
+      "company": "NVIDIA"
+    },
+    {
+      "first_pushed": "2026-12-03",
+      "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+      "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+      "keys": [
+        "title:google发布gemini4live与实时语音翻译模型",
+        "title:introducinggemini4livegemini4livetranslate",
+        "url:https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate"
+      ],
+      "company": "Google DeepMind"
     }
   ]
 }
