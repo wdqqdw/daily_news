@@ -29,6 +29,30 @@ def paper(doi,title=None,**extra):
     p.update(extra);return p
 
 class SelectionTests(unittest.TestCase):
+    def test_constituent_prediction_requires_observed_neural_evidence(self):
+        p=paper('10.1/constituents','Constituent-constrained word prediction during language comprehension',citations=5,
+                abstract='Human participants listened to speech during magnetoencephalography. Large language models calculate word surprisal to explain neural responses across constituent boundaries.')
+        self.assertTrue(relevant(p,1));self.assertTrue(relevant(p,2))
+        self.assertFalse(relevant(dict(p,citations=4),2))
+        for slot in (1,2):
+            self.assertFalse(relevant(dict(p,publication_types=['Review']),slot))
+            for abstract in (p['abstract'].replace('Human participants','Simulated human participants'),
+                             p['abstract'].replace('magnetoencephalography','model evaluation'),
+                             p['abstract'].replace('word surprisal','token accuracy'),
+                             p['abstract'].replace('Large language models','An acoustic model')):
+                self.assertFalse(relevant(dict(p,abstract=abstract),slot))
+
+    def test_social_support_requires_human_message_evaluations(self):
+        p=paper('10.1/support','AI-mediated social support: the prospect of human-AI collaboration',citations=5,
+                abstract='Human participants write support messages with GPT-4. Other human participants rate their helpfulness and authenticity.')
+        self.assertTrue(relevant(p,2));self.assertFalse(relevant(p,1))
+        self.assertFalse(relevant(dict(p,citations=4),2))
+        self.assertFalse(relevant(dict(p,publication_types=['Review']),2))
+        for abstract in (p['abstract'].replace('Human participants','Simulated human participants').replace('human participants','simulated human participants'),
+                         p['abstract'].replace('helpfulness and authenticity','token accuracy'),
+                         p['abstract'].replace('GPT-4','a text editor')):
+            self.assertFalse(relevant(dict(p,abstract=abstract),2))
+
     def test_internal_layers_require_human_reading_and_neural_measures(self):
         p=paper('10.1/internal','Large Language Models Are Human-Like Internally',
                 abstract='Observed human data measure human sentence processing: reading times, gaze durations and N400 EEG signals. Internal layers of LLMs predict these measurements.')

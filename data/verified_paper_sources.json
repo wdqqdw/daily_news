@@ -752,5 +752,21 @@
     "notes": "The original PNAS Nexus research compares 102 human participants with 22 LLMs on three verbal creativity tasks: the alternative uses task, divergent association task and forward flow. It measures population-level response diversity through semantic similarity. LLM responses resemble other LLM responses more than human responses resemble other human responses, including after controls for model-family overlap and response structure. The experiments compare outputs on standardized tasks rather than measuring the long-term causal effect of AI assistance on human creativity. The publisher records publication on 24 March 2026.",
     "checked_on": "2026-12-02",
     "discover": true
+  },
+  "10.1038/s41593-026-02272-6": {
+    "doi": "10.1038/s41593-026-02272-6",
+    "title": "Constituent-constrained word prediction during language comprehension",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42014794/",
+    "checked_on": "2026-12-03",
+    "discover": true,
+    "notes": "The authors compare large language model word surprisal with neural responses from human participants during language comprehension. Three magnetoencephalography experiments with Mandarin speakers find stronger surprisal-related responses within constituents than across major boundaries. Boundary certainty modulates this effect. Behavioural tests and existing electrocorticography recordings of English narratives provide converging evidence, although very slow speech changes the behavioural pattern. The findings suggest that human language processing balances prediction with constituent-level context management, rather than solely maximizing next-word accuracy. Nature Neuroscience published this research Article on 21 April 2026."
+  },
+  "10.1093/jcmc/zmaf013": {
+    "doi": "10.1093/jcmc/zmaf013",
+    "title": "AI-mediated social support: the prospect of human–AI collaboration",
+    "source": "https://academic.oup.com/jcmc/article/30/4/zmaf013/8200809",
+    "checked_on": "2026-12-03",
+    "discover": true,
+    "notes": "Human participants write support messages with optional GPT-4 assistance; other human participants rate helpfulness and authenticity. The study analyses 173 writers and 241 independent viewers. Human-only, AI-only, modified-AI and AI-guided patterns differ in message features. AI-only and modified-AI messages more often contain informational and emotional support; AI-guided writing more often includes reciprocal self-disclosure than AI-only writing. These features relate to viewer evaluations, with AI-guided messages perceived as more authentic than AI-only messages. This is an empirical study of human communication and judgements, not evidence of clinical benefit or of AI experiencing empathy."
   }
 }

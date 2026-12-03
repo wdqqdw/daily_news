@@ -344,6 +344,14 @@ def relevant(p, slot):
                               and re.search(r'\b(?:estimat\w*|predict\w*|simulat\w*)\b',conversation_source,re.I))
     # Lexical organization is language cognition when tested against real people.
     human_lexical = re.search(r'\blexical organi[sz]ation\b',title,re.I) and observed_comparison
+    # Constituent-boundary experiments test LLM predictions of human language
+    # processing even without "human" in the title. Require recorded neural
+    # responses and a surprisal comparison, not model-only token prediction.
+    constituent_prediction = (re.search(r'\bconstituent.constrained word prediction\b',title,re.I)
+                              and observed_comparison
+                              and re.search(r'\b(?:magnetoencephalography|electrocorticography|MEG|ECoG)\b',conversation_source,re.I)
+                              and re.search(r'\bsurprisal\b',conversation_source,re.I)
+                              and LLM.search(conversation_source))
     if slot == 1:
         # An LLM narrating another model's predictions does not model people.
         if LLM_REPORTING_ONLY.search(p.get('abstract','')):return False
@@ -360,6 +368,7 @@ def relevant(p, slot):
                              and re.search(r'\bN400\b',text,re.I))
         if internal_language and LLM.search(text):return True
         if human_event_segmentation:return True
+        if constituent_prediction:return True
         # Population representation is a human-modelling question when real
         # participants evaluate demographic portrayals in empirical studies.
         identity_representation = (re.search(r'\bidentity groups\b',title,re.I)
@@ -517,6 +526,16 @@ def relevant(p, slot):
     if slot == 2:
         text = title + ' ' + p.get('abstract','')[:1400]
         if human_event_segmentation:return p.get('citations',0)>=5
+        if constituent_prediction:return p.get('citations',0)>=5
+        # Social-support writing studies measure human communication and
+        # judgements when real people create and evaluate the messages.
+        social_support = (re.search(r'\bAI.mediated social support\b',title,re.I)
+                          and observed_comparison
+                          and re.search(r'\bsupport messages\b',text,re.I)
+                          and re.search(r'\bhelpfulness\b',text,re.I)
+                          and re.search(r'\bauthenticity\b',text,re.I)
+                          and re.search(r'\b(?:rat\w*|evaluat\w*)\b',text,re.I))
+        if social_support and LLM.search(text):return p.get('citations',0)>=5
         # Writing-assistant studies can measure human attitude change without
         # naming humans in the title. Retain real-data and influence gates.
         writing_attitudes = (re.search(r'\bwriting assistants?\b',title,re.I)
