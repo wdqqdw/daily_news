@@ -2839,6 +2839,42 @@
         "url:https://doi.org/10.1038/s41591-026-04219-7"
       ],
       "doi": "10.1038/s41591-026-04219-7"
+    },
+    {
+      "first_pushed": "2026-12-04",
+      "title": "A large-scale evaluation of commonsense knowledge in humans and large language models",
+      "url": "https://doi.org/10.1093/pnasnexus/pgag029",
+      "keys": [
+        "doi:10.1093/pnasnexus/pgag029",
+        "title:alargescaleevaluationofcommonsenseknowledgeinhumansandlargelanguagemodels",
+        "title:模型能代表人群的常识判断吗35个语言模型与真实调查对照",
+        "url:https://doi.org/10.1093/pnasnexus/pgag029"
+      ],
+      "doi": "10.1093/pnasnexus/pgag029"
+    },
+    {
+      "first_pushed": "2026-12-04",
+      "title": "Do Large Language Models Produce Diverse Design Concepts? A Comparative Study with Human-Crowdsourced Solutions",
+      "url": "https://doi.org/10.1115/1.4067332",
+      "keys": [
+        "doi:10.1115/1.4067332",
+        "title:dolargelanguagemodelsproducediversedesignconceptsacomparativestudywithhumancrowdsourcedsolutions",
+        "title:设计创意多样性对照人类众包方案比gpt4方案更分散",
+        "url:https://doi.org/10.1115/1.4067332"
+      ],
+      "doi": "10.1115/1.4067332"
+    },
+    {
+      "first_pushed": "2026-12-04",
+      "title": "Little red dots as young supermassive black holes in dense ionized cocoons",
+      "url": "https://doi.org/10.1038/s41586-025-09900-4",
+      "keys": [
+        "doi:10.1038/s41586-025-09900-4",
+        "title:littlereddotsasyoungsupermassiveblackholesindenseionizedcocoons",
+        "title:韦布望远镜光谱支持小红点是被致密气体包裹的年轻黑洞",
+        "url:https://doi.org/10.1038/s41586-025-09900-4"
+      ],
+      "doi": "10.1038/s41586-025-09900-4"
     }
   ],
   "news": [
@@ -6141,6 +6177,72 @@
         "url:https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate"
       ],
       "company": "Google DeepMind"
+    },
+    {
+      "first_pushed": "2026-12-04",
+      "title": "Qwen Code · Release v0.29.4",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.4",
+      "keys": [
+        "title:qwencode0294加强服务加密定时任务分发与工具异常处理",
+        "title:qwencodereleasev0294",
+        "url:https://github.com/QwenLM/qwen-code/releases/tag/v0.29.4"
+      ],
+      "company": "Qwen"
+    },
+    {
+      "first_pushed": "2026-12-04",
+      "title": "How we measure alignment",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "keys": [
+        "title:howwemeasurealignment",
+        "title:openai介绍结合固定评测运行监测和对抗审计衡量模型对齐",
+        "url:https://openai.com/index/how-we-measure-alignment"
+      ],
+      "company": "OpenAI"
+    },
+    {
+      "first_pushed": "2026-12-04",
+      "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+      "keys": [
+        "title:nvidiasgiladshainerthenetworkconnectsracksofserversintoonecomputer",
+        "title:英伟达介绍五类ai数据中心网络与共封装光学部署案例",
+        "url:https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer"
+      ],
+      "company": "NVIDIA"
+    },
+    {
+      "first_pushed": "2026-12-04",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "keys": [
+        "title:intuitandopenaibuildnightfalcontosecurecomplexworkflows",
+        "title:intuit与openai开源nightfalcon审查跨服务业务流程的安全缺口",
+        "url:https://openai.com/business/customer-stories/intuit"
+      ],
+      "company": "OpenAI"
+    },
+    {
+      "first_pushed": "2026-12-04",
+      "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+      "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
+      "keys": [
+        "title:lightswitchtodimmernvidiasvladimirtroyandwarrenbarkleyondatacentersthatworkwiththegrid",
+        "title:英伟达展示通过调节ai工作负载响应电网供需的方案",
+        "url:https://blogs.nvidia.com/blog/grid-data-centers"
+      ],
+      "company": "NVIDIA"
+    },
+    {
+      "first_pushed": "2026-12-04",
+      "title": "Qwen Code · Release v0.29.3",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.3",
+      "keys": [
+        "title:qwencode0293补齐中文界面并改进托管会话可靠性",
+        "title:qwencodereleasev0293",
+        "url:https://github.com/QwenLM/qwen-code/releases/tag/v0.29.3"
+      ],
+      "company": "Qwen"
     }
   ]
 }
