@@ -369,6 +369,14 @@ def relevant(p, slot):
         if internal_language and LLM.search(text):return True
         if human_event_segmentation:return True
         if constituent_prediction:return True
+        # Population common sense is human belief modelling when model
+        # agreement distributions are checked against observed respondents.
+        common_sense = (re.search(r'\bcommonsense knowledge\b',title,re.I)
+                        and observed_comparison
+                        and re.search(r'\bhuman (?:beliefs|judgments|judgements)\b',text,re.I)
+                        and re.search(r'\b(?:population|distributions?)\b',text,re.I)
+                        and re.search(r'\b(?:predict\w*|simulat\w*|correlat\w*|compar\w*)\b',text,re.I))
+        if common_sense and LLM.search(text):return True
         # Population representation is a human-modelling question when real
         # participants evaluate demographic portrayals in empirical studies.
         identity_representation = (re.search(r'\bidentity groups\b',title,re.I)
@@ -536,6 +544,14 @@ def relevant(p, slot):
                           and re.search(r'\bauthenticity\b',text,re.I)
                           and re.search(r'\b(?:rat\w*|evaluat\w*)\b',text,re.I))
         if social_support and LLM.search(text):return p.get('citations',0)>=5
+        # Compare creative design diversity with real human-generated ideas,
+        # rather than treating model-only design generation as human research.
+        design_diversity = (re.search(r'\bdiverse design concepts\b',title,re.I)
+                            and observed_comparison
+                            and re.search(r'\bhuman.crowdsourced solutions\b',text,re.I)
+                            and re.search(r'\bdiversity metrics\b',text,re.I)
+                            and re.search(r'\bcompar\w*\b',text,re.I))
+        if design_diversity and LLM.search(text):return p.get('citations',0)>=5
         # Writing-assistant studies can measure human attitude change without
         # naming humans in the title. Retain real-data and influence gates.
         writing_attitudes = (re.search(r'\bwriting assistants?\b',title,re.I)

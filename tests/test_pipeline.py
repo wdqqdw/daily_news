@@ -29,6 +29,27 @@ def paper(doi,title=None,**extra):
     p.update(extra);return p
 
 class SelectionTests(unittest.TestCase):
+    def test_common_sense_requires_observed_population_beliefs(self):
+        p=paper('10.1/common-sense','Commonsense knowledge in humans and large language models',
+                abstract='Human participants report human judgments. We compare LLM simulated population distributions with observed human beliefs.')
+        self.assertTrue(relevant(p,1))
+        self.assertFalse(relevant(dict(p,publication_types=['Review']),1))
+        for abstract in (p['abstract'].replace('Human participants','Simulated human participants'),
+                         p['abstract'].replace('human judgments','model outputs').replace('human beliefs','token scores'),
+                         'LLMs score commonsense benchmarks without a human comparison.'):
+            self.assertFalse(relevant(dict(p,abstract=abstract),1))
+
+    def test_design_diversity_requires_observed_human_designs_and_impact(self):
+        p=paper('10.1/designs','Do Large Language Models Produce Diverse Design Concepts?',citations=5,
+                abstract='We compare GPT-4 outputs with human-crowdsourced solutions from human participants using diversity metrics.')
+        self.assertTrue(relevant(p,2));self.assertFalse(relevant(p,1))
+        self.assertFalse(relevant(dict(p,citations=4),2))
+        self.assertFalse(relevant(dict(p,publication_types=['Review']),2))
+        for abstract in (p['abstract'].replace('human participants','simulated human participants'),
+                         p['abstract'].replace('human-crowdsourced solutions','synthetic solutions'),
+                         p['abstract'].replace('diversity metrics','token accuracy')):
+            self.assertFalse(relevant(dict(p,abstract=abstract),2))
+
     def test_constituent_prediction_requires_observed_neural_evidence(self):
         p=paper('10.1/constituents','Constituent-constrained word prediction during language comprehension',citations=5,
                 abstract='Human participants listened to speech during magnetoencephalography. Large language models calculate word surprisal to explain neural responses across constituent boundaries.')

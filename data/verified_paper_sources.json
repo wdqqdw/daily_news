@@ -768,5 +768,21 @@
     "checked_on": "2026-12-03",
     "discover": true,
     "notes": "Human participants write support messages with optional GPT-4 assistance; other human participants rate helpfulness and authenticity. The study analyses 173 writers and 241 independent viewers. Human-only, AI-only, modified-AI and AI-guided patterns differ in message features. AI-only and modified-AI messages more often contain informational and emotional support; AI-guided writing more often includes reciprocal self-disclosure than AI-only writing. These features relate to viewer evaluations, with AI-guided messages perceived as more authentic than AI-only messages. This is an empirical study of human communication and judgements, not evidence of clinical benefit or of AI experiencing empathy."
+  },
+  "10.1093/pnasnexus/pgag029": {
+    "doi": "10.1093/pnasnexus/pgag029",
+    "title": "A large-scale evaluation of commonsense knowledge in humans and large language models",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12947942/",
+    "checked_on": "2026-12-04",
+    "discover": true,
+    "notes": "The study compares 35 large language models with observed human judgments from 2,046 English-speaking US human participants on 4,407 statements. It evaluates both individual agreement with majority beliefs and simulated population distributions of human beliefs. Most models score below the human median; correlations with population judgments reach only 0.43, below human split-half reliability of 0.60. Smaller open-weight models can match or exceed larger proprietary models on these measures. The results concern this sampled population and tested models, not universal cultural knowledge. PNAS Nexus published this original research on 16 February 2026."
+  },
+  "10.1115/1.4067332": {
+    "doi": "10.1115/1.4067332",
+    "title": "Do Large Language Models Produce Diverse Design Concepts? A Comparative Study with Human-Crowdsourced Solutions",
+    "source": "https://codesign.berkeley.edu/papers/ma-llmdiverse-JCISE/",
+    "checked_on": "2026-12-04",
+    "discover": true,
+    "notes": "The authors compare 4,000 GPT-4 design solutions with human-crowdsourced solutions from human participants, using the same diversity metrics. Five design topics each have 100 human solutions collected in an earlier study, before widespread LLM use. Parameter settings and prompting methods are varied. Human-generated designs consistently have higher diversity scores across the tested topics, with semantic differences varying by topic. This comparison studies creative cognition through real human design outputs; it does not show that AI use causally reduces designers creativity. The journal article was first published online on 23 December 2024."
   }
 }
