@@ -29,6 +29,17 @@ def paper(doi,title=None,**extra):
     p.update(extra);return p
 
 class SelectionTests(unittest.TestCase):
+    def test_speech_bci_requires_real_human_recordings_and_ai_decoder(self):
+        p=paper('10.1/speech-bci','Real-time decoding of Chinese using brain-computer interface',citations=5,
+                abstract='A human participant reads speech aloud. ECoG recordings train neural networks to decode syllables.')
+        self.assertTrue(relevant(p,2));self.assertFalse(relevant(p,1))
+        self.assertFalse(relevant(dict(p,citations=4),2))
+        self.assertFalse(relevant(dict(p,publication_types=['Review']),2))
+        for abstract in (p['abstract'].replace('human participant','simulated human participant'),
+                         p['abstract'].replace('ECoG recordings','synthetic ECoG recordings'),
+                         p['abstract'].replace('neural networks','a fixed lookup table')):
+            self.assertFalse(relevant(dict(p,abstract=abstract),2))
+
     def test_common_sense_requires_observed_population_beliefs(self):
         p=paper('10.1/common-sense','Commonsense knowledge in humans and large language models',
                 abstract='Human participants report human judgments. We compare LLM simulated population distributions with observed human beliefs.')

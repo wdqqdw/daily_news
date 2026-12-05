@@ -552,6 +552,18 @@ def relevant(p, slot):
                             and re.search(r'\bdiversity metrics\b',text,re.I)
                             and re.search(r'\bcompar\w*\b',text,re.I))
         if design_diversity and LLM.search(text):return p.get('citations',0)>=5
+        # Speech BCIs study human language through measured neural recordings.
+        # Require actual participants and an AI decoder, not simulated signals
+        # or a language model merely attached as an output application.
+        human_speech_decoder = (re.search(r'\bbrain.computer interfaces?\b',title,re.I)
+                                and re.search(r'\bdecod\w*\b',title,re.I)
+                                and observed_comparison
+                                and re.search(r'\bhuman (?:participants?|subjects?)\b',conversation_source,re.I)
+                                and re.search(r'\b(?:ECoG|EEG|electrocorticograph\w*)\b',text,re.I)
+                                and re.search(r'\b(?:speech|syllables?)\b',text,re.I)
+                                and re.search(r'\b(?:neural networks?|LSTM|transformers?)\b',text,re.I)
+                                and not re.search(r'\b(?:synthetic|simulated) (?:ECoG|EEG|neural signals?|brain recordings?)\b',text,re.I))
+        if human_speech_decoder:return p.get('citations',0)>=5
         # Writing-assistant studies can measure human attitude change without
         # naming humans in the title. Retain real-data and influence gates.
         writing_attitudes = (re.search(r'\bwriting assistants?\b',title,re.I)

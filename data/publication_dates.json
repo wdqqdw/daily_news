@@ -150,5 +150,10 @@
     "published": "2026-08-29",
     "source": "https://www.nejm.org/doi/full/10.1056/nejmoa2607314",
     "reason": "The NEJM original article states this first online publication date. Crossref supplies the later October issue date."
+  },
+  "10.1126/sciadv.adz9968": {
+    "published": "2025-11-05",
+    "source": "https://www.science.org/doi/10.1126/sciadv.adz9968",
+    "reason": "Publisher research article gives 5 November 2025 as publication date; Crossref supplies the later 7 November issue date."
   }
 }

@@ -784,5 +784,21 @@
     "checked_on": "2026-12-04",
     "discover": true,
     "notes": "The authors compare 4,000 GPT-4 design solutions with human-crowdsourced solutions from human participants, using the same diversity metrics. Five design topics each have 100 human solutions collected in an earlier study, before widespread LLM use. Parameter settings and prompting methods are varied. Human-generated designs consistently have higher diversity scores across the tested topics, with semantic differences varying by topic. This comparison studies creative cognition through real human design outputs; it does not show that AI use causally reduces designers creativity. The journal article was first published online on 23 December 2024."
+  },
+  "10.1073/pnas.2600317123": {
+    "doi": "10.1073/pnas.2600317123",
+    "title": "Sensory context improves language prediction in humans and LLMs",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42647129/",
+    "checked_on": "2026-12-05",
+    "discover": true,
+    "notes": "The study compares large language models with 1500 human participants predicting content words in narratives, with 500 people in each of text, audio, and audiovisual conditions. Human predictions were more accurate than model predictions in the tested settings. Adding sensory context improved human accuracy and agreement, while reducing alignment with text-based LLMs. Prosody partly explained these differences. Adding sensory information to models improved next-word prediction and learning efficiency. These are measured language-prediction results, not proof that models reproduce all human cognition."
+  },
+  "10.1126/sciadv.adz9968": {
+    "doi": "10.1126/sciadv.adz9968",
+    "title": "Real-time decoding of full-spectrum Chinese using brain-computer interface",
+    "source": "https://www.science.org/doi/10.1126/sciadv.adz9968",
+    "checked_on": "2026-12-05",
+    "discover": true,
+    "notes": "A human participant undergoing epilepsy monitoring read Mandarin speech while 256-channel ECoG recordings were collected. Neural networks, including a four-layer LSTM decoder, predicted syllables and tones from measured neural signals. Offline identification across 394 syllables reached median accuracy 71.2%. Real-time sentence decoding combined the decoder with a 3-gram language model; audio supplied speech onset in that experiment. The single-participant demonstration does not establish efficacy for people with paralysis. The publisher dates first publication to 5 November 2025."
   }
 }
