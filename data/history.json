@@ -2875,6 +2875,42 @@
         "url:https://doi.org/10.1038/s41586-025-09900-4"
       ],
       "doi": "10.1038/s41586-025-09900-4"
+    },
+    {
+      "first_pushed": "2026-12-05",
+      "title": "Sensory context improves language prediction in humans and LLMs",
+      "url": "https://doi.org/10.1073/pnas.2600317123",
+      "keys": [
+        "doi:10.1073/pnas.2600317123",
+        "title:sensorycontextimproveslanguagepredictioninhumansandllms",
+        "title:感官情境让人更准确预测语言也能改善语言模型的预测",
+        "url:https://doi.org/10.1073/pnas.2600317123"
+      ],
+      "doi": "10.1073/pnas.2600317123"
+    },
+    {
+      "first_pushed": "2026-12-05",
+      "title": "Real-time decoding of full-spectrum Chinese using brain-computer interface",
+      "url": "https://doi.org/10.1126/sciadv.adz9968",
+      "keys": [
+        "doi:10.1126/sciadv.adz9968",
+        "title:realtimedecodingoffullspectrumchineseusingbraincomputerinterface",
+        "title:神经网络从皮层脑信号解码中文音节完成单人实时句子演示",
+        "url:https://doi.org/10.1126/sciadv.adz9968"
+      ],
+      "doi": "10.1126/sciadv.adz9968"
+    },
+    {
+      "first_pushed": "2026-12-05",
+      "title": "Co3O4 as full-solar-spectrum photocatalyst for selective methane conversion through reactive oxygen species control",
+      "url": "https://doi.org/10.1038/s41929-025-01471-x",
+      "keys": [
+        "doi:10.1038/s41929-025-01471-x",
+        "title:co3o4asfullsolarspectrumphotocatalystforselectivemethaneconversionthroughreactiveoxygenspeciescontrol",
+        "title:钯与四氧化三钴界面调控活性氧提高光催化甲烷制乙烷选择性",
+        "url:https://doi.org/10.1038/s41929-025-01471-x"
+      ],
+      "doi": "10.1038/s41929-025-01471-x"
     }
   ],
   "news": [
@@ -6243,6 +6279,50 @@
         "url:https://github.com/QwenLM/qwen-code/releases/tag/v0.29.3"
       ],
       "company": "Qwen"
+    },
+    {
+      "first_pushed": "2026-12-05",
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "keys": [
+        "title:expandingaiaccessforcaliforniaspublicservants",
+        "title:openai与加州达成州级协议为符合条件的政府机构提供企业版优惠",
+        "url:https://openai.com/index/expanding-ai-access-california-government"
+      ],
+      "company": "OpenAI"
+    },
+    {
+      "first_pushed": "2026-12-05",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "keys": [
+        "title:sierracompletes3monthsofworkin2dayswithcodex",
+        "title:sierra分享用codex两天完成内部平台权限改造的案例",
+        "url:https://openai.com/business/customer-stories/sierra-internal-ai-codex"
+      ],
+      "company": "OpenAI"
+    },
+    {
+      "first_pushed": "2026-12-05",
+      "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+      "keys": [
+        "title:nvidiassamstanwycksuperintelligencesimulationanderrorcorrectionbreakthroughsacceleratethequantumtimeline",
+        "title:英伟达展示低延迟推理硬件用于量子纠错的初步结果",
+        "url:https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum"
+      ],
+      "company": "NVIDIA"
+    },
+    {
+      "first_pushed": "2026-12-05",
+      "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+      "keys": [
+        "title:nvidiasrorykelleherinhealthcareaiagentsheadtothebedsideandthebench",
+        "title:英伟达分享医疗影像药物设计与护理中的专业ai应用进展",
+        "url:https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare"
+      ],
+      "company": "NVIDIA"
     }
   ]
 }

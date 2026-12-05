@@ -1,0 +1,328 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T09:47:43+08:00",
+  "label": "DAILY EDITION",
+  "papers": [
+    {
+      "type": "journal-article",
+      "title": "Sensory context improves language prediction in humans and LLMs",
+      "doi": "10.1073/pnas.2600317123",
+      "url": "https://doi.org/10.1073/pnas.2600317123",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "publisher": "National Academy of Sciences",
+      "published": "2026-08-26",
+      "authors": "Botch et al.",
+      "citations": 0,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1073%2Fpnas.2600317123",
+      "slot": 1,
+      "freshness": "近期研究 · 其他期刊补充",
+      "reason": "题录涉及语言模型与人的认知、行为或神经表征，适合追踪 LLM 对人的理解与建模。",
+      "evidence": "检索时间：2026-12-05；来源：Crossref；引用数 0，距发表 101 天。优先匹配期刊品牌与主题，再考虑新近程度和引用。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。",
+      "summary": "研究让1500名参与者分别根据文字、音频或视听叙事预测接下来的实词，并与大语言模型比较。所测条件下，人类预测总体更准确；声音和视听信息提升了人的准确率与一致性，却降低了其与纯文本模型的相似程度，语调韵律解释了部分差异。把感官信息加入模型也改善了下一词预测和学习效率，提示单靠文字评测难以完整刻画人类语言加工。",
+      "tag": "认知与行为建模",
+      "ranking_score": 2.7117,
+      "title_zh": "感官情境让人更准确预测语言，也能改善语言模型的预测",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/42647129/",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "type": "journal-article",
+      "title": "Real-time decoding of full-spectrum Chinese using brain-computer interface",
+      "doi": "10.1126/sciadv.adz9968",
+      "url": "https://doi.org/10.1126/sciadv.adz9968",
+      "journal": "Science Advances",
+      "publisher": "American Association for the Advancement of Science (AAAS)",
+      "published": "2025-11-05",
+      "authors": "Qian et al.",
+      "citations": 25,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1126%2Fsciadv.adz9968",
+      "publication_date_source": "https://www.science.org/doi/10.1126/sciadv.adz9968",
+      "slot": 2,
+      "freshness": "延伸阅读 · 较早发表",
+      "reason": "使用人工智能研究人的认知、行为或脑机制，综合主题匹配、引用数与发表时间入选。",
+      "evidence": "检索时间：2026-12-05；来源：Crossref；引用数 25，距发表 395 天。评分依据公开题录、引用总数与发表时间。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。发表日期已按经来源核实的首次在线日期校正。",
+      "summary": "研究采集一名接受癫痫监测的参与者朗读时的256通道皮层脑电，用 LSTM 等神经网络解码音节和声调。对394个音节的离线识别，中位准确率达71.2%；加入三元语言模型后，实时句子的字符准确率为73.1%。实时测试仍用声音确定说话起点，且主要结果来自单人，不能据此认定系统已经适用于瘫痪或失语患者。",
+      "tag": "研究人的人工智能工作",
+      "ranking_score": 11.1086,
+      "title_zh": "神经网络从皮层脑信号解码中文音节，完成单人实时句子演示",
+      "summary_source": "https://www.science.org/doi/10.1126/sciadv.adz9968",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "type": "journal-article",
+      "title": "Co3O4 as full-solar-spectrum photocatalyst for selective methane conversion through reactive oxygen species control",
+      "doi": "10.1038/s41929-025-01471-x",
+      "url": "https://doi.org/10.1038/s41929-025-01471-x",
+      "journal": "Nature Catalysis",
+      "publisher": "Springer Science and Business Media LLC",
+      "published": "2026-01-23",
+      "authors": "Xu et al.",
+      "citations": 109,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1038%2Fs41929-025-01471-x",
+      "slot": 3,
+      "freshness": "延伸阅读 · 较早发表",
+      "reason": "本次跨领域候选中热度评分最高的未读研究：公开记录 109 次引用，约 10.35 次 / 月。",
+      "evidence": "检索时间：2026-12-05；来源：Crossref；引用数 109，距发表 316 天。评分依据公开题录、引用总数与发表时间。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。",
+      "summary": "研究在金属有机框架衍生的四氧化三钴上负载钯，构建促进电荷分离的界面，并抑制易造成过度氧化的活性氧物种。论文报告，温和实验条件下乙烷生成速率达每克催化剂每小时16.1毫摩尔，选择性约96.2%。这仍是催化材料实验，未证明工业规模经济性。出版社勘误修正了一组图谱数据误配，作者称重拟合后定量分析和结论不变。",
+      "tag": "跨学科 / 引用热度",
+      "ranking_score": 12.074,
+      "title_zh": "钯与四氧化三钴界面调控活性氧，提高光催化甲烷制乙烷选择性",
+      "summary_source": "https://www.nature.com/articles/s41929-025-01471-x",
+      "summary_method": "人工核对公开原文"
+    }
+  ],
+  "news": [
+    {
+      "company": "OpenAI",
+      "kind": "政府合作进展",
+      "published": "2026-12-04",
+      "title": "Expanding AI access for California’s public servants",
+      "summary": "OpenAI 宣布与加州合作，让州和地方政府机构以优惠条件使用 ChatGPT Enterprise：符合资格者免除每用户月度平台费，用量费用减半，且没有最低席位或消费承诺。公告提出文档审阅和行政事务等用途，具体机构仍需按协议申请采购；这些是准入与价格安排，尚不是加州公共服务效率已提升的测量结果。",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "source_feed": "https://openai.com/news/rss.xml",
+      "title_zh": "OpenAI 与加州达成州级协议，为符合条件的政府机构提供企业版优惠",
+      "summary_source": "https://openai.com/index/expanding-ai-access-california-government",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "company": "OpenAI",
+      "kind": "客户开发案例",
+      "published": "2026-12-04",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "summary": "Sierra 用 Codex 构建内部 AI 平台 Pinecone，服务于信息查询、会议准备和开发工作。工程师报告，用两天完成覆盖80项权限的角色访问控制改造，而不用 Codex 的工期估计至少一个季度；流程包括人工批准计划、并行开发和浏览器验证。公司称平台上线三个月后使用覆盖率超过90%，这些效率数字属于客户自述，并非独立对照实验。",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "source_feed": "https://openai.com/news/rss.xml",
+      "title_zh": "Sierra 分享用 Codex 两天完成内部平台权限改造的案例",
+      "summary_source": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "company": "NVIDIA",
+      "kind": "量子计算技术进展",
+      "published": "2026-12-03",
+      "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+      "summary": "英伟达在 GTC 介绍用加速计算推进量子硬件与纠错：Groq 3 LPX 系统在 Gross code 和表面码解码基准上展示初步性能，目标是更快解释测量结果并决定纠错操作。演讲还涉及 Atom Computing 的自动校准及 Infleqtion 向研究中心提供处理器的计划。基准进展不等于已实现可大规模运行实际应用的容错量子计算机。",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+      "source_feed": "https://blogs.nvidia.com/feed/",
+      "title_zh": "英伟达展示低延迟推理硬件用于量子纠错的初步结果",
+      "summary_source": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "company": "NVIDIA",
+      "kind": "医疗 AI 应用进展",
+      "published": "2026-12-03",
+      "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+      "summary": "英伟达在 GTC 汇总面向医疗影像、基因分析、分子模拟和药物设计的专业工具与合作案例。Radiology Partners 介绍利用 MONAI 辅助胸片分析的内部回顾性研究，Aidoc 则推进把诊断模型引入退伍军人医疗中心所需的安全工作；另有 RNA 药物设计和远程护理案例。内容是企业及合作方的进展报告，不能直接视为临床获益或监管批准的证明。",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+      "source_feed": "https://blogs.nvidia.com/feed/",
+      "title_zh": "英伟达分享医疗影像、药物设计与护理中的专业 AI 应用进展",
+      "summary_source": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+      "summary_method": "人工核对公开原文"
+    }
+  ],
+  "notices": [
+    "本期有 1 个来源暂时不可用，内容来自其余可用来源。"
+  ],
+  "sources": [
+    {
+      "source": "AI cognitive strategies",
+      "ok": true,
+      "items": 65
+    },
+    {
+      "source": "Human decision models",
+      "ok": true,
+      "items": 124
+    },
+    {
+      "source": "AI human judgement",
+      "ok": true,
+      "items": 83
+    },
+    {
+      "source": "LLM human modelling",
+      "ok": true,
+      "items": 75
+    },
+    {
+      "source": "Human reasoning models",
+      "ok": true,
+      "items": 82
+    },
+    {
+      "source": "LLM human memory",
+      "ok": true,
+      "items": 99
+    },
+    {
+      "source": "LLM human concepts",
+      "ok": true,
+      "items": 112
+    },
+    {
+      "source": "Human visual representations",
+      "ok": true,
+      "items": 120
+    },
+    {
+      "source": "Human concept formation",
+      "ok": true,
+      "items": 103
+    },
+    {
+      "source": "Human sentence representations",
+      "ok": true,
+      "items": 100
+    },
+    {
+      "source": "AI personality correlations",
+      "ok": true,
+      "items": 77
+    },
+    {
+      "source": "LLM social norms",
+      "ok": true,
+      "items": 72
+    },
+    {
+      "source": "LLM social experiments",
+      "ok": true,
+      "items": 73
+    },
+    {
+      "source": "LLM belief modelling",
+      "ok": true,
+      "items": 96
+    },
+    {
+      "source": "AI human empathy",
+      "ok": true,
+      "items": 74
+    },
+    {
+      "source": "LLM cognition",
+      "ok": true,
+      "items": 84
+    },
+    {
+      "source": "AI human behaviour",
+      "ok": true,
+      "items": 75
+    },
+    {
+      "source": "AI human cognition impact",
+      "ok": true,
+      "items": 81
+    },
+    {
+      "source": "LLM brain alignment",
+      "ok": true,
+      "items": 90
+    },
+    {
+      "source": "Human interaction",
+      "ok": true,
+      "items": 69
+    },
+    {
+      "source": "AI human decisions",
+      "ok": true,
+      "items": 119
+    },
+    {
+      "source": "Indexed LLM human research",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "source": "AI personality prediction",
+      "ok": true,
+      "items": 121
+    },
+    {
+      "source": "LLM social reaction prediction",
+      "ok": true,
+      "items": 75
+    },
+    {
+      "source": "Neural models of cognition",
+      "ok": true,
+      "items": 137
+    },
+    {
+      "source": "Human representational alignment",
+      "ok": true,
+      "items": 72
+    },
+    {
+      "source": "LLM personality inference",
+      "ok": true,
+      "items": 54
+    },
+    {
+      "source": "News OpenAI",
+      "ok": true,
+      "items": 57
+    },
+    {
+      "source": "News Google DeepMind",
+      "ok": true,
+      "items": 7
+    },
+    {
+      "source": "News NVIDIA",
+      "ok": true,
+      "items": 18
+    },
+    {
+      "source": "Cross-discipline annual citations",
+      "ok": true,
+      "items": 89
+    },
+    {
+      "source": "Indexed AI human research",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "source": "Page https://www.anthropic.com/news",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "source": "News Microsoft Research",
+      "ok": true,
+      "items": 3
+    },
+    {
+      "source": "Page https://deepseek.com/en/news/",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "source": "News Qwen",
+      "ok": true,
+      "items": 3
+    },
+    {
+      "source": "Page https://api-docs.deepseek.com/news/",
+      "ok": false,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "Cross-discipline recent citations",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "source": "Verified full-text methods",
+      "ok": true,
+      "items": 2
+    }
+  ],
+  "candidate_count": 2006
+}
