@@ -2524,5 +2524,44 @@
     "summary": "英伟达在 GTC 汇总面向医疗影像、基因分析、分子模拟和药物设计的专业工具与合作案例。Radiology Partners 介绍利用 MONAI 辅助胸片分析的内部回顾性研究，Aidoc 则推进把诊断模型引入退伍军人医疗中心所需的安全工作；另有 RNA 药物设计和远程护理案例。内容是企业及合作方的进展报告，不能直接视为临床获益或监管批准的证明。",
     "summary_source": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
     "kind": "医疗 AI 应用进展"
+  },
+  "doi:10.3389/frsps.2026.1903786": {
+    "title_zh": "改变提问方式可改善 LLM 对人类判断分布的拟合",
+    "summary": "研究比较模型预测与真实调查数据，涵盖美国样本对144个道德情境的判断，以及32个国家的38项家庭价值观问题。直接要求模型给出标准差和各回答比例，比常见提问方式更能恢复人群意见差异；情境困惑程度也与人机一致性有关。但模型自报信心不能稳定预测自身错误，因此改进提示并不意味着可以用模型回答全面替代真人调查。",
+    "summary_source": "https://www.frontiersin.org/journals/social-psychology/articles/10.3389/frsps.2026.1903786/full"
+  },
+  "doi:10.34133/cbsystems.0257": {
+    "title_zh": "结合语音声学特征与颅内脑电，离线解码中文句子",
+    "summary": "研究采集四名接受癫痫监测的参与者朗读时的立体脑电，用卷积神经网络预测声母、声调和韵母，再结合统计语言模型还原句子。表现最佳参与者的离线字符准确率中位数为71%，30%的测试句子完全正确。结果显示声学特征训练和皮层下信号有助于解码，但尚未证明在线交流效果或对瘫痪患者的实际疗效。",
+    "summary_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12038182/"
+  },
+  "doi:10.1021/jacs.5c16177": {
+    "title_zh": "硼插入二氧化钌晶格，调节界面水以提高酸性析氧稳定性",
+    "summary": "研究结合原位光谱、局部酸碱度测量和分子动力学模拟，发现向二氧化钌晶格插入硼可改善界面氢键网络与质子传输，并抑制催化剂腐蚀。材料在每平方厘米10毫安下连续运行超过1000小时；用于质子交换膜电解水器时，在每平方厘米4安培下稳定运行200小时。这些是特定实验条件下的性能，尚不能代表商业设备寿命或成本。",
+    "summary_source": "https://pubs.acs.org/doi/10.1021/jacs.5c16177"
+  },
+  "url:https://openai.com/index/joint-statement-recent-advances-cryptography": {
+    "title_zh": "OpenAI 与 Anthropic 披露密码学研究进展，并加快后量子迁移",
+    "summary": "两家公司称，在测试未发布模型时分别发现部分互联网密码体系的数学弱点，已向美国政府报告并限制研究细节访问。声明表示，这些发现不影响 NIST 后量子标准，也不构成对公众的即时威胁；双方计划把自有系统迁移提前至2027年上半年，关键系统更早完成。公告未公开具体方法，不能据此推断所有现用加密已被破解。",
+    "summary_source": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "kind": "安全研究 / 联合声明"
+  },
+  "url:https://openai.com/business/customer-stories/pillsbury": {
+    "title_zh": "Pillsbury 探索用 AI 检索历史交易条款，辅助律师使用内部知识",
+    "summary": "OpenAI 发布 Pillsbury 律师事务所的客户案例。该机构已使用 ChatGPT Enterprise，负责人希望让律师按交易条件检索往年协议、比较条款表述并回溯来源，以便利用团队积累的经验。文章强调最终法律判断仍由律师作出，也未给出独立验证的准确率或效率提升；更广泛地改造并购流程仍是未来方向。",
+    "summary_source": "https://openai.com/business/customer-stories/pillsbury",
+    "kind": "客户知识管理案例"
+  },
+  "url:https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26": {
+    "title_zh": "英伟达公布与 SpaceX 合作的轨道计算计划及美国模块化算力制造安排",
+    "summary": "英伟达在 GTC 介绍 Kyber Galaxy：与 SpaceX 合作改造 Vera Rubin NVL72 系统，计划2027年用于轨道计算。公司同时宣布富士康休斯敦园区将率先制造 DSX POD 模块化容器，并介绍与 Cerebras 的分离式推理合作。轨道系统仍属未来发射计划，相关产能和部署效率数字是公司报告，不能视为已完成的太空算力部署。",
+    "summary_source": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+    "kind": "计算基础设施计划"
+  },
+  "url:https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai": {
+    "title_zh": "AWS 上基于英伟达 Vera Rubin 的 EC2 P7 实例正式可用",
+    "summary": "AWS 与英伟达宣布，基于 Vera Rubin 的 EC2 P7 UltraServers 和实例正式可用，面向大模型训练、推理与智能体工作负载。双方也推进 Dynamo 与 SageMaker HyperPod Inference 的集成，以及开放模型、数据处理和机器人软件合作。公告中的算力提升针对指定上一代配置，实际任务速度仍取决于模型、软件和部署条件。",
+    "summary_source": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+    "kind": "云计算产品更新"
   }
 }

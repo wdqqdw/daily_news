@@ -377,6 +377,13 @@ def relevant(p, slot):
                         and re.search(r'\b(?:population|distributions?)\b',text,re.I)
                         and re.search(r'\b(?:predict\w*|simulat\w*|correlat\w*|compar\w*)\b',text,re.I))
         if common_sense and LLM.search(text):return True
+        # Elicited response distributions model human judgement variation.
+        # Require observed people and distributional measures, not AI-only ratings.
+        judgement_distributions = (HUMAN_JUDGEMENT.search(title)
+                                   and observed_comparison
+                                   and re.search(r'\b(?:standard deviations?|response proportions?|response distributions?)\b',text,re.I)
+                                   and re.search(r'\b(?:predict\w*|captur\w*|simulat\w*|align\w*)\b',text,re.I))
+        if judgement_distributions and LLM.search(text):return True
         # Population representation is a human-modelling question when real
         # participants evaluate demographic portrayals in empirical studies.
         identity_representation = (re.search(r'\bidentity groups\b',title,re.I)
@@ -555,14 +562,14 @@ def relevant(p, slot):
         # Speech BCIs study human language through measured neural recordings.
         # Require actual participants and an AI decoder, not simulated signals
         # or a language model merely attached as an output application.
-        human_speech_decoder = (re.search(r'\bbrain.computer interfaces?\b',title,re.I)
+        human_speech_decoder = (re.search(r'\b(?:brain.computer interfaces?|brain.to.sentence decod\w*)\b',title,re.I)
                                 and re.search(r'\bdecod\w*\b',title,re.I)
                                 and observed_comparison
                                 and re.search(r'\bhuman (?:participants?|subjects?)\b',conversation_source,re.I)
-                                and re.search(r'\b(?:ECoG|EEG|electrocorticograph\w*)\b',text,re.I)
+                                and re.search(r'\b(?:ECoG|s?EEG|electrocorticograph\w*|stereoelectroencephalograph\w*)\b',text,re.I)
                                 and re.search(r'\b(?:speech|syllables?)\b',text,re.I)
                                 and re.search(r'\b(?:neural networks?|LSTM|transformers?)\b',text,re.I)
-                                and not re.search(r'\b(?:synthetic|simulated) (?:ECoG|EEG|neural signals?|brain recordings?)\b',text,re.I))
+                                and not re.search(r'\b(?:synthetic|simulated) (?:ECoG|s?EEG|stereoelectroencephalograph\w*|neural signals?|brain recordings?)\b',text,re.I))
         if human_speech_decoder:return p.get('citations',0)>=5
         # Writing-assistant studies can measure human attitude change without
         # naming humans in the title. Retain real-data and influence gates.

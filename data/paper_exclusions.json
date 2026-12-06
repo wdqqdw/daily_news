@@ -285,5 +285,23 @@
     ],
     "reason": "期刊 citation_article_type 和 contentType 标为 Comment；内容为共识性报告清单，不是原创实证研究。",
     "source": "https://www.nature.com/articles/s41562-026-02492-7"
+  },
+  "10.1038/s41563-025-02444-y": {
+    "slots": [
+      1,
+      2,
+      3
+    ],
+    "reason": "出版社 citation_article_type 标为 Perspective、dc.type 标为 ReviewPaper；并非原创实证研究。",
+    "source": "https://www.nature.com/articles/s41563-025-02444-y"
+  },
+  "10.1021/acsnano.5c18112": {
+    "slots": [
+      1,
+      2,
+      3
+    ],
+    "reason": "出版社明确标为 Review，摘要说明综述内体逃逸机制与递送策略；并非原创实证研究。",
+    "source": "https://pubs.acs.org/doi/10.1021/acsnano.5c18112"
   }
 }

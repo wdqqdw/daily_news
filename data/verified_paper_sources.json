@@ -800,5 +800,28 @@
     "checked_on": "2026-12-05",
     "discover": true,
     "notes": "A human participant undergoing epilepsy monitoring read Mandarin speech while 256-channel ECoG recordings were collected. Neural networks, including a four-layer LSTM decoder, predicted syllables and tones from measured neural signals. Offline identification across 394 syllables reached median accuracy 71.2%. Real-time sentence decoding combined the decoder with a 3-gram language model; audio supplied speech onset in that experiment. The single-participant demonstration does not establish efficacy for people with paralysis. The publisher dates first publication to 5 November 2025."
+  },
+  "10.3389/frsps.2026.1903786": {
+    "doi": "10.3389/frsps.2026.1903786",
+    "title": "LLMs can better capture human judgments—with the right prompts",
+    "source": "https://www.frontiersin.org/journals/social-psychology/articles/10.3389/frsps.2026.1903786/full",
+    "checked_on": "2026-12-06",
+    "discover": true,
+    "notes": "The study compares LLM predictions with observed human judgments from human participants in two datasets: 144 US moral scenarios and 38 family-values items across 32 countries. Eliciting standard deviations and response proportions improves agreement with empirical response distributions. Human confusion ratings relate to alignment, and models can estimate these ratings. Model confidence does not consistently predict its judgment errors, though it can predict human variation. Findings depend on tested prompts and datasets; they do not establish that models replace human surveys."
+  },
+  "10.34133/cbsystems.0257": {
+    "doi": "10.34133/cbsystems.0257",
+    "title": "Acoustic Inspired Brain-to-Sentence Decoder for Logosyllabic Language",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12038182/",
+    "checked_on": "2026-12-06",
+    "discover": true,
+    "notes": "Four human participants undergoing epilepsy monitoring read Mandarin speech while sEEG recordings were collected. Convolutional neural networks predict initials, tones and finals using acoustic-feature training, followed by a statistical language model to decode sentences. In the best participant, offline median character accuracy was 71%, and 30% of sentences were fully correct. This is an offline neural decoding experiment with measured human data, not demonstrated online communication for people with paralysis. The journal article was published on 29 April 2025."
+  },
+  "10.1021/jacs.5c16177": {
+    "doi": "10.1021/jacs.5c16177",
+    "title": "Boosting Acidic Oxygen Evolution Electrocatalysis by Engineering the Interfacial Water at the Electrified RuO 2 -Electrolyte Interface",
+    "source": "https://pubs.acs.org/doi/10.1021/jacs.5c16177",
+    "checked_on": "2026-12-06",
+    "notes": "Experiments and simulations study boron inserted into RuO2 for acidic oxygen evolution electrocatalysis. Spectroscopy, local pH measurements and molecular dynamics support enhanced proton transport and reduced catalyst corrosion through interfacial water reorganization. The catalyst operated over 1000 hours at 10 mA per square centimetre. In a proton-exchange-membrane water electrolyzer it reached 3 A per square centimetre at 1.752 V, and operated at 4 A per square centimetre for 200 hours. These are laboratory and device tests, not demonstrated commercial lifetime or cost."
   }
 }

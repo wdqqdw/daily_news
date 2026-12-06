@@ -29,6 +29,26 @@ def paper(doi,title=None,**extra):
     p.update(extra);return p
 
 class SelectionTests(unittest.TestCase):
+    def test_judgement_distributions_require_observed_people(self):
+        p=paper('10.1/distributions','LLMs capture human judgments with better prompts',citations=0,
+                abstract='Human participants report moral judgments. Models predict standard deviations and response proportions of their answers.')
+        self.assertTrue(relevant(p,1));self.assertFalse(relevant(p,2))
+        self.assertFalse(relevant(dict(p,publication_types=['Review']),1))
+        for abstract in (p['abstract'].replace('Human participants','Simulated human participants'),
+                         p['abstract'].replace('standard deviations and response proportions','token probabilities')):
+            self.assertFalse(relevant(dict(p,abstract=abstract),1))
+
+    def test_brain_to_sentence_decoder_keeps_human_and_impact_gates(self):
+        p=paper('10.1/stereo-speech','Acoustic inspired brain-to-sentence decoder for language',citations=5,
+                abstract='Human participants read speech aloud. Neural networks decode syllables from sEEG recordings.')
+        self.assertTrue(relevant(p,2));self.assertFalse(relevant(p,1))
+        self.assertFalse(relevant(dict(p,citations=4),2))
+        self.assertFalse(relevant(dict(p,publication_types=['Review']),2))
+        for abstract in (p['abstract'].replace('Human participants','Simulated human participants'),
+                         p['abstract'].replace('sEEG','synthetic sEEG'),
+                         p['abstract'].replace('Neural networks','A fixed lookup table')):
+            self.assertFalse(relevant(dict(p,abstract=abstract),2))
+
     def test_speech_bci_requires_real_human_recordings_and_ai_decoder(self):
         p=paper('10.1/speech-bci','Real-time decoding of Chinese using brain-computer interface',citations=5,
                 abstract='A human participant reads speech aloud. ECoG recordings train neural networks to decode syllables.')
