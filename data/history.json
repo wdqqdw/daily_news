@@ -2911,6 +2911,42 @@
         "url:https://doi.org/10.1038/s41929-025-01471-x"
       ],
       "doi": "10.1038/s41929-025-01471-x"
+    },
+    {
+      "first_pushed": "2026-12-06",
+      "title": "LLMs can better capture human judgments—with the right prompts",
+      "url": "https://doi.org/10.3389/frsps.2026.1903786",
+      "keys": [
+        "doi:10.3389/frsps.2026.1903786",
+        "title:llmscanbettercapturehumanjudgmentswiththerightprompts",
+        "title:改变提问方式可改善llm对人类判断分布的拟合",
+        "url:https://doi.org/10.3389/frsps.2026.1903786"
+      ],
+      "doi": "10.3389/frsps.2026.1903786"
+    },
+    {
+      "first_pushed": "2026-12-06",
+      "title": "Acoustic Inspired Brain-to-Sentence Decoder for Logosyllabic Language",
+      "url": "https://doi.org/10.34133/cbsystems.0257",
+      "keys": [
+        "doi:10.34133/cbsystems.0257",
+        "title:acousticinspiredbraintosentencedecoderforlogosyllabiclanguage",
+        "title:结合语音声学特征与颅内脑电离线解码中文句子",
+        "url:https://doi.org/10.34133/cbsystems.0257"
+      ],
+      "doi": "10.34133/cbsystems.0257"
+    },
+    {
+      "first_pushed": "2026-12-06",
+      "title": "Boosting Acidic Oxygen Evolution Electrocatalysis by Engineering the Interfacial Water at the Electrified RuO 2 -Electrolyte Interface",
+      "url": "https://doi.org/10.1021/jacs.5c16177",
+      "keys": [
+        "doi:10.1021/jacs.5c16177",
+        "title:boostingacidicoxygenevolutionelectrocatalysisbyengineeringtheinterfacialwaterattheelectrifiedruo2electrolyteinterface",
+        "title:硼插入二氧化钌晶格调节界面水以提高酸性析氧稳定性",
+        "url:https://doi.org/10.1021/jacs.5c16177"
+      ],
+      "doi": "10.1021/jacs.5c16177"
     }
   ],
   "news": [
@@ -6321,6 +6357,50 @@
         "title:nvidiasrorykelleherinhealthcareaiagentsheadtothebedsideandthebench",
         "title:英伟达分享医疗影像药物设计与护理中的专业ai应用进展",
         "url:https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare"
+      ],
+      "company": "NVIDIA"
+    },
+    {
+      "first_pushed": "2026-12-06",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "keys": [
+        "title:jointstatementfromopenaiandanthropiconrecentadvancesincryptography",
+        "title:openai与anthropic披露密码学研究进展并加快后量子迁移",
+        "url:https://openai.com/index/joint-statement-recent-advances-cryptography"
+      ],
+      "company": "OpenAI"
+    },
+    {
+      "first_pushed": "2026-12-06",
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "keys": [
+        "title:pillsburyisrethinkingaccesstoitscollectivelegalknowledge",
+        "title:pillsbury探索用ai检索历史交易条款辅助律师使用内部知识",
+        "url:https://openai.com/business/customer-stories/pillsbury"
+      ],
+      "company": "OpenAI"
+    },
+    {
+      "first_pushed": "2026-12-06",
+      "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
+      "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+      "keys": [
+        "title:nvidiasianbuckamericassiinfrastructureisbeingbuiltathomeandheadedtoorbit",
+        "title:英伟达公布与spacex合作的轨道计算计划及美国模块化算力制造安排",
+        "url:https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26"
+      ],
+      "company": "NVIDIA"
+    },
+    {
+      "first_pushed": "2026-12-06",
+      "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+      "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+      "keys": [
+        "title:aws上基于英伟达verarubin的ec2p7实例正式可用",
+        "title:nvidiaandawsbringverarubintogeneralavailabilityonamazonec2advancingagenticandphysicalai",
+        "url:https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai"
       ],
       "company": "NVIDIA"
     }

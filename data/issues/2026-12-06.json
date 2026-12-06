@@ -1,0 +1,328 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T09:48:05+08:00",
+  "label": "DAILY EDITION",
+  "papers": [
+    {
+      "type": "journal-article",
+      "title": "LLMs can better capture human judgments—with the right prompts",
+      "doi": "10.3389/frsps.2026.1903786",
+      "url": "https://doi.org/10.3389/frsps.2026.1903786",
+      "journal": "Frontiers in Social Psychology",
+      "publisher": "Frontiers Media SA",
+      "published": "2026-11-26",
+      "authors": "Dillion et al.",
+      "citations": 0,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.3389%2Ffrsps.2026.1903786",
+      "slot": 1,
+      "freshness": "近期研究 · 其他期刊补充",
+      "reason": "题录涉及语言模型与人的认知、行为或神经表征，适合追踪 LLM 对人的理解与建模。",
+      "evidence": "检索时间：2026-12-06；来源：Crossref；引用数 0，距发表 10 天。优先匹配期刊品牌与主题，再考虑新近程度和引用。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。",
+      "summary": "研究比较模型预测与真实调查数据，涵盖美国样本对144个道德情境的判断，以及32个国家的38项家庭价值观问题。直接要求模型给出标准差和各回答比例，比常见提问方式更能恢复人群意见差异；情境困惑程度也与人机一致性有关。但模型自报信心不能稳定预测自身错误，因此改进提示并不意味着可以用模型回答全面替代真人调查。",
+      "tag": "认知与行为建模",
+      "ranking_score": 3.8379,
+      "title_zh": "改变提问方式可改善 LLM 对人类判断分布的拟合",
+      "summary_source": "https://www.frontiersin.org/journals/social-psychology/articles/10.3389/frsps.2026.1903786/full",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "type": "journal-article",
+      "title": "Acoustic Inspired Brain-to-Sentence Decoder for Logosyllabic Language",
+      "doi": "10.34133/cbsystems.0257",
+      "url": "https://doi.org/10.34133/cbsystems.0257",
+      "journal": "Cyborg and Bionic Systems",
+      "publisher": "American Association for the Advancement of Science (AAAS)",
+      "published": "2025-04-29",
+      "authors": "Feng et al.",
+      "citations": 20,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.34133%2Fcbsystems.0257",
+      "publication_types": [],
+      "slot": 2,
+      "freshness": "延伸阅读 · 较早发表",
+      "reason": "使用人工智能研究人的认知、行为或脑机制，综合主题匹配、引用数与发表时间入选。",
+      "evidence": "检索时间：2026-12-06；来源：Crossref；引用数 20，距发表 586 天。评分依据公开题录、引用总数与发表时间。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。",
+      "summary": "研究采集四名接受癫痫监测的参与者朗读时的立体脑电，用卷积神经网络预测声母、声调和韵母，再结合统计语言模型还原句子。表现最佳参与者的离线字符准确率中位数为71%，30%的测试句子完全正确。结果显示声学特征训练和皮层下信号有助于解码，但尚未证明在线交流效果或对瘫痪患者的实际疗效。",
+      "tag": "研究人的人工智能工作",
+      "ranking_score": 10.2492,
+      "title_zh": "结合语音声学特征与颅内脑电，离线解码中文句子",
+      "summary_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12038182/",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "type": "journal-article",
+      "title": "Boosting Acidic Oxygen Evolution Electrocatalysis by Engineering the Interfacial Water at the Electrified RuO 2 -Electrolyte Interface",
+      "doi": "10.1021/jacs.5c16177",
+      "url": "https://doi.org/10.1021/jacs.5c16177",
+      "journal": "Journal of the American Chemical Society",
+      "publisher": "American Chemical Society (ACS)",
+      "published": "2025-12-10",
+      "authors": "Zhu et al.",
+      "citations": 114,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1021%2Fjacs.5c16177",
+      "slot": 3,
+      "freshness": "延伸阅读 · 较早发表",
+      "reason": "本次跨领域候选中热度评分最高的未读研究：公开记录 114 次引用，约 9.47 次 / 月。",
+      "evidence": "检索时间：2026-12-06；来源：Crossref；引用数 114，距发表 361 天。评分依据公开题录、引用总数与发表时间。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。",
+      "summary": "研究结合原位光谱、局部酸碱度测量和分子动力学模拟，发现向二氧化钌晶格插入硼可改善界面氢键网络与质子传输，并抑制催化剂腐蚀。材料在每平方厘米10毫安下连续运行超过1000小时；用于质子交换膜电解水器时，在每平方厘米4安培下稳定运行200小时。这些是特定实验条件下的性能，尚不能代表商业设备寿命或成本。",
+      "tag": "跨学科 / 引用热度",
+      "ranking_score": 11.8588,
+      "title_zh": "硼插入二氧化钌晶格，调节界面水以提高酸性析氧稳定性",
+      "summary_source": "https://pubs.acs.org/doi/10.1021/jacs.5c16177",
+      "summary_method": "人工核对公开原文"
+    }
+  ],
+  "news": [
+    {
+      "company": "OpenAI",
+      "kind": "安全研究 / 联合声明",
+      "published": "2026-12-05",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "summary": "两家公司称，在测试未发布模型时分别发现部分互联网密码体系的数学弱点，已向美国政府报告并限制研究细节访问。声明表示，这些发现不影响 NIST 后量子标准，也不构成对公众的即时威胁；双方计划把自有系统迁移提前至2027年上半年，关键系统更早完成。公告未公开具体方法，不能据此推断所有现用加密已被破解。",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source_feed": "https://openai.com/news/rss.xml",
+      "title_zh": "OpenAI 与 Anthropic 披露密码学研究进展，并加快后量子迁移",
+      "summary_source": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "company": "OpenAI",
+      "kind": "客户知识管理案例",
+      "published": "2026-12-03",
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "summary": "OpenAI 发布 Pillsbury 律师事务所的客户案例。该机构已使用 ChatGPT Enterprise，负责人希望让律师按交易条件检索往年协议、比较条款表述并回溯来源，以便利用团队积累的经验。文章强调最终法律判断仍由律师作出，也未给出独立验证的准确率或效率提升；更广泛地改造并购流程仍是未来方向。",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "source_feed": "https://openai.com/news/rss.xml",
+      "title_zh": "Pillsbury 探索用 AI 检索历史交易条款，辅助律师使用内部知识",
+      "summary_source": "https://openai.com/business/customer-stories/pillsbury",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "company": "NVIDIA",
+      "kind": "计算基础设施计划",
+      "published": "2026-12-01",
+      "title": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit",
+      "summary": "英伟达在 GTC 介绍 Kyber Galaxy：与 SpaceX 合作改造 Vera Rubin NVL72 系统，计划2027年用于轨道计算。公司同时宣布富士康休斯敦园区将率先制造 DSX POD 模块化容器，并介绍与 Cerebras 的分离式推理合作。轨道系统仍属未来发射计划，相关产能和部署效率数字是公司报告，不能视为已完成的太空算力部署。",
+      "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+      "source_feed": "https://blogs.nvidia.com/feed/",
+      "title_zh": "英伟达公布与 SpaceX 合作的轨道计算计划及美国模块化算力制造安排",
+      "summary_source": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "company": "NVIDIA",
+      "kind": "云计算产品更新",
+      "published": "2026-12-01",
+      "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+      "summary": "AWS 与英伟达宣布，基于 Vera Rubin 的 EC2 P7 UltraServers 和实例正式可用，面向大模型训练、推理与智能体工作负载。双方也推进 Dynamo 与 SageMaker HyperPod Inference 的集成，以及开放模型、数据处理和机器人软件合作。公告中的算力提升针对指定上一代配置，实际任务速度仍取决于模型、软件和部署条件。",
+      "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+      "source_feed": "https://blogs.nvidia.com/feed/",
+      "title_zh": "AWS 上基于英伟达 Vera Rubin 的 EC2 P7 实例正式可用",
+      "summary_source": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+      "summary_method": "人工核对公开原文"
+    }
+  ],
+  "notices": [
+    "本期有 1 个来源暂时不可用，内容来自其余可用来源。"
+  ],
+  "sources": [
+    {
+      "source": "Human decision models",
+      "ok": true,
+      "items": 124
+    },
+    {
+      "source": "AI cognitive strategies",
+      "ok": true,
+      "items": 65
+    },
+    {
+      "source": "AI personality correlations",
+      "ok": true,
+      "items": 77
+    },
+    {
+      "source": "AI human judgement",
+      "ok": true,
+      "items": 82
+    },
+    {
+      "source": "LLM human modelling",
+      "ok": true,
+      "items": 75
+    },
+    {
+      "source": "Human reasoning models",
+      "ok": true,
+      "items": 82
+    },
+    {
+      "source": "LLM human concepts",
+      "ok": true,
+      "items": 112
+    },
+    {
+      "source": "Human visual representations",
+      "ok": true,
+      "items": 120
+    },
+    {
+      "source": "LLM human memory",
+      "ok": true,
+      "items": 99
+    },
+    {
+      "source": "Human concept formation",
+      "ok": true,
+      "items": 103
+    },
+    {
+      "source": "Human sentence representations",
+      "ok": true,
+      "items": 100
+    },
+    {
+      "source": "LLM social norms",
+      "ok": true,
+      "items": 73
+    },
+    {
+      "source": "LLM social experiments",
+      "ok": true,
+      "items": 73
+    },
+    {
+      "source": "Indexed LLM human research",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "source": "AI human empathy",
+      "ok": true,
+      "items": 75
+    },
+    {
+      "source": "LLM cognition",
+      "ok": true,
+      "items": 84
+    },
+    {
+      "source": "AI human behaviour",
+      "ok": true,
+      "items": 76
+    },
+    {
+      "source": "AI human cognition impact",
+      "ok": true,
+      "items": 81
+    },
+    {
+      "source": "LLM belief modelling",
+      "ok": true,
+      "items": 98
+    },
+    {
+      "source": "LLM brain alignment",
+      "ok": true,
+      "items": 89
+    },
+    {
+      "source": "AI human decisions",
+      "ok": true,
+      "items": 119
+    },
+    {
+      "source": "Indexed AI human research",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "source": "LLM social reaction prediction",
+      "ok": true,
+      "items": 76
+    },
+    {
+      "source": "LLM personality inference",
+      "ok": true,
+      "items": 54
+    },
+    {
+      "source": "Neural models of cognition",
+      "ok": true,
+      "items": 137
+    },
+    {
+      "source": "Human representational alignment",
+      "ok": true,
+      "items": 74
+    },
+    {
+      "source": "AI personality prediction",
+      "ok": true,
+      "items": 121
+    },
+    {
+      "source": "News OpenAI",
+      "ok": true,
+      "items": 58
+    },
+    {
+      "source": "News Google DeepMind",
+      "ok": true,
+      "items": 7
+    },
+    {
+      "source": "News NVIDIA",
+      "ok": true,
+      "items": 18
+    },
+    {
+      "source": "News Microsoft Research",
+      "ok": true,
+      "items": 3
+    },
+    {
+      "source": "Cross-discipline annual citations",
+      "ok": true,
+      "items": 89
+    },
+    {
+      "source": "News Qwen",
+      "ok": true,
+      "items": 3
+    },
+    {
+      "source": "Page https://www.anthropic.com/news",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "source": "Page https://deepseek.com/en/news/",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "source": "Human interaction",
+      "ok": true,
+      "items": 70
+    },
+    {
+      "source": "Cross-discipline recent citations",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "source": "Page https://api-docs.deepseek.com/news/",
+      "ok": false,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "Verified full-text methods",
+      "ok": true,
+      "items": 2
+    }
+  ],
+  "candidate_count": 2010
+}
