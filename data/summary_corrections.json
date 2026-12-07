@@ -2563,5 +2563,50 @@
     "summary": "AWS 与英伟达宣布，基于 Vera Rubin 的 EC2 P7 UltraServers 和实例正式可用，面向大模型训练、推理与智能体工作负载。双方也推进 Dynamo 与 SageMaker HyperPod Inference 的集成，以及开放模型、数据处理和机器人软件合作。公告中的算力提升针对指定上一代配置，实际任务速度仍取决于模型、软件和部署条件。",
     "summary_source": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
     "kind": "云计算产品更新"
+  },
+  "doi:10.1038/s42256-026-01338-1": {
+    "title_zh": "多模态大模型的情绪表征与人类评分及脑活动相似",
+    "summary": "研究从2180段视频上超过1200万次模型判断中提取30维情绪表征，并与人类对34类情绪、14个情感维度的评分及脑成像数据比较。多模态模型表征在部分社会情绪脑区的预测能力达到或超过传统自评指标，也能用于调节生成视频的情绪特征。这说明特定任务中的表征存在相似性，并不证明模型具有主观情感或普遍的社会理解能力。",
+    "summary_source": "https://www.nature.com/articles/s42256-026-01338-1"
+  },
+  "doi:10.1038/s41586-026-10611-7": {
+    "title_zh": "用深度学习重建全球230个国家和地区的年度人口迁移",
+    "summary": "研究结合官方统计、人口普查中的移民存量、净迁移估计等资料，以深度循环神经网络重建1990年以来的年度迁移流。模型在留出数据上的表现优于既有五年期估计，并通过集成模型传播不确定性，更细致地呈现迁移变化。结果属于基于观测资料的重建，数据稀缺地区仍有较大不确定性，不能当作每条迁移路线的精确记录。",
+    "summary_source": "https://www.nature.com/articles/s41586-026-10611-7"
+  },
+  "doi:10.1002/inf2.70098": {
+    "title_zh": "碳泡沫、镍颗粒与碳纳米线圈协同提升微波吸收和环境适应性",
+    "summary": "研究通过冷冻干燥、碳化和化学气相沉积制备层级复合泡沫，将三维碳骨架、镍纳米颗粒与一维碳纳米线圈组合。结构与组分协同改善电磁阻抗匹配和能量耗散，实验报告最低反射损耗为−52.91分贝、有效吸收带宽为6.0吉赫兹，并展示耐腐蚀、焦耳加热和隔热性能。这些结果来自特定样品与测试条件，尚不能直接代表实际产品的长期性能。",
+    "summary_source": "https://onlinelibrary.wiley.com/doi/10.1002/inf2.70098"
+  },
+  "url:https://github.com/QwenLM/qwen-code/releases/tag/v0.29.5": {
+    "title_zh": "Qwen Code 0.29.5 改进工具会话、隔离选项和代理恢复",
+    "summary": "新版让 JavaScript 工具在同一会话中复用运行环境，新增可选的受限命令执行模式，并完善扩展信任设置、会话检索和托管代理的故障恢复。官方发布记录未列出已知破坏性变更。这次更新主要面向编码工具的使用体验与可靠性，属于软件版本更新，不是新的基础模型或论文。",
+    "summary_source": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.5",
+    "kind": "开源编码工具更新"
+  },
+  "url:https://openai.com/index/expanding-our-salesforce-partnership": {
+    "title_zh": "OpenAI 与 Salesforce 扩大合作，将客户业务流程接入 ChatGPT 和 dots",
+    "summary": "双方宣布扩展 Salesforce 插件，把销售、营销及收入运营流程接入 ChatGPT，并让 dots 代理持续整理客户信息和跟进任务。增强插件目前处于测试阶段，数据访问与写入仍受现有 Salesforce 权限、业务规则和审批约束。Salesforce 还计划向开发者及知识工作者提供 ChatGPT Enterprise 和 Codex，并扩大语音模型合作。",
+    "summary_source": "https://openai.com/index/expanding-our-salesforce-partnership",
+    "kind": "企业产品合作"
+  },
+  "url:https://openai.com/index/joint-statement-post-quantum-cryptography": {
+    "title_zh": "九家科技公司联合支持加快迁移至后量子密码标准",
+    "summary": "亚马逊、Anthropic、苹果、Cloudflare、谷歌、Meta、微软、OpenAI 和甲骨文发表联合声明，支持美国政府关于加快采用 NIST 后量子密码标准的指引，并表示将协助企业和政府推进迁移。这是一项行业共同立场，声明本身未披露新的密码破解方法、实施成效或各家完成迁移的时间表。",
+    "summary_source": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+    "kind": "行业联合声明"
+  },
+  "url:https://blogs.nvidia.com/blog/wireless-networks-physical-ai": {
+    "title_zh": "英伟达发布 Aerial Sense，探索让无线网络同时承担通信与感知",
+    "summary": "英伟达推出开放的 Aerial Sense 软件、工具和数据集，利用5G及未来6G信号检测、跟踪和定位物体，并推进无线接入网络与边缘 AI 的结合。合作伙伴正在政府场地、体育场及工厂开展相关试点，东北大学与英伟达也计划建设6G测试平台。公告中的性能提升来自企业测算，试点成果不能直接推广到所有无线网络。",
+    "summary_source": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai",
+    "kind": "无线感知与边缘 AI"
+  },
+  "url:https://blogs.nvidia.com/blog/geonemo-open-toolkit": {
+    "title_zh": "英伟达发布 GeoNeMo 开放工具包，辅助地理空间智能体开发",
+    "summary": "GeoNeMo 将地理空间与雷达加速库、模型适配工具和智能体组件组合，面向卫星数据分析、环境监测及灾害响应。英伟达与 AWS、Esri、Planet 等机构推进或探索相关工作流，并介绍地面与轨道计算的合作方向。公告主要说明工具和生态进展，尚未给出可普遍适用的灾害预测准确率或响应时间改善。",
+    "summary_source": "https://blogs.nvidia.com/blog/geonemo-open-toolkit",
+    "kind": "地理空间 AI 工具"
   }
 }

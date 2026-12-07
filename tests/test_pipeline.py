@@ -29,6 +29,26 @@ def paper(doi,title=None,**extra):
     p.update(extra);return p
 
 class SelectionTests(unittest.TestCase):
+    def test_emotion_geometry_requires_human_ratings_and_brain_data(self):
+        p=paper('10.1/emotion','Multimodal large language models converge to human-like geometry of abstract emotion',citations=0,
+                abstract='Models correlate with human ratings of emotion and predict fMRI activity in human participants.')
+        self.assertTrue(relevant(p,1));self.assertFalse(relevant(p,2))
+        self.assertFalse(relevant(dict(p,publication_types=['Review']),1))
+        for abstract in (p['abstract'].replace('human ratings','model ratings'),
+                         p['abstract'].replace('fMRI','synthetic features')):
+            self.assertFalse(relevant(dict(p,abstract=abstract),1))
+
+    def test_migration_requires_observed_population_data_and_validated_ai(self):
+        p=paper('10.1/migration','Deep learning human migration',citations=5,
+                abstract='Deep recurrent neural networks reconstruct migration flows from official statistics and census-based stocks, validated against held-out data.')
+        self.assertTrue(relevant(p,2));self.assertTrue(human_research_source(p['abstract']))
+        self.assertFalse(relevant(p,1));self.assertFalse(relevant(dict(p,citations=4),2))
+        self.assertFalse(relevant(dict(p,publication_types=['Review']),2))
+        for abstract in (p['abstract'].replace('census-based','synthetic census-based'),
+                         p['abstract'].replace('official statistics','simulated official statistics'),
+                         p['abstract'].replace('held-out data','training data')):
+            self.assertFalse(relevant(dict(p,abstract=abstract),2))
+
     def test_judgement_distributions_require_observed_people(self):
         p=paper('10.1/distributions','LLMs capture human judgments with better prompts',citations=0,
                 abstract='Human participants report moral judgments. Models predict standard deviations and response proportions of their answers.')

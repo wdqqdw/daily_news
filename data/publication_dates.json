@@ -160,5 +160,10 @@
     "published": "2025-11-08",
     "source": "https://pubmed.ncbi.nlm.nih.gov/41211931/",
     "reason": "PubMed records first electronic publication on 8 November 2025; 22 January 2026 is the later issue date."
+  },
+  "10.1056/nejmoa2514661": {
+    "published": "2025-12-10",
+    "source": "https://www.nejm.org/doi/abs/10.1056/NEJMoa2514661",
+    "reason": "Publisher records first online publication on 10 December 2025; 26 February 2026 is the later issue date."
   }
 }

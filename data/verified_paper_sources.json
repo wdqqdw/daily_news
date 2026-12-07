@@ -823,5 +823,21 @@
     "source": "https://pubs.acs.org/doi/10.1021/jacs.5c16177",
     "checked_on": "2026-12-06",
     "notes": "Experiments and simulations study boron inserted into RuO2 for acidic oxygen evolution electrocatalysis. Spectroscopy, local pH measurements and molecular dynamics support enhanced proton transport and reduced catalyst corrosion through interfacial water reorganization. The catalyst operated over 1000 hours at 10 mA per square centimetre. In a proton-exchange-membrane water electrolyzer it reached 3 A per square centimetre at 1.752 V, and operated at 4 A per square centimetre for 200 hours. These are laboratory and device tests, not demonstrated commercial lifetime or cost."
+  },
+  "10.1038/s42256-026-01338-1": {
+    "doi": "10.1038/s42256-026-01338-1",
+    "title": "Multimodal large language models converge towards the human-like geometry of abstract emotion",
+    "source": "https://www.nature.com/articles/s42256-026-01338-1",
+    "checked_on": "2026-12-07",
+    "discover": true,
+    "notes": "The original research compares model-derived emotion representations with observed human ratings and fMRI activity. Over 12 million model triplet judgments on 2180 videos yield 30-dimensional embeddings, correlated with human ratings across 34 emotion categories and 14 affective dimensions. The multimodal space predicts human functional magnetic resonance imaging responses in social-emotional regions. These measured correspondences do not establish subjective feelings or general social competence in models."
+  },
+  "10.1038/s41586-026-10611-7": {
+    "doi": "10.1038/s41586-026-10611-7",
+    "title": "Deep learning four decades of human migration",
+    "source": "https://www.nature.com/articles/s41586-026-10611-7",
+    "checked_on": "2026-12-07",
+    "discover": true,
+    "notes": "Deep recurrent neural networks reconstruct annual human migration flows across 230 countries and regions since 1990. Training combines observed official statistics, census-based migrant stocks, net migration estimates and other recorded flow data with socioeconomic covariates. Estimates are evaluated against held-out data and outperform previous five-year flow estimates. Ensembles propagate uncertainty from inconsistent observations. This is an empirical study of population mobility, not simulated human subjects; the reconstructed flows remain estimates, especially where records are sparse."
   }
 }
