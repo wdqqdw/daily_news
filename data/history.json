@@ -2947,6 +2947,42 @@
         "url:https://doi.org/10.1021/jacs.5c16177"
       ],
       "doi": "10.1021/jacs.5c16177"
+    },
+    {
+      "first_pushed": "2026-12-07",
+      "title": "Multimodal large language models converge towards the human-like geometry of abstract emotion",
+      "url": "https://doi.org/10.1038/s42256-026-01338-1",
+      "keys": [
+        "doi:10.1038/s42256-026-01338-1",
+        "title:multimodallargelanguagemodelsconvergetowardsthehumanlikegeometryofabstractemotion",
+        "title:多模态大模型的情绪表征与人类评分及脑活动相似",
+        "url:https://doi.org/10.1038/s42256-026-01338-1"
+      ],
+      "doi": "10.1038/s42256-026-01338-1"
+    },
+    {
+      "first_pushed": "2026-12-07",
+      "title": "Deep learning four decades of human migration",
+      "url": "https://doi.org/10.1038/s41586-026-10611-7",
+      "keys": [
+        "doi:10.1038/s41586-026-10611-7",
+        "title:deeplearningfourdecadesofhumanmigration",
+        "title:用深度学习重建全球230个国家和地区的年度人口迁移",
+        "url:https://doi.org/10.1038/s41586-026-10611-7"
+      ],
+      "doi": "10.1038/s41586-026-10611-7"
+    },
+    {
+      "first_pushed": "2026-12-07",
+      "title": "Multi‐dimensional, multi‐interfacial, and multi‐path synergy enables broadband absorption, corrosion resistance, Joule heating, and thermal performances in hierarchical carbon/Ni nanoparticles‐carbon nanocoils foams",
+      "url": "https://doi.org/10.1002/inf2.70098",
+      "keys": [
+        "doi:10.1002/inf2.70098",
+        "title:multidimensionalmultiinterfacialandmultipathsynergyenablesbroadbandabsorptioncorrosionresistancejouleheatingandthermalperformancesinhierarchicalcarbonninanoparticlescarbonnanocoilsfoams",
+        "title:碳泡沫镍颗粒与碳纳米线圈协同提升微波吸收和环境适应性",
+        "url:https://doi.org/10.1002/inf2.70098"
+      ],
+      "doi": "10.1002/inf2.70098"
     }
   ],
   "news": [
@@ -6401,6 +6437,61 @@
         "title:aws上基于英伟达verarubin的ec2p7实例正式可用",
         "title:nvidiaandawsbringverarubintogeneralavailabilityonamazonec2advancingagenticandphysicalai",
         "url:https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai"
+      ],
+      "company": "NVIDIA"
+    },
+    {
+      "first_pushed": "2026-12-07",
+      "title": "Qwen Code · Release v0.29.5",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.5",
+      "keys": [
+        "title:qwencode0295改进工具会话隔离选项和代理恢复",
+        "title:qwencodereleasev0295",
+        "url:https://github.com/QwenLM/qwen-code/releases/tag/v0.29.5"
+      ],
+      "company": "Qwen"
+    },
+    {
+      "first_pushed": "2026-12-07",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "keys": [
+        "title:openaiandsalesforceexpandpartnershiptobringsalesforceworkflowstochatgptanddots",
+        "title:openai与salesforce扩大合作将客户业务流程接入chatgpt和dots",
+        "url:https://openai.com/index/expanding-our-salesforce-partnership"
+      ],
+      "company": "OpenAI"
+    },
+    {
+      "first_pushed": "2026-12-07",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "keys": [
+        "title:jointstatementontransitiontopostquantumcryptography",
+        "title:九家科技公司联合支持加快迁移至后量子密码标准",
+        "url:https://openai.com/index/joint-statement-post-quantum-cryptography"
+      ],
+      "company": "OpenAI"
+    },
+    {
+      "first_pushed": "2026-12-07",
+      "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+      "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+      "keys": [
+        "title:nvidiaadvanceswirelessnetworksasplatformsforphysicalai",
+        "title:英伟达发布aerialsense探索让无线网络同时承担通信与感知",
+        "url:https://blogs.nvidia.com/blog/wireless-networks-physical-ai"
+      ],
+      "company": "NVIDIA"
+    },
+    {
+      "first_pushed": "2026-12-07",
+      "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+      "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
+      "keys": [
+        "title:nvidiageonemohelpsdevelopersbuildagentstospeedgeospatialintelligencefromearthtoorbit",
+        "title:英伟达发布geonemo开放工具包辅助地理空间智能体开发",
+        "url:https://blogs.nvidia.com/blog/geonemo-open-toolkit"
       ],
       "company": "NVIDIA"
     }
