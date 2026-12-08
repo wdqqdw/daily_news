@@ -2983,6 +2983,42 @@
         "url:https://doi.org/10.1002/inf2.70098"
       ],
       "doi": "10.1002/inf2.70098"
+    },
+    {
+      "first_pushed": "2026-12-08",
+      "title": "A shared meaning component across languages in the human brain",
+      "url": "https://doi.org/10.1038/s41593-026-02523-6",
+      "keys": [
+        "doi:10.1038/s41593-026-02523-6",
+        "title:asharedmeaningcomponentacrosslanguagesinthehumanbrain",
+        "title:多语言模型揭示人脑跨语言共享的意义表征",
+        "url:https://doi.org/10.1038/s41593-026-02523-6"
+      ],
+      "doi": "10.1038/s41593-026-02523-6"
+    },
+    {
+      "first_pushed": "2026-12-08",
+      "title": "Dynamic categorization rules alter representations in human visual cortex",
+      "url": "https://doi.org/10.1038/s41467-025-58707-4",
+      "keys": [
+        "doi:10.1038/s41467-025-58707-4",
+        "title:dynamiccategorizationrulesalterrepresentationsinhumanvisualcortex",
+        "title:机器学习解码显示任务规则会改变人类视觉皮层的类别表征",
+        "url:https://doi.org/10.1038/s41467-025-58707-4"
+      ],
+      "doi": "10.1038/s41467-025-58707-4"
+    },
+    {
+      "first_pushed": "2026-12-08",
+      "title": "Colorectal cancer statistics, 2026",
+      "url": "https://doi.org/10.3322/caac.70067",
+      "keys": [
+        "doi:10.3322/caac.70067",
+        "title:colorectalcancerstatistics2026",
+        "title:美国结直肠癌统计总体发病下降年轻人群发病率上升",
+        "url:https://doi.org/10.3322/caac.70067"
+      ],
+      "doi": "10.3322/caac.70067"
     }
   ],
   "news": [
@@ -6494,6 +6530,61 @@
         "url:https://blogs.nvidia.com/blog/geonemo-open-toolkit"
       ],
       "company": "NVIDIA"
+    },
+    {
+      "first_pushed": "2026-12-08",
+      "title": "Qwen Code · Release v0.29.6",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.6",
+      "keys": [
+        "title:qwencodereleasev0296",
+        "title:通义千问发布qwencodev0296完善子智能体与会话恢复",
+        "url:https://github.com/QwenLM/qwen-code/releases/tag/v0.29.6"
+      ],
+      "company": "Qwen"
+    },
+    {
+      "first_pushed": "2026-12-08",
+      "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+      "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+      "keys": [
+        "title:americanmanufacturingneedsyounvidiassupplierssay",
+        "title:英伟达供应链圆桌制造业扩张仍需人才电力和配套生态",
+        "url:https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains"
+      ],
+      "company": "NVIDIA"
+    },
+    {
+      "first_pushed": "2026-12-08",
+      "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+      "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+      "keys": [
+        "title:nvidiaopenmodelsinviteresearcherstobreakgroundacrossfields",
+        "title:英伟达在neurips展示开放模型与智能体测试工具",
+        "url:https://blogs.nvidia.com/blog/neurips-open-models-research"
+      ],
+      "company": "NVIDIA"
+    },
+    {
+      "first_pushed": "2026-12-08",
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "url": "https://openai.com/business/customer-stories/godaddy",
+      "keys": [
+        "title:godaddy将openaidaybreak纳入日常安全测试",
+        "title:howgodaddybringsopenaidaybreakintoeverydaysecuritywork",
+        "url:https://openai.com/business/customer-stories/godaddy"
+      ],
+      "company": "OpenAI"
+    },
+    {
+      "first_pushed": "2026-12-08",
+      "title": "Momentic builds software tests that adapt as products change",
+      "url": "https://openai.com/business/customer-stories/momentic",
+      "keys": [
+        "title:momenticbuildssoftwareteststhatadaptasproductschange",
+        "title:momentic用ai智能体维护测试并复现软件缺陷",
+        "url:https://openai.com/business/customer-stories/momentic"
+      ],
+      "company": "OpenAI"
     }
   ]
 }
