@@ -839,5 +839,21 @@
     "checked_on": "2026-12-07",
     "discover": true,
     "notes": "Deep recurrent neural networks reconstruct annual human migration flows across 230 countries and regions since 1990. Training combines observed official statistics, census-based migrant stocks, net migration estimates and other recorded flow data with socioeconomic covariates. Estimates are evaluated against held-out data and outperform previous five-year flow estimates. Ensembles propagate uncertainty from inconsistent observations. This is an empirical study of population mobility, not simulated human subjects; the reconstructed flows remain estimates, especially where records are sparse."
+  },
+  "10.1038/s41593-026-02523-6": {
+    "doi": "10.1038/s41593-026-02523-6",
+    "title": "A shared meaning component across languages in the human brain",
+    "source": "https://www.nature.com/articles/s41593-026-02523-6",
+    "checked_on": "2026-12-08",
+    "discover": true,
+    "notes": "The original study uses multilingual language models to predict measured human fMRI responses in speakers of 21 languages. Encoding models trained on some languages generalize to previously unseen languages across language families, stimulus types and presentation modalities. Existing data cover 12 languages and newly collected data cover nine. Results support a shared component of linguistic meaning in the human brain, not identical language representations or a complete account of human understanding."
+  },
+  "10.1038/s41467-025-58707-4": {
+    "doi": "10.1038/s41467-025-58707-4",
+    "title": "Dynamic categorization rules alter representations in human visual cortex",
+    "source": "https://www.nature.com/articles/s41467-025-58707-4",
+    "checked_on": "2026-12-08",
+    "discover": true,
+    "notes": "Ten human participants categorized shapes under changing rules during three fMRI sessions each. Machine learning classifiers used binary and multinomial logistic regression with leave-one-run-out cross-validation and nested regularization selection to decode measured visual-cortex activity. GIST and the self-supervised neural network SimCLR compared image features. Neural representations became more discriminable across task-relevant boundaries, especially nearby, and this covaried with performance. These are observed human data; the association does not establish a causal intervention or broad population generality."
   }
 }

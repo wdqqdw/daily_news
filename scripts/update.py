@@ -554,6 +554,17 @@ def relevant(p, slot):
         return bool((COGNITION.search(title) or LANGUAGE_COGNITION.search(title) or human_reactions or human_conversation or human_communication or human_concepts or human_affect or human_imitation or human_language_prediction or empathic_judgement or human_moral_estimation or human_lexical) and (HUMAN_SUBJECT_TITLE.search(title) or empathic_judgement or human_moral_estimation) and (PERSON_TARGET.search(text) or LANGUAGE_COGNITION.search(title) or human_reactions or human_conversation or human_communication or human_concepts or human_affect or human_imitation or human_language_prediction or empathic_judgement or human_moral_estimation or human_lexical) and (MODELLING.search(text) or empathic_judgement or human_moral_estimation or human_lexical) and LLM.search(text))
     if slot == 2:
         text = title + ' ' + p.get('abstract','')[:1400]
+        # Dynamic visual categorization studies cognition using learned neural
+        # decoders. Require real participants, measured fMRI and held-out tests.
+        visual_categorization = (re.search(r'\bcategori[sz]ation\b',title,re.I)
+                                 and re.search(r'\bhuman visual cortex\b',title,re.I)
+                                 and observed_comparison
+                                 and re.search(r'\bhuman participants\b',conversation_source,re.I)
+                                 and AI.search(text)
+                                 and re.search(r'\bfMRI\b',text,re.I)
+                                 and re.search(r'\bclassifiers?\b',text,re.I)
+                                 and re.search(r'\bcross.validat\w*\b',text,re.I))
+        if visual_categorization:return p.get('citations',0)>=5
         # Population mobility is human behaviour measured in census/statistical
         # records. Require an AI model and held-out validation, not a simulation.
         human_migration = (re.search(r'\bhuman migration\b',title,re.I)

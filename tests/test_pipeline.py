@@ -29,6 +29,18 @@ def paper(doi,title=None,**extra):
     p.update(extra);return p
 
 class SelectionTests(unittest.TestCase):
+    def test_visual_categorization_keeps_real_data_and_impact_gates(self):
+        p=paper('10.1/visual-category','Dynamic categorization rules alter representations in human visual cortex',citations=5,
+                abstract='Human participants categorize shapes. Machine learning classifiers decode fMRI activity using cross-validation across held-out runs.')
+        self.assertTrue(relevant(p,2));self.assertFalse(relevant(p,1))
+        self.assertFalse(relevant(dict(p,citations=4),2))
+        self.assertFalse(relevant(dict(p,publication_types=['Review']),2))
+        for abstract in (p['abstract'].replace('Human participants','Simulated human participants'),
+                         p['abstract'].replace('Machine learning classifiers','Fixed rules'),
+                         p['abstract'].replace('fMRI','synthetic features'),
+                         p['abstract'].replace('cross-validation across held-out runs','training accuracy')):
+            self.assertFalse(relevant(dict(p,abstract=abstract),2))
+
     def test_emotion_geometry_requires_human_ratings_and_brain_data(self):
         p=paper('10.1/emotion','Multimodal large language models converge to human-like geometry of abstract emotion',citations=0,
                 abstract='Models correlate with human ratings of emotion and predict fMRI activity in human participants.')

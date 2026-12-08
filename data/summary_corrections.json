@@ -2608,5 +2608,50 @@
     "summary": "GeoNeMo 将地理空间与雷达加速库、模型适配工具和智能体组件组合，面向卫星数据分析、环境监测及灾害响应。英伟达与 AWS、Esri、Planet 等机构推进或探索相关工作流，并介绍地面与轨道计算的合作方向。公告主要说明工具和生态进展，尚未给出可普遍适用的灾害预测准确率或响应时间改善。",
     "summary_source": "https://blogs.nvidia.com/blog/geonemo-open-toolkit",
     "kind": "地理空间 AI 工具"
+  },
+  "doi:10.1038/s41593-026-02523-6": {
+    "title_zh": "多语言模型揭示人脑跨语言共享的意义表征",
+    "summary": "研究结合21种语言的功能磁共振数据，其中12种来自既有数据、9种为新采集，利用多语言模型建立脑活动预测模型。在部分语言上训练的模型能推广到未见过的语言，这种对应关系跨越语言家族、材料类型和呈现方式，支持人脑存在共享的语言意义成分；它不表示各语言的神经表征完全相同，也不证明模型已完整理解人类。",
+    "summary_source": "https://www.nature.com/articles/s41593-026-02523-6"
+  },
+  "doi:10.1038/s41467-025-58707-4": {
+    "title_zh": "机器学习解码显示：任务规则会改变人类视觉皮层的类别表征",
+    "summary": "研究让10名参与者在变化的规则下对相同形状分类，并各完成三次功能磁共振实验。研究者用逻辑回归分类器及留一运行交叉验证解码脑活动，发现与当前分类规则相关的类别边界两侧，神经表征更易区分，靠近边界处尤为明显，且与行为表现相关。结果提示视觉表征随任务需求调整，但样本较小，相关性不能直接建立因果关系。",
+    "summary_source": "https://www.nature.com/articles/s41467-025-58707-4"
+  },
+  "doi:10.3322/caac.70067": {
+    "title_zh": "美国结直肠癌统计：总体发病下降，年轻人群发病率上升",
+    "summary": "研究分析美国癌症登记和死亡统计，发病数据截至2022年、死亡数据截至2023年。2013—2022年，结直肠癌总体发病率年均下降0.9%，65岁及以上人群年均下降2.5%，但20—49岁人群年均上升3%，提示总体改善掩盖了年龄群体之间的差异。这些是美国人群的历史趋势，不是对2026年已发生病例的统计，也不能据此确定年轻人发病上升的原因。",
+    "summary_source": "https://acsjournals.onlinelibrary.wiley.com/doi/10.3322/caac.70067"
+  },
+  "url:https://github.com/QwenLM/qwen-code/releases/tag/v0.29.6": {
+    "title_zh": "通义千问发布 Qwen Code v0.29.6，完善子智能体与会话恢复",
+    "summary": "Qwen Code v0.29.6 为扩展中的子智能体加入经编译校验的 maxTurns 限制，并修复托管执行中失效会话、迟到回复及恢复轮次的处理。更新还减少流式输出的日志写入开销，改进会话目录扫描与冷恢复，修复 VS Code 预览、Linux CLI 启动及 RPM 依赖问题。维护者表示没有已知破坏性变更；这是工具维护版本，不是新的基础模型研究。",
+    "summary_source": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.6",
+    "kind": "开发工具更新"
+  },
+  "url:https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains": {
+    "title_zh": "英伟达供应链圆桌：制造业扩张仍需人才、电力和配套生态",
+    "summary": "英伟达介绍与 Amkor、康宁、美光及罗克韦尔自动化在 GTC 华盛顿的讨论：数字孪生、机器人与自动化可改善生产流程，但新工厂仍依赖熟练劳动力、电力与本地供应链。与会企业特别指出，电力基础设施建设周期可能长于晶圆与封装工厂，人才培养也必须同步推进。文章是供应商对制造业条件的分析，并非又一次新建厂公告或已完成的产能验证。",
+    "summary_source": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+    "kind": "制造业与 AI 生态"
+  },
+  "url:https://blogs.nvidia.com/blog/neurips-open-models-research": {
+    "title_zh": "英伟达在 NeurIPS 展示开放模型与智能体测试工具",
+    "summary": "英伟达介绍 NeurIPS 上的开放模型进展：Nemotron-Cascade 按领域分阶段训练推理能力，Nemotron-Labs-Sigma 通过块状文本生成探索推理提速，NeMo User Sim 则利用模拟用户测试智能体。公告还涵盖机器人数据与大气模拟方向。相关速度、竞赛及基准成绩来自英伟达所引述的研究或测试，不能直接等同于真实用户场景的表现；本条作为公司研究动态收录。",
+    "summary_source": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+    "kind": "开放模型与研究动态"
+  },
+  "url:https://openai.com/business/customer-stories/godaddy": {
+    "title_zh": "GoDaddy 将 OpenAI Daybreak 纳入日常安全测试",
+    "summary": "OpenAI 的客户案例介绍，GoDaddy 用 Daybreak Blue 辅助代码审查与漏洞分级，用 Daybreak Red 支持红队测试，并将自动化渗透测试纳入新产品和重大功能更新的交付流程。团队按操作后果、可逆性及客户影响确定哪些决策仍需人工判断，也正尝试把能力扩展到旧系统。案例未提供独立验证的漏洞检出率，不能解读为安全风险已被消除。",
+    "summary_source": "https://openai.com/business/customer-stories/godaddy",
+    "kind": "企业 AI 应用"
+  },
+  "url:https://openai.com/business/customer-stories/momentic": {
+    "title_zh": "Momentic 用 AI 智能体维护测试并复现软件缺陷",
+    "summary": "OpenAI 客户案例介绍，Momentic 使用 GPT-6.2 Sol 与 GPT-6 Luna 规划和执行测试，并按产品界面变化维护测试流程。其 Mo 智能体探索应用、复现缺陷并输出日志与录像，另有智能体区分产品错误、预期界面变化及外部依赖故障，再修复适用的测试。文中的基准对比由企业自行组织，覆盖有限应用，不能据此推断对所有软件或缺陷类型都有同样效果。",
+    "summary_source": "https://openai.com/business/customer-stories/momentic",
+    "kind": "软件测试智能体"
   }
 }
