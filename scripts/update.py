@@ -358,6 +358,17 @@ def relevant(p, slot):
                               and re.search(r'\b(?:magnetoencephalography|electrocorticography|MEG|ECoG)\b',conversation_source,re.I)
                               and re.search(r'\bsurprisal\b',conversation_source,re.I)
                               and LLM.search(conversation_source))
+    # Empathy and humanness ratings need actual writers and independent human
+    # evaluators; model self-ratings are not a human comparison.
+    advice_empathy = (re.search(r'\bperceived humanness\b',title,re.I)
+                      and re.search(r'\bempathy\b',title,re.I)
+                      and re.search(r'\brelationship advice\b',title,re.I)
+                      and observed_comparison
+                      and re.search(r'\bhuman writers\b',conversation_source,re.I)
+                      and re.search(r'\bhuman (?:raters|ratings)\b',conversation_source,re.I)
+                      and re.search(r'\bcompar\w*\b',conversation_source,re.I)
+                      and LLM.search(title+' '+conversation_source))
+    if slot == 1 and advice_empathy:return True
     if slot == 1:
         # An LLM narrating another model's predictions does not model people.
         if LLM_REPORTING_ONLY.search(p.get('abstract','')):return False
@@ -554,6 +565,16 @@ def relevant(p, slot):
         return bool((COGNITION.search(title) or LANGUAGE_COGNITION.search(title) or human_reactions or human_conversation or human_communication or human_concepts or human_affect or human_imitation or human_language_prediction or empathic_judgement or human_moral_estimation or human_lexical) and (HUMAN_SUBJECT_TITLE.search(title) or empathic_judgement or human_moral_estimation) and (PERSON_TARGET.search(text) or LANGUAGE_COGNITION.search(title) or human_reactions or human_conversation or human_communication or human_concepts or human_affect or human_imitation or human_language_prediction or empathic_judgement or human_moral_estimation or human_lexical) and (MODELLING.search(text) or empathic_judgement or human_moral_estimation or human_lexical) and LLM.search(text))
     if slot == 2:
         text = title + ' ' + p.get('abstract','')[:1400]
+        # Joint demographic stereotypes qualify through observed human choices,
+        # learned image analysis and an empirical census benchmark.
+        demographic_distortion = (re.search(r'\bage and gender distortion\b',title,re.I)
+                                   and observed_comparison
+                                   and re.search(r'\bhuman participants\b',conversation_source,re.I)
+                                   and re.search(r'\bpre.registered experiment\b',text,re.I)
+                                   and re.search(r'\bcensus\b',text,re.I)
+                                   and re.search(r'\bhiring preferences\b',text,re.I)
+                                   and re.search(r'\bmachine learning\b',text,re.I))
+        if demographic_distortion:return p.get('citations',0)>=5
         # Dynamic visual categorization studies cognition using learned neural
         # decoders. Require real participants, measured fMRI and held-out tests.
         visual_categorization = (re.search(r'\bcategori[sz]ation\b',title,re.I)

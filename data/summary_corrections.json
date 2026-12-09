@@ -2653,5 +2653,56 @@
     "summary": "OpenAI 客户案例介绍，Momentic 使用 GPT-6.2 Sol 与 GPT-6 Luna 规划和执行测试，并按产品界面变化维护测试流程。其 Mo 智能体探索应用、复现缺陷并输出日志与录像，另有智能体区分产品错误、预期界面变化及外部依赖故障，再修复适用的测试。文中的基准对比由企业自行组织，覆盖有限应用，不能据此推断对所有软件或缺陷类型都有同样效果。",
     "summary_source": "https://openai.com/business/customer-stories/momentic",
     "kind": "软件测试智能体"
+  },
+  "doi:10.1038/s41467-026-77350-1": {
+    "title_zh": "模型写得像人，不等于更有共情：五项关系建议实验",
+    "summary": "五项研究比较人类作者与 GPT-4、GPT-4o 撰写的关系建议和描述，再由独立参与者判断文本来源或共情程度。要求“写得像人”主要提高了模型文本的人类感；模型也能分别提高共情感或人类感，二者并不必然同步。非正式的对话风格是影响判断的线索之一。结果衡量的是读者感知，不能证明模型拥有情感体验或普遍的社会理解能力。",
+    "summary_source": "https://www.nature.com/articles/s41467-026-77350-1"
+  },
+  "doi:10.1038/s41586-025-09581-z": {
+    "title_zh": "网络媒体与语言模型共同呈现年龄和性别偏差",
+    "summary": "研究结合机器学习、人工编码与美国人口普查资料，分析近140万张图像及视频中的人物表征，并考察九种语言模型。尽管劳动力统计没有对应的系统性年龄差异，网络内容仍普遍把女性呈现得比男性年轻；459名参与者的预注册实验发现，搜索职业图像会强化相关信念与招聘偏好。结果揭示媒体和算法如何放大刻板印象，但不能直接推广到所有国家或招聘场景。",
+    "summary_source": "https://www.nature.com/articles/s41586-025-09581-z"
+  },
+  "doi:10.1038/s41746-026-02428-5": {
+    "title_zh": "医生评估发现：聊天模型对患者医疗提问仍会给出不安全回答",
+    "summary": "研究让四款聊天模型回答 HealthAdvice 数据集中的222个医疗求助问题，由医生评估共888条回答。各模型“存在问题”的回答占21.6%至43.2%，其中被判为不安全的回答占5%至13%；问题包括缺少必要追问及可能有害的建议。研究检验的是当时版本在特定问题集上的回答质量，没有测量真实患者伤害，比例也不能直接套用到当前所有模型或医疗场景。",
+    "summary_source": "https://www.nature.com/articles/s41746-026-02428-5"
+  },
+  "url:https://github.com/QwenLM/qwen-code/releases/tag/v0.29.7": {
+    "title_zh": "Qwen Code v0.29.7 完善托管输入、远程执行与更新校验",
+    "summary": "新版 Qwen Code 为较大的托管 Hook 输入增加分块或外部引用，完善 ACP 接口和统一错误响应，并改进 Web Shell 的子会话跳转、工作区轮询及 CI 状态显示。更新还校验原生软件包是否完整、清理遗留的 Git 和 GitHub 辅助进程，修复长期运行时的资源泄漏。发布说明称没有已知破坏性变更；本条属于开发工具维护动态。",
+    "summary_source": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.7",
+    "kind": "开发工具更新"
+  },
+  "url:https://openai.com/index/vulnerability-response-with-ai": {
+    "title_zh": "OpenAI 用 Codex 协助跨产品漏洞排查与协调修复",
+    "summary": "OpenAI 介绍与 Searchlight Cyber 协作处理 NemesIIS 漏洞的过程：团队用 Codex 分析 Exchange 和 SharePoint 中共享软件的差异，在自有受控环境验证影响，并向微软及 CISA 通报。补丁准备期间，团队还测试临时防护措施。公告重点是跨产品影响分析和协调响应；文中说明微软已发布安全更新，并未证明 AI 可以替代完整的安全审计。",
+    "summary_source": "https://openai.com/index/vulnerability-response-with-ai",
+    "kind": "安全研究与漏洞响应"
+  },
+  "url:https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images": {
+    "title_zh": "谷歌发布 Nano Banana 3，强化局部编辑和多轮图像一致性",
+    "summary": "谷歌发布 Nano Banana 3，支持选定物体后局部修改、将图像拆成可编辑图层、指定颜色和字体，以及生成或移除背景以获得透明素材。公告还强调连续编辑中的人物和场景一致性，并介绍最高8K的放大能力及在 Gemini、API 和创意工具中的逐步开放。具体功能随产品而异，宣传中的精度和一致性仍需结合实际任务验证。",
+    "summary_source": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+    "kind": "图像模型发布"
+  },
+  "url:https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity": {
+    "title_zh": "英伟达在内部推广 Perplexity Computer，扩展研究与运营自动化",
+    "summary": "英伟达介绍 Perplexity Computer 在内部试点后的全球推广：试点累计超过200万次会话，团队用它结合内部知识和外部检索，处理战略报告、产品信息核对及运营事务。公告同时说明 Nemotron 模型、GPU 推理和 OpenShell 访问控制的作用。效率与准确率提升来自企业自报的具体工作流，不能等同于所有任务均能获得相同收益。",
+    "summary_source": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+    "kind": "企业智能体部署"
+  },
+  "url:https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex": {
+    "title_zh": "Perplexity 介绍用 Codex 开发软件、用 Daybreak 检查系统安全",
+    "summary": "OpenAI 客户案例介绍，Perplexity 工程团队在远程开发环境使用 Codex 编写代码、测试与审查，并检查拉取请求的安全影响。团队也测试 Cyber 模型及 Daybreak，以发现跨系统关联才显现的问题；其 Computer 产品提供多模型选择来执行较长任务。文章属于客户经验分享，未给出独立验证的开发效率或漏洞检出率对照。",
+    "summary_source": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+    "kind": "AI 开发与安全应用"
+  },
+  "url:https://blogs.nvidia.com/blog/genesis-mission-fusion-research": {
+    "title_zh": "英伟达推出 cuPlasma，加速聚变等离子体模拟",
+    "summary": "英伟达介绍与聚变企业及美国国家实验室合作开发的 CUDA-X 库 cuPlasma，用于加速等离子体与磁场、辐射相互作用的计算。公司报告，一项超过22亿网格的三维模拟在指定 GPU 配置下由约四个月缩短至四天多，并推进激光传播、聚变不稳定性及燃料循环研究。该结果是特定模拟的性能对比，不代表已实现商业聚变发电。",
+    "summary_source": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
+    "kind": "科学计算工具"
   }
 }

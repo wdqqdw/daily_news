@@ -165,5 +165,10 @@
     "published": "2025-12-10",
     "source": "https://www.nejm.org/doi/abs/10.1056/NEJMoa2514661",
     "reason": "Publisher records first online publication on 10 December 2025; 26 February 2026 is the later issue date."
+  },
+  "10.1056/nejmoa2608510": {
+    "published": "2026-08-28",
+    "source": "https://flore.unifi.it/bitstream/2158/1486594/1/NEJMoa2608510.pdf",
+    "reason": "The NEJM original article explicitly gives 28 August 2026 as first online publication on its first page; 26 November 2026 is the later issue date."
   }
 }
