@@ -1,0 +1,341 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T09:47:56+08:00",
+  "label": "DAILY EDITION",
+  "papers": [
+    {
+      "type": "journal-article",
+      "title": "Brain-inspired large model mindreading",
+      "doi": "10.1016/j.neuroimage.2026.122108",
+      "url": "https://doi.org/10.1016/j.neuroimage.2026.122108",
+      "journal": "NeuroImage",
+      "publisher": "Elsevier BV",
+      "published": "2026-07-09",
+      "authors": "Jin et al.",
+      "citations": 5,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1016%2Fj.neuroimage.2026.122108",
+      "publication_date_source": "https://pubmed.ncbi.nlm.nih.gov/42413890/",
+      "slot": 1,
+      "freshness": "近期研究 · 其他期刊补充",
+      "reason": "题录涉及语言模型与人的认知、行为或神经表征，适合追踪 LLM 对人的理解与建模。",
+      "evidence": "检索时间：2026-12-10；来源：Crossref；引用数 5，距发表 154 天。优先匹配期刊品牌与主题，再考虑新近程度和引用。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。发表日期已按经来源核实的首次在线日期校正。",
+      "summary": "研究比较多模态大语言模型与83名参与者在视觉心智理论任务中的回答，并测量参与者的功能磁共振脑活动。在人答对、模型答错的题目上，人类楔前叶和中颞区活动更强，功能连接也有差异。研究用神经特征区分这类试次与双方答对的试次，分类准确率最高为78.6%；这不是通用读心准确率，文中提出的模型改进框架也尚待验证。",
+      "tag": "认知与行为建模",
+      "ranking_score": 7.6504,
+      "title_zh": "用脑活动定位多模态大模型在理解他人心智时的薄弱环节",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/42413890/",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "type": "journal-article",
+      "title": "Examining human reliance on artificial intelligence in decision making",
+      "doi": "10.1038/s41598-026-34983-y",
+      "url": "https://doi.org/10.1038/s41598-026-34983-y",
+      "journal": "Scientific Reports",
+      "publisher": "Springer Science and Business Media LLC",
+      "published": "2026-02-05",
+      "authors": "Pearson et al.",
+      "citations": 24,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1038%2Fs41598-026-34983-y",
+      "slot": 2,
+      "freshness": "延伸阅读 · 较早发表",
+      "reason": "使用人工智能研究人的认知、行为或脑机制，综合主题匹配、引用数与发表时间入选。",
+      "evidence": "检索时间：2026-12-10；来源：Crossref；引用数 24，距发表 308 天。评分依据公开题录、引用总数与发表时间。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。",
+      "summary": "295名参与者判断80张人脸是真实照片还是合成图像，并接收标注为来自人类或AI的建议；建议由实验预设，正确率均为一半。在AI建议条件下，对AI态度更积极的人辨别表现较差，而人类建议条件下未发现信任与表现的同样关系。研究揭示了建议来源标签与人的判断之间的联系，不能据此推断信任所有AI都会损害决策。",
+      "tag": "研究人的人工智能工作",
+      "ranking_score": 12.1986,
+      "title_zh": "人如何依赖 AI 建议：295人实验考察态度、信任与判断表现",
+      "summary_source": "https://www.nature.com/articles/s41598-026-34983-y",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "type": "journal-article",
+      "title": "Trastuzumab Deruxtecan in Residual HER2-Positive Early Breast Cancer",
+      "doi": "10.1056/nejmoa2514661",
+      "url": "https://doi.org/10.1056/nejmoa2514661",
+      "journal": "New England Journal of Medicine",
+      "publisher": "Massachusetts Medical Society",
+      "published": "2025-12-10",
+      "authors": "Loibl et al.",
+      "citations": 112,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1056%2Fnejmoa2514661",
+      "publication_date_source": "https://www.nejm.org/doi/abs/10.1056/NEJMoa2514661",
+      "slot": 3,
+      "freshness": "延伸阅读 · 较早发表",
+      "reason": "本次跨领域候选中热度评分最高的未读研究：公开记录 112 次引用，约 9.21 次 / 月。",
+      "evidence": "检索时间：2026-12-10；来源：Crossref；引用数 112，距发表 365 天。评分依据公开题录、引用总数与发表时间。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。发表日期已按经来源核实的首次在线日期校正。",
+      "summary": "这项开放标签三期随机试验纳入1635名新辅助治疗后仍有浸润性残留病灶的高风险HER2阳性早期乳腺癌患者，比较T-DXd与T-DM1。三年无浸润性疾病生存率为92.4%与83.7%；但药物相关间质性肺病发生率为9.6%与1.6%，T-DXd组有两例相关死亡。结果针对特定患者和这一生存终点，不能等同于已证实治愈或总生存改善。",
+      "tag": "跨学科 / 引用热度",
+      "ranking_score": 11.762,
+      "title_zh": "高风险 HER2 阳性早期乳腺癌试验：T-DXd 改善无浸润性疾病生存",
+      "summary_source": "https://library.smh.com/sites/default/files/2026-09/NEJMoa2514661.pdf",
+      "summary_method": "人工核对公开原文"
+    }
+  ],
+  "news": [
+    {
+      "company": "Qwen",
+      "kind": "开发工具更新",
+      "published": "2026-12-09",
+      "title": "Qwen Code · Release v0.29.8",
+      "summary": "Qwen Code 0.29.8 更新 WebShell 拉取请求徽标，展示待处理评审、草稿和就绪状态，并为跟踪失败增加退避、限流与跨工作区去重。粘贴图片后可立即上传并显示进度，发送前等待服务端引用就绪；不同工作区也能保留各自的运行版本。本次主要改善开发工作流与可靠性，版本说明未列出已知破坏性变更。",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.8",
+      "source_feed": "https://github.com/QwenLM/qwen-code/releases.atom",
+      "title_zh": "Qwen Code 0.29.8 改进 WebShell 的 PR 跟踪与图片上传",
+      "summary_source": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.8",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "company": "OpenAI",
+      "kind": "产品安全措施",
+      "published": "2026-12-09",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "summary": "OpenAI 与专注网络安全和暴力预防的 Moonshot 合作，在 ChatGPT 中逐步推出警告、结束高风险对话及必要时暂停账户24小时等措施。公司称，测试期间启用干预的账户发送潜在伤害他人的风险消息平均减少43%。这衡量的是平台消息变化，尚不能证明现实暴力相应减少；合作方是 Moonshot 安全组织。",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "source_feed": "https://openai.com/news/rss.xml",
+      "title_zh": "OpenAI 与暴力预防组织 Moonshot 合作，引入对话风险干预",
+      "summary_source": "https://openai.com/index/violence-interventions-in-chatgpt/",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "company": "OpenAI",
+      "kind": "工程仿真研究进展",
+      "published": "2026-12-09",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "summary": "OpenAI 披露与马自达合作的仿真结果：Astra 迭代设计的吸能盒相较矩形初始件吸能接近翻倍；多智能体联合调整整车形状后，一次较长的流体仿真估计风阻降低9.3%。研究也发现，仅改善车头局部气流反而可能增加整车阻力。上述属于仿真及公司研究展示，尚不能等同于实车碰撞性能或量产节能效果。",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "source_feed": "https://openai.com/news/rss.xml",
+      "title_zh": "马自达与 OpenAI 公布 Astra 汽车仿真设计进展",
+      "summary_source": "https://openai.com/index/mazda-openai-automotive-design-astra/",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "company": "NVIDIA",
+      "kind": "医疗科研与实验自动化",
+      "published": "2026-12-01",
+      "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
+      "summary": "英伟达介绍向 ARPA-H 的医疗机器人项目提供仿真训练工具，并通过 CodonFM 支持遗传序列设计；合作方还在开发疾病研究助手和能调用实验仪器的智能体。公司展示了蛋白表达与实验流程的早期结果，强调把科研问题、数据分析和实验执行连接起来。这些是研发及合作进展，不能视为新疗法已获临床验证或批准。",
+      "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
+      "source_feed": "https://blogs.nvidia.com/feed/",
+      "title_zh": "英伟达公布医疗机器人、RNA 设计与自动化实验室合作进展",
+      "summary_source": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "company": "NVIDIA",
+      "kind": "机器人部署与安全认证",
+      "published": "2026-12-01",
+      "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
+      "summary": "英伟达称 IGX Thor 芯片已获 TÜV Rheinland 的 IEC 61508 符合性认证，并介绍工厂、仓储、农业与施工机器人应用。Agility 正把 Halos 和 IGX Thor 集成到 Digit 5 的人员检测安全系统；其他伙伴使用 Isaac 仿真和 Cosmos 模型训练与验证机器人。该认证针对芯片，不能视为所有合作机器人的整机安全认证。",
+      "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
+      "source_feed": "https://blogs.nvidia.com/feed/",
+      "title_zh": "英伟达更新机器人部署进展，IGX Thor 芯片获功能安全符合性认证",
+      "summary_source": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
+      "summary_method": "人工核对公开原文"
+    }
+  ],
+  "notices": [
+    "本期有 1 个来源暂时不可用，内容来自其余可用来源。"
+  ],
+  "sources": [
+    {
+      "source": "AI cognitive strategies",
+      "ok": true,
+      "items": 65
+    },
+    {
+      "source": "Human decision models",
+      "ok": true,
+      "items": 124
+    },
+    {
+      "source": "AI personality correlations",
+      "ok": true,
+      "items": 75
+    },
+    {
+      "source": "LLM human modelling",
+      "ok": true,
+      "items": 76
+    },
+    {
+      "source": "AI human judgement",
+      "ok": true,
+      "items": 83
+    },
+    {
+      "source": "LLM human memory",
+      "ok": true,
+      "items": 99
+    },
+    {
+      "source": "Human reasoning models",
+      "ok": true,
+      "items": 80
+    },
+    {
+      "source": "Human visual representations",
+      "ok": true,
+      "items": 120
+    },
+    {
+      "source": "LLM human concepts",
+      "ok": true,
+      "items": 112
+    },
+    {
+      "source": "Human sentence representations",
+      "ok": true,
+      "items": 99
+    },
+    {
+      "source": "LLM social norms",
+      "ok": true,
+      "items": 72
+    },
+    {
+      "source": "Human concept formation",
+      "ok": true,
+      "items": 103
+    },
+    {
+      "source": "LLM belief modelling",
+      "ok": true,
+      "items": 97
+    },
+    {
+      "source": "AI human empathy",
+      "ok": true,
+      "items": 75
+    },
+    {
+      "source": "LLM social experiments",
+      "ok": true,
+      "items": 72
+    },
+    {
+      "source": "AI human behaviour",
+      "ok": true,
+      "items": 76
+    },
+    {
+      "source": "LLM cognition",
+      "ok": true,
+      "items": 83
+    },
+    {
+      "source": "Human interaction",
+      "ok": true,
+      "items": 68
+    },
+    {
+      "source": "AI human cognition impact",
+      "ok": true,
+      "items": 78
+    },
+    {
+      "source": "LLM brain alignment",
+      "ok": true,
+      "items": 91
+    },
+    {
+      "source": "AI human decisions",
+      "ok": true,
+      "items": 120
+    },
+    {
+      "source": "Indexed LLM human research",
+      "ok": true,
+      "items": 3
+    },
+    {
+      "source": "LLM personality inference",
+      "ok": true,
+      "items": 55
+    },
+    {
+      "source": "Human representational alignment",
+      "ok": true,
+      "items": 73
+    },
+    {
+      "source": "LLM social reaction prediction",
+      "ok": true,
+      "items": 76
+    },
+    {
+      "source": "AI personality prediction",
+      "ok": true,
+      "items": 120
+    },
+    {
+      "source": "Neural models of cognition",
+      "ok": true,
+      "items": 139
+    },
+    {
+      "source": "News OpenAI",
+      "ok": true,
+      "items": 40
+    },
+    {
+      "source": "News Google DeepMind",
+      "ok": true,
+      "items": 5
+    },
+    {
+      "source": "Cross-discipline recent citations",
+      "ok": true,
+      "items": 14
+    },
+    {
+      "source": "News NVIDIA",
+      "ok": true,
+      "items": 18
+    },
+    {
+      "source": "News Microsoft Research",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "source": "Page https://www.anthropic.com/news",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "source": "Indexed AI human research",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "source": "Page https://deepseek.com/en/news/",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "source": "News Qwen",
+      "ok": true,
+      "items": 3
+    },
+    {
+      "source": "Page https://api-docs.deepseek.com/news/",
+      "ok": false,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "Cross-discipline annual citations",
+      "ok": true,
+      "items": 81
+    },
+    {
+      "source": "Verified full-text methods",
+      "ok": true,
+      "items": 2
+    }
+  ],
+  "candidate_count": 2000
+}

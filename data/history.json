@@ -3055,6 +3055,42 @@
         "url:https://doi.org/10.1038/s41746-026-02428-5"
       ],
       "doi": "10.1038/s41746-026-02428-5"
+    },
+    {
+      "first_pushed": "2026-12-10",
+      "title": "Brain-inspired large model mindreading",
+      "url": "https://doi.org/10.1016/j.neuroimage.2026.122108",
+      "keys": [
+        "doi:10.1016/j.neuroimage.2026.122108",
+        "title:braininspiredlargemodelmindreading",
+        "title:用脑活动定位多模态大模型在理解他人心智时的薄弱环节",
+        "url:https://doi.org/10.1016/j.neuroimage.2026.122108"
+      ],
+      "doi": "10.1016/j.neuroimage.2026.122108"
+    },
+    {
+      "first_pushed": "2026-12-10",
+      "title": "Examining human reliance on artificial intelligence in decision making",
+      "url": "https://doi.org/10.1038/s41598-026-34983-y",
+      "keys": [
+        "doi:10.1038/s41598-026-34983-y",
+        "title:examininghumanrelianceonartificialintelligenceindecisionmaking",
+        "title:人如何依赖ai建议295人实验考察态度信任与判断表现",
+        "url:https://doi.org/10.1038/s41598-026-34983-y"
+      ],
+      "doi": "10.1038/s41598-026-34983-y"
+    },
+    {
+      "first_pushed": "2026-12-10",
+      "title": "Trastuzumab Deruxtecan in Residual HER2-Positive Early Breast Cancer",
+      "url": "https://doi.org/10.1056/nejmoa2514661",
+      "keys": [
+        "doi:10.1056/nejmoa2514661",
+        "title:trastuzumabderuxtecaninresidualher2positiveearlybreastcancer",
+        "title:高风险her2阳性早期乳腺癌试验tdxd改善无浸润性疾病生存",
+        "url:https://doi.org/10.1056/nejmoa2514661"
+      ],
+      "doi": "10.1056/nejmoa2514661"
     }
   ],
   "news": [
@@ -6685,6 +6721,61 @@
         "title:nvidiaexpandsitsgenesismissionworkwithnewfusiontechnologytoadvancediscoveryofnewenergysources",
         "title:英伟达推出cuplasma加速聚变等离子体模拟",
         "url:https://blogs.nvidia.com/blog/genesis-mission-fusion-research"
+      ],
+      "company": "NVIDIA"
+    },
+    {
+      "first_pushed": "2026-12-10",
+      "title": "Qwen Code · Release v0.29.8",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.8",
+      "keys": [
+        "title:qwencode0298改进webshell的pr跟踪与图片上传",
+        "title:qwencodereleasev0298",
+        "url:https://github.com/QwenLM/qwen-code/releases/tag/v0.29.8"
+      ],
+      "company": "Qwen"
+    },
+    {
+      "first_pushed": "2026-12-10",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "keys": [
+        "title:openaiandmoonshotpartnertointroduceearlierinterventionstohelppreventviolencerelatedharm",
+        "title:openai与暴力预防组织moonshot合作引入对话风险干预",
+        "url:https://openai.com/index/violence-interventions-in-chatgpt"
+      ],
+      "company": "OpenAI"
+    },
+    {
+      "first_pushed": "2026-12-10",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "keys": [
+        "title:howmazdaandopenaiarerethinkingautomotivedesignwithastra",
+        "title:马自达与openai公布astra汽车仿真设计进展",
+        "url:https://openai.com/index/mazda-openai-automotive-design-astra"
+      ],
+      "company": "OpenAI"
+    },
+    {
+      "first_pushed": "2026-12-10",
+      "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
+      "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
+      "keys": [
+        "title:patientsmoveclosertobettertreatmentsasnvidiaandhealthcareleadersspeedresearch",
+        "title:英伟达公布医疗机器人rna设计与自动化实验室合作进展",
+        "url:https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research"
+      ],
+      "company": "NVIDIA"
+    },
+    {
+      "first_pushed": "2026-12-10",
+      "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
+      "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
+      "keys": [
+        "title:fromfactoryfloorstofarmfieldsrobotstakeontheheavyliftingwithnvidiatechnologies",
+        "title:英伟达更新机器人部署进展igxthor芯片获功能安全符合性认证",
+        "url:https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce"
       ],
       "company": "NVIDIA"
     }
