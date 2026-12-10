@@ -170,5 +170,10 @@
     "published": "2026-08-28",
     "source": "https://flore.unifi.it/bitstream/2158/1486594/1/NEJMoa2608510.pdf",
     "reason": "The NEJM original article explicitly gives 28 August 2026 as first online publication on its first page; 26 November 2026 is the later issue date."
+  },
+  "10.1016/j.neuroimage.2026.122108": {
+    "published": "2026-07-09",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42413890/",
+    "reason": "PubMed records Epub 9 July 2026; Crossref supplies only the later September volume month, which must not be converted into an invented publication day."
   }
 }

@@ -2704,5 +2704,50 @@
     "summary": "英伟达介绍与聚变企业及美国国家实验室合作开发的 CUDA-X 库 cuPlasma，用于加速等离子体与磁场、辐射相互作用的计算。公司报告，一项超过22亿网格的三维模拟在指定 GPU 配置下由约四个月缩短至四天多，并推进激光传播、聚变不稳定性及燃料循环研究。该结果是特定模拟的性能对比，不代表已实现商业聚变发电。",
     "summary_source": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
     "kind": "科学计算工具"
+  },
+  "doi:10.1016/j.neuroimage.2026.122108": {
+    "title_zh": "用脑活动定位多模态大模型在理解他人心智时的薄弱环节",
+    "summary": "研究比较多模态大语言模型与83名参与者在视觉心智理论任务中的回答，并测量参与者的功能磁共振脑活动。在人答对、模型答错的题目上，人类楔前叶和中颞区活动更强，功能连接也有差异。研究用神经特征区分这类试次与双方答对的试次，分类准确率最高为78.6%；这不是通用读心准确率，文中提出的模型改进框架也尚待验证。",
+    "summary_source": "https://pubmed.ncbi.nlm.nih.gov/42413890/"
+  },
+  "doi:10.1038/s41598-026-34983-y": {
+    "title_zh": "人如何依赖 AI 建议：295人实验考察态度、信任与判断表现",
+    "summary": "295名参与者判断80张人脸是真实照片还是合成图像，并接收标注为来自人类或AI的建议；建议由实验预设，正确率均为一半。在AI建议条件下，对AI态度更积极的人辨别表现较差，而人类建议条件下未发现信任与表现的同样关系。研究揭示了建议来源标签与人的判断之间的联系，不能据此推断信任所有AI都会损害决策。",
+    "summary_source": "https://www.nature.com/articles/s41598-026-34983-y"
+  },
+  "doi:10.1056/nejmoa2514661": {
+    "title_zh": "高风险 HER2 阳性早期乳腺癌试验：T-DXd 改善无浸润性疾病生存",
+    "summary": "这项开放标签三期随机试验纳入1635名新辅助治疗后仍有浸润性残留病灶的高风险HER2阳性早期乳腺癌患者，比较T-DXd与T-DM1。三年无浸润性疾病生存率为92.4%与83.7%；但药物相关间质性肺病发生率为9.6%与1.6%，T-DXd组有两例相关死亡。结果针对特定患者和这一生存终点，不能等同于已证实治愈或总生存改善。",
+    "summary_source": "https://library.smh.com/sites/default/files/2026-09/NEJMoa2514661.pdf"
+  },
+  "url:https://github.com/QwenLM/qwen-code/releases/tag/v0.29.8": {
+    "title_zh": "Qwen Code 0.29.8 改进 WebShell 的 PR 跟踪与图片上传",
+    "summary": "Qwen Code 0.29.8 更新 WebShell 拉取请求徽标，展示待处理评审、草稿和就绪状态，并为跟踪失败增加退避、限流与跨工作区去重。粘贴图片后可立即上传并显示进度，发送前等待服务端引用就绪；不同工作区也能保留各自的运行版本。本次主要改善开发工作流与可靠性，版本说明未列出已知破坏性变更。",
+    "summary_source": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.8",
+    "kind": "开发工具更新"
+  },
+  "url:https://openai.com/index/violence-interventions-in-chatgpt": {
+    "title_zh": "OpenAI 与暴力预防组织 Moonshot 合作，引入对话风险干预",
+    "summary": "OpenAI 与专注网络安全和暴力预防的 Moonshot 合作，在 ChatGPT 中逐步推出警告、结束高风险对话及必要时暂停账户24小时等措施。公司称，测试期间启用干预的账户发送潜在伤害他人的风险消息平均减少43%。这衡量的是平台消息变化，尚不能证明现实暴力相应减少；合作方是 Moonshot 安全组织。",
+    "summary_source": "https://openai.com/index/violence-interventions-in-chatgpt/",
+    "kind": "产品安全措施"
+  },
+  "url:https://openai.com/index/mazda-openai-automotive-design-astra": {
+    "title_zh": "马自达与 OpenAI 公布 Astra 汽车仿真设计进展",
+    "summary": "OpenAI 披露与马自达合作的仿真结果：Astra 迭代设计的吸能盒相较矩形初始件吸能接近翻倍；多智能体联合调整整车形状后，一次较长的流体仿真估计风阻降低9.3%。研究也发现，仅改善车头局部气流反而可能增加整车阻力。上述属于仿真及公司研究展示，尚不能等同于实车碰撞性能或量产节能效果。",
+    "summary_source": "https://openai.com/index/mazda-openai-automotive-design-astra/",
+    "kind": "工程仿真研究进展"
+  },
+  "url:https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research": {
+    "title_zh": "英伟达公布医疗机器人、RNA 设计与自动化实验室合作进展",
+    "summary": "英伟达介绍向 ARPA-H 的医疗机器人项目提供仿真训练工具，并通过 CodonFM 支持遗传序列设计；合作方还在开发疾病研究助手和能调用实验仪器的智能体。公司展示了蛋白表达与实验流程的早期结果，强调把科研问题、数据分析和实验执行连接起来。这些是研发及合作进展，不能视为新疗法已获临床验证或批准。",
+    "summary_source": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
+    "kind": "医疗科研与实验自动化"
+  },
+  "url:https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce": {
+    "title_zh": "英伟达更新机器人部署进展，IGX Thor 芯片获功能安全符合性认证",
+    "summary": "英伟达称 IGX Thor 芯片已获 TÜV Rheinland 的 IEC 61508 符合性认证，并介绍工厂、仓储、农业与施工机器人应用。Agility 正把 Halos 和 IGX Thor 集成到 Digit 5 的人员检测安全系统；其他伙伴使用 Isaac 仿真和 Cosmos 模型训练与验证机器人。该认证针对芯片，不能视为所有合作机器人的整机安全认证。",
+    "summary_source": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
+    "kind": "机器人部署与安全认证"
   }
 }

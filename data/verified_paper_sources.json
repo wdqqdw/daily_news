@@ -871,5 +871,28 @@
     "checked_on": "2026-12-09",
     "discover": true,
     "notes": "Machine learning and human coding analyze age and gender in nearly 1.4 million online images and videos, benchmarked against US Census workforce records; nine language models are also examined. A pre-registered experiment with 459 human participants measures beliefs and hiring preferences after searching occupational images. Women are represented as younger than men despite census benchmarks; search exposure amplifies age-related gender bias in the experiment. ChatGPT resume generation and evaluation show related distortions. These are observed human data and media representations, not simulated participants; the findings do not establish effects across every country, platform or hiring setting."
+  },
+  "10.1038/s41598-026-34983-y": {
+    "doi": "10.1038/s41598-026-34983-y",
+    "title": "Examining human reliance on artificial intelligence in decision making",
+    "source": "https://www.nature.com/articles/s41598-026-34983-y",
+    "checked_on": "2026-12-10",
+    "discover": true,
+    "notes": "In a controlled experiment, 295 human participants judged whether 80 faces were real or AI-synthesized. Guidance was labeled as coming from humans or artificial intelligence and was correct on half the trials. Researchers measured human decisions, confidence, trust and attitudes toward AI. More positive AI attitudes were associated with poorer face discriminability in the AI-guidance condition; human trust did not show the same relationship in the human-guidance condition. The guidance was experimentally assigned, not generated live by an AI model. These are observed human data, and the association does not establish that trusting every AI system causes worse decisions."
+  },
+  "10.1016/j.neuroimage.2026.122108": {
+    "doi": "10.1016/j.neuroimage.2026.122108",
+    "title": "Brain-inspired large model mindreading",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42413890/",
+    "checked_on": "2026-12-10",
+    "discover": true,
+    "notes": "The study compares multimodal large language models with 83 human participants on visual theory of mind questions using measured fMRI activity. Human-correct/model-incorrect trials show stronger precuneus and middle temporal activation and altered functional connectivity than mutually correct trials. Human responses better match the question context. Prediction models decode these trial conditions from neural signatures; a two-layer Transformer reaches 78.6% classification accuracy. This is condition decoding, not general mind-reading accuracy. The proposed Knowledge-Thinking-Adaptation framework remains a future research direction, not a validated improvement in model social intelligence."
+  },
+  "10.1056/nejmoa2514661": {
+    "doi": "10.1056/nejmoa2514661",
+    "title": "Trastuzumab Deruxtecan in Residual HER2-Positive Early Breast Cancer",
+    "source": "https://library.smh.com/sites/default/files/2026-09/NEJMoa2514661.pdf",
+    "checked_on": "2026-12-10",
+    "notes": "An open-label randomized phase 3 trial enrolled 1635 patients with high-risk HER2-positive early breast cancer and residual invasive disease after neoadjuvant therapy. Comparing T-DXd with T-DM1, three-year invasive disease-free survival was 92.4% versus 83.7%; drug-related interstitial lung disease occurred in 9.6% versus 1.6%, with two related deaths on T-DXd. Median follow-up was about 30 months. This does not establish cure or an overall survival benefit. The publisher PDF confirms first publication on 10 December 2025, before its February 2026 journal issue."
   }
 }
