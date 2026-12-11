@@ -1,0 +1,340 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T09:39:00+08:00",
+  "label": "DAILY EDITION",
+  "papers": [
+    {
+      "type": "journal-article",
+      "title": "Mimicry without understanding: The origins of decision bias in large language models prompted with human behavior",
+      "doi": "10.1371/journal.pone.0364353",
+      "url": "https://doi.org/10.1371/journal.pone.0364353",
+      "journal": "PLOS One",
+      "publisher": "Public Library of Science (PLoS)",
+      "published": "2026-12-08",
+      "authors": "Yechiam et al.",
+      "citations": 0,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1371%2Fjournal.pone.0364353",
+      "slot": 1,
+      "freshness": "近期研究 · 其他期刊补充",
+      "reason": "题录涉及语言模型与人的认知、行为或神经表征，适合追踪 LLM 对人的理解与建模。",
+      "evidence": "检索时间：2026-12-11；来源：Crossref；引用数 0，距发表 3 天。优先匹配期刊品牌与主题，再考虑新近程度和引用。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。",
+      "summary": "研究通过四项模型实验考察 ChatGPT-4o 与 Qwen 如何根据人类行为描述推断偏好。即使行为在逻辑上不能反映真实偏好，模型仍出现从众偏差；即使明确说明损失厌恶是一种偏差，模型也会模仿。输入科学报告中的偏差程度还与后续模型回答相关。结果提示，复现人类选择模式不等于理解其成因，结论限于所测模型和经济决策提示。",
+      "tag": "认知与行为建模",
+      "ranking_score": 4.9504,
+      "title_zh": "大模型会把人类行为误读为偏好，并模仿已被指出的决策偏差",
+      "summary_source": "https://api.crossref.org/works/10.1371%2Fjournal.pone.0364353",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "type": "journal-article",
+      "title": "AI makes you smarter but none the wiser: The disconnect between performance and metacognition",
+      "doi": "10.1016/j.chb.2025.108779",
+      "url": "https://doi.org/10.1016/j.chb.2025.108779",
+      "journal": "Computers in Human Behavior",
+      "publisher": "Elsevier BV",
+      "published": "2025-10-09",
+      "authors": "Fernandes et al.",
+      "citations": 88,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1016%2Fj.chb.2025.108779",
+      "publication_date_source": "https://metis-onderwijsadvies.nl/wp-content/uploads/2026/02/Fernandes-2025-AI-makes-you-smarter-but-none-the-wiser.pdf",
+      "slot": 2,
+      "freshness": "延伸阅读 · 较早发表",
+      "reason": "使用人工智能研究人的认知、行为或脑机制，综合主题匹配、引用数与发表时间入选。",
+      "evidence": "检索时间：2026-12-11；来源：Crossref；引用数 88，距发表 428 天。评分依据公开题录、引用总数与发表时间。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。发表日期已按经来源核实的首次在线日期校正。",
+      "summary": "两项研究考察使用大语言模型答题的人能否准确判断自己的表现：第一项分析246人，第二项分析452人并设置无AI组。AI使用者的逻辑推理成绩更高，却常高估答对题数；第一项还发现，AI素养较高与自我评估较不准确相关。第一项使用历史样本作比较，结论限于所测推理任务，不能据此断言AI导致普遍认知衰退。",
+      "tag": "研究人的人工智能工作",
+      "ranking_score": 13.7442,
+      "title_zh": "AI 辅助下推理成绩更高，自我评估仍然失准",
+      "summary_source": "https://metis-onderwijsadvies.nl/wp-content/uploads/2026/02/Fernandes-2025-AI-makes-you-smarter-but-none-the-wiser.pdf",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "type": "journal-article",
+      "title": "Protein structure-informed bacteriophage genome annotation with Phold",
+      "doi": "10.1093/nar/gkaf1448",
+      "url": "https://doi.org/10.1093/nar/gkaf1448",
+      "journal": "Nucleic Acids Research",
+      "publisher": "Oxford University Press (OUP)",
+      "published": "2026-01-06",
+      "authors": "Bouras et al.",
+      "citations": 107,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1093%2Fnar%2Fgkaf1448",
+      "slot": 3,
+      "freshness": "延伸阅读 · 较早发表",
+      "reason": "本次跨领域候选中热度评分最高的未读研究：公开记录 107 次引用，约 9.47 次 / 月。",
+      "evidence": "检索时间：2026-12-11；来源：Crossref；引用数 107，距发表 339 天。评分依据公开题录、引用总数与发表时间。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。",
+      "summary": "研究将蛋白质语言模型 ProstT5 与结构比对工具 Foldseek 结合，构建 Phold，并使用超过136万个带功能标签的预测蛋白质结构进行注释。基准测试显示，它比基于序列相似性的方法识别更多功能，在所测噬菌体中平均覆盖超过一半基因、古菌病毒中约四成。注释依赖计算预测和同源关系，不能等同于每个基因功能都已通过实验确认。",
+      "tag": "跨学科 / 引用热度",
+      "ranking_score": 11.8034,
+      "title_zh": "Phold 利用蛋白质结构信息，提高噬菌体基因功能注释覆盖率",
+      "summary_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12774648/",
+      "summary_method": "人工核对公开原文"
+    }
+  ],
+  "news": [
+    {
+      "company": "Qwen",
+      "kind": "开发工具更新",
+      "published": "2026-12-10",
+      "title": "Qwen Code · Release v0.29.9",
+      "summary": "Qwen Code 0.29.9 为 Web Shell 增加低磁盘空间提醒，并让工作区声明固定的扩展选择与启用状态。大型会话恢复改用索引读取相关片段，减少完整记录解析；切换会话时也会释放旧事件流，避免连接泄漏。此次更新集中在工作流配置、加载效率和运行可靠性，版本说明未列出已知破坏性变更。",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.9",
+      "source_feed": "https://github.com/QwenLM/qwen-code/releases.atom",
+      "title_zh": "Qwen Code 0.29.9 增加磁盘空间提醒，改善大型会话加载",
+      "summary_source": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.9",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "company": "OpenAI",
+      "kind": "公司投资与社区合作",
+      "published": "2026-12-10",
+      "title": "Investing in San Francisco",
+      "summary": "OpenAI 宣布向 Housing Accelerator Fund 主导的旧金山住房计划承诺最高1亿美元贷款，希望用较低成本融资推动已有审批但因成本停滞的项目开工。支持范围包括保障性、混合收入及市场化住房。更大基金的首个拟投项目是为 Treasure Island 老年人住房提供3000万美元融资；公告属于资金承诺，并不表示住房已建成。",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "source_feed": "https://openai.com/news/rss.xml",
+      "title_zh": "OpenAI 承诺提供最高1亿美元贷款，支持旧金山住房建设",
+      "summary_source": "https://openai.com/index/investing-in-san-francisco-housing/",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "company": "Google DeepMind",
+      "kind": "语音模型发布",
+      "published": "2026-12-10",
+      "title": "Accurate, robust transcription for real-world audio",
+      "summary": "谷歌发布 Gemini Transcribe Live 1 与 Gemini Transcribe 1，分别面向实时流式语音和长录音转写。两款模型支持88种和93种语言，可加入最多1000个自定义术语；批量版最长处理八小时音频，并在短于15分钟的录音中区分最多八名说话者。开发者可通过 AI Studio 和 Gemini API 使用，实际准确率仍取决于语言、噪声与录音条件。",
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "source_feed": "https://deepmind.google/blog/rss.xml",
+      "title_zh": "谷歌发布 Gemini Transcribe 新模型，支持实时转写和八小时音频",
+      "summary_source": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "company": "OpenAI",
+      "kind": "AI 使用与安全资源",
+      "published": "2026-12-10",
+      "title": "Honoring human rights defenders",
+      "summary": "OpenAI 在人权日汇总账户安全、数据控制、临时聊天、非营利组织使用渠道及问题反馈资源，并介绍 AI 辅助材料整理、翻译和证据分析的应用。公司计划通过专题圆桌收集一线反馈，另为获批准团队提供受限制的防御性网络安全能力。公告也强调敏感材料保护的边界，相关工具不能替代人员对证据可信度和安全风险的判断。",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "source_feed": "https://openai.com/news/rss.xml",
+      "title_zh": "OpenAI 发布面向人权捍卫者的 AI 使用与安全资源",
+      "summary_source": "https://openai.com/index/honoring-human-rights-defenders/",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "company": "Google DeepMind",
+      "kind": "公司研究与开放数据",
+      "published": "2026-12-10",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "summary": "DeepMind 介绍基于 AlphaFold 3 的 AlphaFold Kinome，用三维结构信息预测激酶与蛋白质靶位点的关系，并与 EMBL-EBI 发布覆盖人类等六个物种的超过1.5亿条预测。公司在已知人类位点测试中报告，已知激酶通常位于前12名候选，而肽段筛选约为前33名。预测附带置信度供实验优先排序，仍须湿实验验证；此条作为公司研究进展收录。",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "source_feed": "https://deepmind.google/blog/rss.xml",
+      "title_zh": "DeepMind 推出 AlphaFold Kinome，开放超过1.5亿条激酶信号预测",
+      "summary_source": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "summary_method": "人工核对公开原文"
+    }
+  ],
+  "notices": [
+    "本期有 1 个来源暂时不可用，内容来自其余可用来源。"
+  ],
+  "sources": [
+    {
+      "source": "AI cognitive strategies",
+      "ok": true,
+      "items": 64
+    },
+    {
+      "source": "AI human judgement",
+      "ok": true,
+      "items": 83
+    },
+    {
+      "source": "AI personality correlations",
+      "ok": true,
+      "items": 77
+    },
+    {
+      "source": "Human decision models",
+      "ok": true,
+      "items": 124
+    },
+    {
+      "source": "Human reasoning models",
+      "ok": true,
+      "items": 81
+    },
+    {
+      "source": "LLM human memory",
+      "ok": true,
+      "items": 100
+    },
+    {
+      "source": "LLM human concepts",
+      "ok": true,
+      "items": 112
+    },
+    {
+      "source": "Human visual representations",
+      "ok": true,
+      "items": 120
+    },
+    {
+      "source": "Human concept formation",
+      "ok": true,
+      "items": 104
+    },
+    {
+      "source": "Human sentence representations",
+      "ok": true,
+      "items": 99
+    },
+    {
+      "source": "LLM social norms",
+      "ok": true,
+      "items": 72
+    },
+    {
+      "source": "LLM human modelling",
+      "ok": true,
+      "items": 76
+    },
+    {
+      "source": "LLM social experiments",
+      "ok": true,
+      "items": 73
+    },
+    {
+      "source": "AI human empathy",
+      "ok": true,
+      "items": 75
+    },
+    {
+      "source": "LLM cognition",
+      "ok": true,
+      "items": 83
+    },
+    {
+      "source": "AI human behaviour",
+      "ok": true,
+      "items": 75
+    },
+    {
+      "source": "LLM belief modelling",
+      "ok": true,
+      "items": 97
+    },
+    {
+      "source": "AI human cognition impact",
+      "ok": true,
+      "items": 78
+    },
+    {
+      "source": "Human interaction",
+      "ok": true,
+      "items": 67
+    },
+    {
+      "source": "AI human decisions",
+      "ok": true,
+      "items": 120
+    },
+    {
+      "source": "LLM brain alignment",
+      "ok": true,
+      "items": 91
+    },
+    {
+      "source": "AI personality prediction",
+      "ok": true,
+      "items": 119
+    },
+    {
+      "source": "LLM personality inference",
+      "ok": true,
+      "items": 55
+    },
+    {
+      "source": "Human representational alignment",
+      "ok": true,
+      "items": 74
+    },
+    {
+      "source": "LLM social reaction prediction",
+      "ok": true,
+      "items": 76
+    },
+    {
+      "source": "Neural models of cognition",
+      "ok": true,
+      "items": 138
+    },
+    {
+      "source": "Cross-discipline recent citations",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "source": "News OpenAI",
+      "ok": true,
+      "items": 39
+    },
+    {
+      "source": "News Google DeepMind",
+      "ok": true,
+      "items": 7
+    },
+    {
+      "source": "News NVIDIA",
+      "ok": true,
+      "items": 18
+    },
+    {
+      "source": "Cross-discipline annual citations",
+      "ok": true,
+      "items": 81
+    },
+    {
+      "source": "News Microsoft Research",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "source": "Indexed AI human research",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "source": "Page https://www.anthropic.com/news",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "source": "News Qwen",
+      "ok": true,
+      "items": 3
+    },
+    {
+      "source": "Page https://deepseek.com/en/news/",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "source": "Indexed LLM human research",
+      "ok": true,
+      "items": 3
+    },
+    {
+      "source": "Page https://api-docs.deepseek.com/news/",
+      "ok": false,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "Verified full-text methods",
+      "ok": true,
+      "items": 1
+    }
+  ],
+  "candidate_count": 2004
+}

@@ -3091,6 +3091,42 @@
         "url:https://doi.org/10.1056/nejmoa2514661"
       ],
       "doi": "10.1056/nejmoa2514661"
+    },
+    {
+      "first_pushed": "2026-12-11",
+      "title": "Mimicry without understanding: The origins of decision bias in large language models prompted with human behavior",
+      "url": "https://doi.org/10.1371/journal.pone.0364353",
+      "keys": [
+        "doi:10.1371/journal.pone.0364353",
+        "title:mimicrywithoutunderstandingtheoriginsofdecisionbiasinlargelanguagemodelspromptedwithhumanbehavior",
+        "title:大模型会把人类行为误读为偏好并模仿已被指出的决策偏差",
+        "url:https://doi.org/10.1371/journal.pone.0364353"
+      ],
+      "doi": "10.1371/journal.pone.0364353"
+    },
+    {
+      "first_pushed": "2026-12-11",
+      "title": "AI makes you smarter but none the wiser: The disconnect between performance and metacognition",
+      "url": "https://doi.org/10.1016/j.chb.2025.108779",
+      "keys": [
+        "doi:10.1016/j.chb.2025.108779",
+        "title:aimakesyousmarterbutnonethewiserthedisconnectbetweenperformanceandmetacognition",
+        "title:ai辅助下推理成绩更高自我评估仍然失准",
+        "url:https://doi.org/10.1016/j.chb.2025.108779"
+      ],
+      "doi": "10.1016/j.chb.2025.108779"
+    },
+    {
+      "first_pushed": "2026-12-11",
+      "title": "Protein structure-informed bacteriophage genome annotation with Phold",
+      "url": "https://doi.org/10.1093/nar/gkaf1448",
+      "keys": [
+        "doi:10.1093/nar/gkaf1448",
+        "title:phold利用蛋白质结构信息提高噬菌体基因功能注释覆盖率",
+        "title:proteinstructureinformedbacteriophagegenomeannotationwithphold",
+        "url:https://doi.org/10.1093/nar/gkaf1448"
+      ],
+      "doi": "10.1093/nar/gkaf1448"
     }
   ],
   "news": [
@@ -6778,6 +6814,61 @@
         "url:https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce"
       ],
       "company": "NVIDIA"
+    },
+    {
+      "first_pushed": "2026-12-11",
+      "title": "Qwen Code · Release v0.29.9",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.9",
+      "keys": [
+        "title:qwencode0299增加磁盘空间提醒改善大型会话加载",
+        "title:qwencodereleasev0299",
+        "url:https://github.com/QwenLM/qwen-code/releases/tag/v0.29.9"
+      ],
+      "company": "Qwen"
+    },
+    {
+      "first_pushed": "2026-12-11",
+      "title": "Investing in San Francisco",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "keys": [
+        "title:investinginsanfrancisco",
+        "title:openai承诺提供最高1亿美元贷款支持旧金山住房建设",
+        "url:https://openai.com/index/investing-in-san-francisco-housing"
+      ],
+      "company": "OpenAI"
+    },
+    {
+      "first_pushed": "2026-12-11",
+      "title": "Accurate, robust transcription for real-world audio",
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "keys": [
+        "title:accuraterobusttranscriptionforrealworldaudio",
+        "title:谷歌发布geminitranscribe新模型支持实时转写和八小时音频",
+        "url:https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio"
+      ],
+      "company": "Google DeepMind"
+    },
+    {
+      "first_pushed": "2026-12-11",
+      "title": "Honoring human rights defenders",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "keys": [
+        "title:honoringhumanrightsdefenders",
+        "title:openai发布面向人权捍卫者的ai使用与安全资源",
+        "url:https://openai.com/index/honoring-human-rights-defenders"
+      ],
+      "company": "OpenAI"
+    },
+    {
+      "first_pushed": "2026-12-11",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "keys": [
+        "title:alphafoldkinomemappingtheinternalwiringofthecell",
+        "title:deepmind推出alphafoldkinome开放超过15亿条激酶信号预测",
+        "url:https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell"
+      ],
+      "company": "Google DeepMind"
     }
   ]
 }
