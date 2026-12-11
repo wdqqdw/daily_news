@@ -697,6 +697,16 @@ def relevant(p, slot):
                             and re.search(r'\bcalibration\b',text,re.I)
                             and re.search(r'\bdiscrimination\b',text,re.I))
         if human_confidence and LLM.search(text):return p.get('citations',0)>=5
+        # Metacognition studies may name self-assessment rather than humans in
+        # their title. Require observed people, task performance and a no-AI
+        # comparison; model self-evaluation alone does not qualify.
+        human_metacognition = (re.search(r'\bmetacogni(?:tion|tive)\b',title,re.I)
+                               and observed_comparison
+                               and re.search(r'\bself.assessment\b',text,re.I)
+                               and re.search(r'\btask performance\b',text,re.I)
+                               and re.search(r'\b(?:without AI|no.AI)\b',text,re.I))
+        if human_metacognition and (LLM.search(text) or AI.search(text)):
+            return p.get('citations',0)>=5
         # Rewriting studies can test human trait inference from language even
         # when the title says linguistic diversity rather than human cognition.
         # Require observed people and paired author-attribute predictions.

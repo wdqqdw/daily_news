@@ -2749,5 +2749,50 @@
     "summary": "英伟达称 IGX Thor 芯片已获 TÜV Rheinland 的 IEC 61508 符合性认证，并介绍工厂、仓储、农业与施工机器人应用。Agility 正把 Halos 和 IGX Thor 集成到 Digit 5 的人员检测安全系统；其他伙伴使用 Isaac 仿真和 Cosmos 模型训练与验证机器人。该认证针对芯片，不能视为所有合作机器人的整机安全认证。",
     "summary_source": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
     "kind": "机器人部署与安全认证"
+  },
+  "doi:10.1371/journal.pone.0364353": {
+    "title_zh": "大模型会把人类行为误读为偏好，并模仿已被指出的决策偏差",
+    "summary": "研究通过四项模型实验考察 ChatGPT-4o 与 Qwen 如何根据人类行为描述推断偏好。即使行为在逻辑上不能反映真实偏好，模型仍出现从众偏差；即使明确说明损失厌恶是一种偏差，模型也会模仿。输入科学报告中的偏差程度还与后续模型回答相关。结果提示，复现人类选择模式不等于理解其成因，结论限于所测模型和经济决策提示。",
+    "summary_source": "https://api.crossref.org/works/10.1371%2Fjournal.pone.0364353"
+  },
+  "doi:10.1016/j.chb.2025.108779": {
+    "title_zh": "AI 辅助下推理成绩更高，自我评估仍然失准",
+    "summary": "两项研究考察使用大语言模型答题的人能否准确判断自己的表现：第一项分析246人，第二项分析452人并设置无AI组。AI使用者的逻辑推理成绩更高，却常高估答对题数；第一项还发现，AI素养较高与自我评估较不准确相关。第一项使用历史样本作比较，结论限于所测推理任务，不能据此断言AI导致普遍认知衰退。",
+    "summary_source": "https://metis-onderwijsadvies.nl/wp-content/uploads/2026/02/Fernandes-2025-AI-makes-you-smarter-but-none-the-wiser.pdf"
+  },
+  "doi:10.1093/nar/gkaf1448": {
+    "title_zh": "Phold 利用蛋白质结构信息，提高噬菌体基因功能注释覆盖率",
+    "summary": "研究将蛋白质语言模型 ProstT5 与结构比对工具 Foldseek 结合，构建 Phold，并使用超过136万个带功能标签的预测蛋白质结构进行注释。基准测试显示，它比基于序列相似性的方法识别更多功能，在所测噬菌体中平均覆盖超过一半基因、古菌病毒中约四成。注释依赖计算预测和同源关系，不能等同于每个基因功能都已通过实验确认。",
+    "summary_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12774648/"
+  },
+  "url:https://github.com/QwenLM/qwen-code/releases/tag/v0.29.9": {
+    "title_zh": "Qwen Code 0.29.9 增加磁盘空间提醒，改善大型会话加载",
+    "summary": "Qwen Code 0.29.9 为 Web Shell 增加低磁盘空间提醒，并让工作区声明固定的扩展选择与启用状态。大型会话恢复改用索引读取相关片段，减少完整记录解析；切换会话时也会释放旧事件流，避免连接泄漏。此次更新集中在工作流配置、加载效率和运行可靠性，版本说明未列出已知破坏性变更。",
+    "summary_source": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.9",
+    "kind": "开发工具更新"
+  },
+  "url:https://openai.com/index/investing-in-san-francisco-housing": {
+    "title_zh": "OpenAI 承诺提供最高1亿美元贷款，支持旧金山住房建设",
+    "summary": "OpenAI 宣布向 Housing Accelerator Fund 主导的旧金山住房计划承诺最高1亿美元贷款，希望用较低成本融资推动已有审批但因成本停滞的项目开工。支持范围包括保障性、混合收入及市场化住房。更大基金的首个拟投项目是为 Treasure Island 老年人住房提供3000万美元融资；公告属于资金承诺，并不表示住房已建成。",
+    "summary_source": "https://openai.com/index/investing-in-san-francisco-housing/",
+    "kind": "公司投资与社区合作"
+  },
+  "url:https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio": {
+    "title_zh": "谷歌发布 Gemini Transcribe 新模型，支持实时转写和八小时音频",
+    "summary": "谷歌发布 Gemini Transcribe Live 1 与 Gemini Transcribe 1，分别面向实时流式语音和长录音转写。两款模型支持88种和93种语言，可加入最多1000个自定义术语；批量版最长处理八小时音频，并在短于15分钟的录音中区分最多八名说话者。开发者可通过 AI Studio 和 Gemini API 使用，实际准确率仍取决于语言、噪声与录音条件。",
+    "summary_source": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+    "kind": "语音模型发布"
+  },
+  "url:https://openai.com/index/honoring-human-rights-defenders": {
+    "title_zh": "OpenAI 发布面向人权捍卫者的 AI 使用与安全资源",
+    "summary": "OpenAI 在人权日汇总账户安全、数据控制、临时聊天、非营利组织使用渠道及问题反馈资源，并介绍 AI 辅助材料整理、翻译和证据分析的应用。公司计划通过专题圆桌收集一线反馈，另为获批准团队提供受限制的防御性网络安全能力。公告也强调敏感材料保护的边界，相关工具不能替代人员对证据可信度和安全风险的判断。",
+    "summary_source": "https://openai.com/index/honoring-human-rights-defenders/",
+    "kind": "AI 使用与安全资源"
+  },
+  "url:https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell": {
+    "title_zh": "DeepMind 推出 AlphaFold Kinome，开放超过1.5亿条激酶信号预测",
+    "summary": "DeepMind 介绍基于 AlphaFold 3 的 AlphaFold Kinome，用三维结构信息预测激酶与蛋白质靶位点的关系，并与 EMBL-EBI 发布覆盖人类等六个物种的超过1.5亿条预测。公司在已知人类位点测试中报告，已知激酶通常位于前12名候选，而肽段筛选约为前33名。预测附带置信度供实验优先排序，仍须湿实验验证；此条作为公司研究进展收录。",
+    "summary_source": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+    "kind": "公司研究与开放数据"
   }
 }

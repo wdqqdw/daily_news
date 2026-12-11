@@ -894,5 +894,13 @@
     "source": "https://library.smh.com/sites/default/files/2026-09/NEJMoa2514661.pdf",
     "checked_on": "2026-12-10",
     "notes": "An open-label randomized phase 3 trial enrolled 1635 patients with high-risk HER2-positive early breast cancer and residual invasive disease after neoadjuvant therapy. Comparing T-DXd with T-DM1, three-year invasive disease-free survival was 92.4% versus 83.7%; drug-related interstitial lung disease occurred in 9.6% versus 1.6%, with two related deaths on T-DXd. Median follow-up was about 30 months. This does not establish cure or an overall survival benefit. The publisher PDF confirms first publication on 10 December 2025, before its February 2026 journal issue."
+  },
+  "10.1016/j.chb.2025.108779": {
+    "doi": "10.1016/j.chb.2025.108779",
+    "title": "AI makes you smarter but none the wiser: The disconnect between performance and metacognition",
+    "source": "https://metis-onderwijsadvies.nl/wp-content/uploads/2026/02/Fernandes-2025-AI-makes-you-smarter-but-none-the-wiser.pdf",
+    "checked_on": "2026-12-11",
+    "discover": true,
+    "notes": "Two studies measure observed human participants using large language models for logical reasoning, task performance and self-assessment. Study 1 analyzes 246 participants against a historical no-AI comparison. Study 2 recruits 500 and analyzes 452, including 245 AI users and 207 people without AI. AI users perform better but overestimate their scores. Higher AI literacy correlates with poorer self-assessment in Study 1. These task-specific results do not establish broad cognitive decline; the first study uses historical comparison data."
   }
 }

@@ -175,5 +175,15 @@
     "published": "2026-07-09",
     "source": "https://pubmed.ncbi.nlm.nih.gov/42413890/",
     "reason": "PubMed records Epub 9 July 2026; Crossref supplies only the later September volume month, which must not be converted into an invented publication day."
+  },
+  "10.1016/j.chb.2025.108779": {
+    "published": "2025-10-09",
+    "source": "https://metis-onderwijsadvies.nl/wp-content/uploads/2026/02/Fernandes-2025-AI-makes-you-smarter-but-none-the-wiser.pdf",
+    "reason": "The publisher PDF explicitly states Available online 9 October 2025. Crossref only supplies the February 2026 issue month; the first online date is used."
+  },
+  "10.1056/nejmoa2512133": {
+    "published": "2025-11-08",
+    "source": "https://www.nejm.org/doi/10.1056/NEJMoa2512133",
+    "reason": "NEJM records first online publication on 8 November 2025, preceding the February 2026 issue. The study is outside the 365-day hotspot window on 11 December 2026."
   }
 }
