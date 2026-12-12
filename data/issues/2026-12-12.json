@@ -1,0 +1,331 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T09:39:28+08:00",
+  "label": "DAILY EDITION",
+  "papers": [
+    {
+      "type": "journal-article",
+      "title": "Temporal validation of a locally deployed Qwen2.5-7B workflow for text-based psychological screening support in disorders of gut–brain interaction",
+      "doi": "10.3389/fmed.2026.1964840",
+      "url": "https://doi.org/10.3389/fmed.2026.1964840",
+      "journal": "Frontiers in Medicine",
+      "publisher": "Frontiers Media SA",
+      "published": "2026-11-23",
+      "authors": "Chen et al.",
+      "citations": 0,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.3389%2Ffmed.2026.1964840",
+      "publication_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "slot": 1,
+      "freshness": "近期研究 · 其他期刊补充",
+      "reason": "题录涉及语言模型与人的认知、行为或神经表征，适合追踪 LLM 对人的理解与建模。",
+      "evidence": "检索时间：2026-12-12；来源：Crossref；引用数 0，距发表 19 天。优先匹配期刊品牌与主题，再考虑新近程度和引用。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。",
+      "summary": "研究以单中心胃肠门诊病历开发本地 Qwen2.5-7B 流程，并在较晚的 300 次就诊记录上验证。在医生可明确判定的 287 例中，敏感度为 98.2%、特异度为 91.3%。参照标准是医生对同一文字的判断，并非独立精神科诊断；仍需外部及前瞻性验证。",
+      "tag": "认知与行为建模",
+      "ranking_score": 4.6995,
+      "title_zh": "本地千问模型从病历文字识别心理筛查线索",
+      "summary_source": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1964840/full",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "type": "journal-article",
+      "title": "Bias in the Loop: How Humans Evaluate AI-Generated Suggestions",
+      "doi": "10.1162/99608f92.0e98898d",
+      "url": "https://doi.org/10.1162/99608f92.0e98898d",
+      "journal": "Harvard Data Science Review",
+      "publisher": "MIT Press",
+      "published": "2026-04-30",
+      "authors": "Beck et al.",
+      "citations": 10,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1162%2F99608f92.0e98898d",
+      "slot": 2,
+      "freshness": "延伸阅读 · 较早发表",
+      "reason": "使用人工智能研究人的认知、行为或脑机制，综合主题匹配、引用数与发表时间入选。",
+      "evidence": "检索时间：2026-12-12；来源：Crossref；引用数 10，距发表 226 天。评分依据公开题录、引用总数与发表时间。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。",
+      "summary": "研究让 2,784 名参与者核验 AI 从企业排放报告中提取的数据。随机实验发现，要求输入正确数值会减少纠错、增加对错误建议的接受；奖励和最初几次建议的准确性未明显改善表现。对 AI 的既有态度与准确率相关，但这不能证明态度造成了表现差异。",
+      "tag": "研究人的人工智能工作",
+      "ranking_score": 9.0484,
+      "title_zh": "人如何审核 AI 建议：纠错成本与既有态度影响表现",
+      "summary_source": "https://hdsr.mitpress.mit.edu/pub/nrcn4h7d/release/2",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "type": "journal-article",
+      "title": "Pelacarsen and Cardiovascular Outcomes in Patients with High Lipoprotein(a)",
+      "doi": "10.1056/nejmoa2610159",
+      "url": "https://doi.org/10.1056/nejmoa2610159",
+      "journal": "New England Journal of Medicine",
+      "publisher": "Massachusetts Medical Society",
+      "published": "2026-11-07",
+      "authors": "Cho et al.",
+      "citations": 26,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1056%2Fnejmoa2610159",
+      "slot": 3,
+      "freshness": "近期研究",
+      "reason": "本次跨领域候选中热度评分最高的未读研究：公开记录 26 次引用，约 22.29 次 / 月。",
+      "evidence": "检索时间：2026-12-12；来源：Crossref；引用数 26，距发表 35 天。评分依据公开题录、引用总数与发表时间。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。",
+      "summary": "这项随机对照试验纳入 8,350 名已有心血管疾病且脂蛋白(a)偏高的患者，其中 8,322 人进入疗效分析。中位随访 4.7 年，药物虽降低该指标，主要心血管事件发生率却为 12.3%，安慰剂组为 12.1%（风险比 1.02）。该试验未证明降低这一生物标志物带来事件获益。",
+      "tag": "跨学科 / 引用热度",
+      "ranking_score": 13.151,
+      "title_zh": "Pelacarsen 降低脂蛋白(a)，未减少主要心血管事件",
+      "summary_source": "https://mediacenteratypon.nejmgroup-production.org/NEJMoa2610159.pdf",
+      "summary_method": "人工核对公开原文"
+    }
+  ],
+  "news": [
+    {
+      "company": "OpenAI",
+      "kind": "产品发布",
+      "published": "2026-12-11",
+      "title": "Introducing GPT‑6.3 Astra",
+      "summary": "OpenAI 发布 GPT-6.3 Astra，重点更新编程、专业任务以及音视频理解。官方称模型可直接处理声音并结合视频运动线索，同时提高部分 ChatGPT 套餐的使用额度和 API 服务速度。公告中的性能比较来自其列出的测试，实际效果仍取决于具体任务与配置。",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source_feed": "https://openai.com/news/rss.xml",
+      "title_zh": "OpenAI 发布 GPT-6.3 Astra",
+      "summary_source": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "company": "Google DeepMind",
+      "kind": "研究 / 公司动态",
+      "published": "2026-12-11",
+      "title": "Easing power grid congestion",
+      "summary": "DeepMind 推出 CANOS-PST 与 CANOS-Switch，将图神经网络和潮流求解器结合，预测变压器或开关设置。官方称，在模拟电网测试中，两者分别降低线路过载总量 31% 和 21%，求解可达毫秒级。结果尚未代表真实电网部署成效，进入控制室前仍需专家验证。",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "source_feed": "https://deepmind.google/blog/rss.xml",
+      "title_zh": "DeepMind 用机器学习加速电网拥塞调节",
+      "summary_source": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "company": "Microsoft Research",
+      "kind": "研究 / 公司动态",
+      "published": "2026-12-11",
+      "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
+      "summary": "微软公布其研究人员及合作者有 175 篇论文被 NeurIPS 2026 接收，其中 7 篇获口头报告。介绍内容涵盖结合语言指令与视觉预测的导航，以及用连续坐标定位视觉推理依据等工作。这是公司对研究成果的汇总，所述实验改进不等同于已上线的产品能力。",
+      "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+      "source_feed": "https://www.microsoft.com/en-us/research/feed/",
+      "title_zh": "微软介绍 NeurIPS 2026 研究进展",
+      "summary_source": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "company": "OpenAI",
+      "kind": "研究 / 公司动态",
+      "published": "2026-12-11",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "summary": "OpenAI 的客户案例称，Mozilla 在约三周测试中用 GPT-6 Cyber 辅助发现 146 个 Firefox 漏洞，其中 17 个为高危。流程结合代码检查、模糊测试和可复现用例；浏览器工程师仍需核验发现、完善补丁并由另一位工程师复核，模型建议不会直接替代人工发布审查。",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "source_feed": "https://openai.com/news/rss.xml",
+      "title_zh": "Mozilla 用 GPT-6 Cyber 辅助发现 Firefox 漏洞",
+      "summary_source": "https://openai.com/business/customer-stories/mozilla-firefox-security/",
+      "summary_method": "人工核对公开原文"
+    }
+  ],
+  "notices": [
+    "本期有 1 个来源暂时不可用，内容来自其余可用来源。"
+  ],
+  "sources": [
+    {
+      "source": "AI cognitive strategies",
+      "ok": true,
+      "items": 64
+    },
+    {
+      "source": "Human decision models",
+      "ok": true,
+      "items": 125
+    },
+    {
+      "source": "AI human judgement",
+      "ok": true,
+      "items": 82
+    },
+    {
+      "source": "AI personality correlations",
+      "ok": true,
+      "items": 77
+    },
+    {
+      "source": "LLM human modelling",
+      "ok": true,
+      "items": 76
+    },
+    {
+      "source": "LLM human memory",
+      "ok": true,
+      "items": 98
+    },
+    {
+      "source": "LLM human concepts",
+      "ok": true,
+      "items": 111
+    },
+    {
+      "source": "Human reasoning models",
+      "ok": true,
+      "items": 82
+    },
+    {
+      "source": "Human concept formation",
+      "ok": true,
+      "items": 103
+    },
+    {
+      "source": "Human sentence representations",
+      "ok": true,
+      "items": 100
+    },
+    {
+      "source": "Human visual representations",
+      "ok": true,
+      "items": 120
+    },
+    {
+      "source": "LLM social norms",
+      "ok": true,
+      "items": 71
+    },
+    {
+      "source": "LLM social experiments",
+      "ok": true,
+      "items": 72
+    },
+    {
+      "source": "AI human empathy",
+      "ok": true,
+      "items": 75
+    },
+    {
+      "source": "LLM cognition",
+      "ok": true,
+      "items": 83
+    },
+    {
+      "source": "AI human behaviour",
+      "ok": true,
+      "items": 75
+    },
+    {
+      "source": "Human interaction",
+      "ok": true,
+      "items": 68
+    },
+    {
+      "source": "AI human cognition impact",
+      "ok": true,
+      "items": 79
+    },
+    {
+      "source": "LLM belief modelling",
+      "ok": true,
+      "items": 97
+    },
+    {
+      "source": "AI human decisions",
+      "ok": true,
+      "items": 119
+    },
+    {
+      "source": "AI personality prediction",
+      "ok": true,
+      "items": 118
+    },
+    {
+      "source": "LLM brain alignment",
+      "ok": true,
+      "items": 90
+    },
+    {
+      "source": "Indexed LLM human research",
+      "ok": true,
+      "items": 3
+    },
+    {
+      "source": "LLM personality inference",
+      "ok": true,
+      "items": 54
+    },
+    {
+      "source": "Neural models of cognition",
+      "ok": true,
+      "items": 138
+    },
+    {
+      "source": "Human representational alignment",
+      "ok": true,
+      "items": 74
+    },
+    {
+      "source": "Cross-discipline recent citations",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "source": "News OpenAI",
+      "ok": true,
+      "items": 38
+    },
+    {
+      "source": "News Google DeepMind",
+      "ok": true,
+      "items": 8
+    },
+    {
+      "source": "News NVIDIA",
+      "ok": true,
+      "items": 18
+    },
+    {
+      "source": "News Microsoft Research",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "source": "News Qwen",
+      "ok": true,
+      "items": 3
+    },
+    {
+      "source": "Page https://www.anthropic.com/news",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "source": "Page https://deepseek.com/en/news/",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "source": "Cross-discipline annual citations",
+      "ok": true,
+      "items": 80
+    },
+    {
+      "source": "LLM social reaction prediction",
+      "ok": true,
+      "items": 75
+    },
+    {
+      "source": "Page https://api-docs.deepseek.com/news/",
+      "ok": false,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "Indexed AI human research",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "source": "Verified full-text methods",
+      "ok": true,
+      "items": 1
+    }
+  ],
+  "candidate_count": 1999
+}

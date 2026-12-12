@@ -3127,6 +3127,42 @@
         "url:https://doi.org/10.1093/nar/gkaf1448"
       ],
       "doi": "10.1093/nar/gkaf1448"
+    },
+    {
+      "first_pushed": "2026-12-12",
+      "title": "Temporal validation of a locally deployed Qwen2.5-7B workflow for text-based psychological screening support in disorders of gut–brain interaction",
+      "url": "https://doi.org/10.3389/fmed.2026.1964840",
+      "keys": [
+        "doi:10.3389/fmed.2026.1964840",
+        "title:temporalvalidationofalocallydeployedqwen257bworkflowfortextbasedpsychologicalscreeningsupportindisordersofgutbraininteraction",
+        "title:本地千问模型从病历文字识别心理筛查线索",
+        "url:https://doi.org/10.3389/fmed.2026.1964840"
+      ],
+      "doi": "10.3389/fmed.2026.1964840"
+    },
+    {
+      "first_pushed": "2026-12-12",
+      "title": "Bias in the Loop: How Humans Evaluate AI-Generated Suggestions",
+      "url": "https://doi.org/10.1162/99608f92.0e98898d",
+      "keys": [
+        "doi:10.1162/99608f92.0e98898d",
+        "title:biasintheloophowhumansevaluateaigeneratedsuggestions",
+        "title:人如何审核ai建议纠错成本与既有态度影响表现",
+        "url:https://doi.org/10.1162/99608f92.0e98898d"
+      ],
+      "doi": "10.1162/99608f92.0e98898d"
+    },
+    {
+      "first_pushed": "2026-12-12",
+      "title": "Pelacarsen and Cardiovascular Outcomes in Patients with High Lipoprotein(a)",
+      "url": "https://doi.org/10.1056/nejmoa2610159",
+      "keys": [
+        "doi:10.1056/nejmoa2610159",
+        "title:pelacarsenandcardiovascularoutcomesinpatientswithhighlipoproteina",
+        "title:pelacarsen降低脂蛋白a未减少主要心血管事件",
+        "url:https://doi.org/10.1056/nejmoa2610159"
+      ],
+      "doi": "10.1056/nejmoa2610159"
     }
   ],
   "news": [
@@ -6869,6 +6905,50 @@
         "url:https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell"
       ],
       "company": "Google DeepMind"
+    },
+    {
+      "first_pushed": "2026-12-12",
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "keys": [
+        "title:introducinggpt63astra",
+        "title:openai发布gpt63astra",
+        "url:https://openai.com/index/introducing-gpt-6-3-astra"
+      ],
+      "company": "OpenAI"
+    },
+    {
+      "first_pushed": "2026-12-12",
+      "title": "Easing power grid congestion",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "keys": [
+        "title:deepmind用机器学习加速电网拥塞调节",
+        "title:easingpowergridcongestion",
+        "url:https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion"
+      ],
+      "company": "Google DeepMind"
+    },
+    {
+      "first_pushed": "2026-12-12",
+      "title": "Research Shaping the Future of AI: Microsoft at NeurIPS 2026",
+      "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+      "keys": [
+        "title:researchshapingthefutureofaimicrosoftatneurips2026",
+        "title:微软介绍neurips2026研究进展",
+        "url:https://microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026"
+      ],
+      "company": "Microsoft Research"
+    },
+    {
+      "first_pushed": "2026-12-12",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "keys": [
+        "title:howmozillausedgpt6cybertofind146firefoxbugs",
+        "title:mozilla用gpt6cyber辅助发现firefox漏洞",
+        "url:https://openai.com/business/customer-stories/mozilla-firefox-security"
+      ],
+      "company": "OpenAI"
     }
   ]
 }
