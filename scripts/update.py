@@ -168,7 +168,12 @@ def normalize_work(x, today):
     is_pnas = (journal.casefold() in {'proceedings of the national academy of sciences',
                                     'proceedings of the national academy of sciences of the united states of america'}
                and canonical_doi(x['DOI']).startswith('10.1073/pnas.'))
-    if not journal or (re.search(r'review|abstracts|proceedings|perspectives on|trends in',journal,re.I) and not is_pnas):
+    # HDSR also publishes original experiments. Its journal name is not an
+    # article type; keep title/type/source checks for actual reviews in place.
+    is_hdsr = (journal.casefold() == 'harvard data science review'
+               and canonical_doi(x['DOI']).startswith('10.1162/99608f92.')
+               and x.get('publisher','').casefold() == 'mit press')
+    if not journal or (re.search(r'review|abstracts|proceedings|perspectives on|trends in',journal,re.I) and not (is_pnas or is_hdsr)):
         return None
     authors = x.get('author', [])
     author = authors[0].get('family',authors[0].get('name','')) if authors else ''
@@ -707,6 +712,16 @@ def relevant(p, slot):
                                and re.search(r'\b(?:without AI|no.AI)\b',text,re.I))
         if human_metacognition and (LLM.search(text) or AI.search(text)):
             return p.get('citations',0)>=5
+        # Human verification of AI suggestions measures cognitive bias too.
+        # Require a randomized human experiment and measured error correction,
+        # rather than a model-only evaluation or a conceptual workflow proposal.
+        human_verification = (re.search(r'\bhumans evaluate AI.generated suggestions\b',title,re.I)
+                              and observed_comparison
+                              and re.search(r'\brandomi[sz]ed experiment\b',text,re.I)
+                              and re.search(r'\bcognitive bias\b',text,re.I)
+                              and re.search(r'\berror correction\b',text,re.I)
+                              and re.search(r'\baccuracy\b',text,re.I))
+        if human_verification and AI.search(text):return p.get('citations',0)>=5
         # Rewriting studies can test human trait inference from language even
         # when the title says linguistic diversity rather than human cognition.
         # Require observed people and paired author-attribute predictions.

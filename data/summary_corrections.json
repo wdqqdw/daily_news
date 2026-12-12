@@ -2794,5 +2794,44 @@
     "summary": "DeepMind 介绍基于 AlphaFold 3 的 AlphaFold Kinome，用三维结构信息预测激酶与蛋白质靶位点的关系，并与 EMBL-EBI 发布覆盖人类等六个物种的超过1.5亿条预测。公司在已知人类位点测试中报告，已知激酶通常位于前12名候选，而肽段筛选约为前33名。预测附带置信度供实验优先排序，仍须湿实验验证；此条作为公司研究进展收录。",
     "summary_source": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
     "kind": "公司研究与开放数据"
+  },
+  "doi:10.3389/fmed.2026.1964840": {
+    "title_zh": "本地千问模型从病历文字识别心理筛查线索",
+    "summary": "研究以单中心胃肠门诊病历开发本地 Qwen2.5-7B 流程，并在较晚的 300 次就诊记录上验证。在医生可明确判定的 287 例中，敏感度为 98.2%、特异度为 91.3%。参照标准是医生对同一文字的判断，并非独立精神科诊断；仍需外部及前瞻性验证。",
+    "summary_source": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1964840/full"
+  },
+  "doi:10.1162/99608f92.0e98898d": {
+    "title_zh": "人如何审核 AI 建议：纠错成本与既有态度影响表现",
+    "summary": "研究让 2,784 名参与者核验 AI 从企业排放报告中提取的数据。随机实验发现，要求输入正确数值会减少纠错、增加对错误建议的接受；奖励和最初几次建议的准确性未明显改善表现。对 AI 的既有态度与准确率相关，但这不能证明态度造成了表现差异。",
+    "summary_source": "https://hdsr.mitpress.mit.edu/pub/nrcn4h7d/release/2"
+  },
+  "doi:10.1056/nejmoa2610159": {
+    "title_zh": "Pelacarsen 降低脂蛋白(a)，未减少主要心血管事件",
+    "summary": "这项随机对照试验纳入 8,350 名已有心血管疾病且脂蛋白(a)偏高的患者，其中 8,322 人进入疗效分析。中位随访 4.7 年，药物虽降低该指标，主要心血管事件发生率却为 12.3%，安慰剂组为 12.1%（风险比 1.02）。该试验未证明降低这一生物标志物带来事件获益。",
+    "summary_source": "https://mediacenteratypon.nejmgroup-production.org/NEJMoa2610159.pdf"
+  },
+  "url:https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion": {
+    "title_zh": "DeepMind 用机器学习加速电网拥塞调节",
+    "summary": "DeepMind 推出 CANOS-PST 与 CANOS-Switch，将图神经网络和潮流求解器结合，预测变压器或开关设置。官方称，在模拟电网测试中，两者分别降低线路过载总量 31% 和 21%，求解可达毫秒级。结果尚未代表真实电网部署成效，进入控制室前仍需专家验证。",
+    "summary_source": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+    "kind": "研究 / 公司动态"
+  },
+  "url:https://openai.com/business/customer-stories/mozilla-firefox-security": {
+    "title_zh": "Mozilla 用 GPT-6 Cyber 辅助发现 Firefox 漏洞",
+    "summary": "OpenAI 的客户案例称，Mozilla 在约三周测试中用 GPT-6 Cyber 辅助发现 146 个 Firefox 漏洞，其中 17 个为高危。流程结合代码检查、模糊测试和可复现用例；浏览器工程师仍需核验发现、完善补丁并由另一位工程师复核，模型建议不会直接替代人工发布审查。",
+    "summary_source": "https://openai.com/business/customer-stories/mozilla-firefox-security/",
+    "kind": "研究 / 公司动态"
+  },
+  "url:https://openai.com/index/introducing-gpt-6-3-astra": {
+    "title_zh": "OpenAI 发布 GPT-6.3 Astra",
+    "summary": "OpenAI 发布 GPT-6.3 Astra，重点更新编程、专业任务以及音视频理解。官方称模型可直接处理声音并结合视频运动线索，同时提高部分 ChatGPT 套餐的使用额度和 API 服务速度。公告中的性能比较来自其列出的测试，实际效果仍取决于具体任务与配置。",
+    "summary_source": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "kind": "产品发布"
+  },
+  "url:https://microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026": {
+    "title_zh": "微软介绍 NeurIPS 2026 研究进展",
+    "summary": "微软公布其研究人员及合作者有 175 篇论文被 NeurIPS 2026 接收，其中 7 篇获口头报告。介绍内容涵盖结合语言指令与视觉预测的导航，以及用连续坐标定位视觉推理依据等工作。这是公司对研究成果的汇总，所述实验改进不等同于已上线的产品能力。",
+    "summary_source": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+    "kind": "研究 / 公司动态"
   }
 }

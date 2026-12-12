@@ -29,6 +29,26 @@ def paper(doi,title=None,**extra):
     p.update(extra);return p
 
 class SelectionTests(unittest.TestCase):
+    def test_human_ai_verification_keeps_observation_and_influence_gates(self):
+        p=paper('10.1/verification','Bias in the Loop: How Humans Evaluate AI-Generated Suggestions',citations=5,
+                abstract='A randomized experiment with human participants measures cognitive bias, error correction and accuracy when evaluating AI-generated suggestions.')
+        self.assertTrue(relevant(p,2));self.assertFalse(relevant(p,1))
+        self.assertFalse(relevant(dict(p,citations=4),2))
+        self.assertFalse(relevant(dict(p,publication_types=['Review']),2))
+        for phrase in ('randomized experiment','human participants','cognitive bias','error correction','accuracy'):
+            self.assertFalse(relevant(dict(p,abstract=p['abstract'].replace(phrase,'synthetic outputs')),2))
+        self.assertFalse(relevant(dict(p,abstract=p['abstract'].replace('human participants','simulated human participants')),2))
+
+    def test_hdsr_journal_name_does_not_make_original_experiments_reviews(self):
+        raw={'type':'journal-article','DOI':'10.1162/99608f92.0e98898d','publisher':'MIT Press',
+             'title':['Bias in the Loop: How Humans Evaluate AI-Generated Suggestions'],
+             'container-title':['Harvard Data Science Review'],'published-online':{'date-parts':[[2026,4,30]]}}
+        self.assertIsNotNone(normalize_work(raw,TODAY))
+        for changed in ({'title':['AI-generated suggestions: A Review']},
+                        {'type':'proceedings-article'}, {'DOI':'10.1/not-hdsr'},
+                        {'publisher':'Unknown publisher'}, {'container-title':['Other Science Review']}):
+            self.assertIsNone(normalize_work(dict(raw,**changed),TODAY))
+
     def test_metacognition_requires_observed_people_and_performance_comparison(self):
         p=paper('10.1/metacognition','AI assistance, performance and metacognition',citations=5,
                 abstract='Human participants used language models for reasoning. We compared task performance and self-assessment with a no-AI group.')

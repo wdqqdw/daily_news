@@ -902,5 +902,27 @@
     "checked_on": "2026-12-11",
     "discover": true,
     "notes": "Two studies measure observed human participants using large language models for logical reasoning, task performance and self-assessment. Study 1 analyzes 246 participants against a historical no-AI comparison. Study 2 recruits 500 and analyzes 452, including 245 AI users and 207 people without AI. AI users perform better but overestimate their scores. Higher AI literacy correlates with poorer self-assessment in Study 1. These task-specific results do not establish broad cognitive decline; the first study uses historical comparison data."
+  },
+  "10.1162/99608f92.0e98898d": {
+    "doi": "10.1162/99608f92.0e98898d",
+    "title": "Bias in the Loop: How Humans Evaluate AI-Generated Suggestions",
+    "source": "https://hdsr.mitpress.mit.edu/pub/nrcn4h7d/release/2",
+    "checked_on": "2026-12-12",
+    "discover": true,
+    "notes": "A randomized experiment with 2784 human participants measured cognitive bias when people evaluated AI-generated suggestions extracted from corporate emissions tables. Requiring typed corrections reduced error correction and increased acceptance of incorrect suggestions. Preexisting attitudes toward AI were associated with accuracy. Bonus payments and early AI accuracy had no meaningful performance effect. Attitude associations do not establish causation, and the results concern this verification task."
+  },
+  "10.1056/nejmoa2610159": {
+    "doi": "10.1056/nejmoa2610159",
+    "title": "Pelacarsen and Cardiovascular Outcomes in Patients with High Lipoprotein(a)",
+    "source": "https://mediacenteratypon.nejmgroup-production.org/NEJMoa2610159.pdf",
+    "checked_on": "2026-12-12",
+    "notes": "The randomized placebo-controlled Lp(a)HORIZON trial assigned 8350 patients with established cardiovascular disease and high lipoprotein(a); 8322 entered the efficacy analysis. Pelacarsen lowered lipoprotein(a), but major cardiovascular events occurred in 12.3% versus 12.1% on placebo over median 4.7 years (hazard ratio 1.02, 95% CI 0.90–1.15). This trial did not demonstrate fewer cardiovascular events despite lowering the biomarker. First published 7 November 2026."
+  },
+  "10.3389/fmed.2026.1964840": {
+    "doi": "10.3389/fmed.2026.1964840",
+    "title": "Temporal validation of a locally deployed Qwen2.5-7B workflow for text-based psychological screening support in disorders of gut–brain interaction",
+    "source": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1964840/full",
+    "checked_on": "2026-12-12",
+    "notes": "A single-center retrospective study used Qwen2.5-7B to identify psychological screening cues in patient narratives. Of 460 eligible encounters, 160 developed the workflow and 300 formed a later test cohort. Among 287 definitive physician labels, sensitivity was 98.2% and specificity 91.3%. The reference was physicians judging the same text, not independent psychiatric diagnosis. External prospective validation and comparisons with lexical baselines are still needed."
   }
 }
