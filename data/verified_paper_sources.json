@@ -924,5 +924,21 @@
     "source": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2026.1964840/full",
     "checked_on": "2026-12-12",
     "notes": "A single-center retrospective study used Qwen2.5-7B to identify psychological screening cues in patient narratives. Of 460 eligible encounters, 160 developed the workflow and 300 formed a later test cohort. Among 287 definitive physician labels, sensitivity was 98.2% and specificity 91.3%. The reference was physicians judging the same text, not independent psychiatric diagnosis. External prospective validation and comparisons with lexical baselines are still needed."
+  },
+  "10.1111/ijsa.70074": {
+    "doi": "10.1111/ijsa.70074",
+    "title": "From Tasks to Traits: Can LLMs Infer Personality From Brief Assessment Center Behavior?",
+    "source": "https://onlinelibrary.wiley.com/doi/full/10.1111/ijsa.70074",
+    "checked_on": "2026-12-13",
+    "discover": true,
+    "notes": "Large language model personality inference from recorded group discussions of 363 human participants was compared with trait tests. Eight trained human raters evaluated a 100-transcript subsample. Gemini 2.0 Flash gave consistent ratings across runs, but correlations with trait tests ranged from 0.07 to 0.20. Weak discriminant validity and possible adverse impact across gender groups limit standalone personnel selection."
+  },
+  "10.1007/s43681-026-01005-6": {
+    "doi": "10.1007/s43681-026-01005-6",
+    "title": "Justification optional: ChatGPT’s advice can still influence human judgments about moral dilemmas",
+    "source": "https://link.springer.com/article/10.1007/s43681-026-01005-6",
+    "checked_on": "2026-12-13",
+    "discover": true,
+    "notes": "A preregistered randomized online experiment measured human moral judgments in a trolley dilemma after advice derived from ChatGPT, a large language model. The 1269 human participants who passed comprehension checks were analyzed. Judgments shifted with the recommendation direction. Supplying a justification or relabeling the same advice as a human moral advisor did not significantly change acceptance. The single vignette and comprehension exclusions limit generalization."
   }
 }

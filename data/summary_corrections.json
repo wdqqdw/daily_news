@@ -2833,5 +2833,38 @@
     "summary": "微软公布其研究人员及合作者有 175 篇论文被 NeurIPS 2026 接收，其中 7 篇获口头报告。介绍内容涵盖结合语言指令与视觉预测的导航，以及用连续坐标定位视觉推理依据等工作。这是公司对研究成果的汇总，所述实验改进不等同于已上线的产品能力。",
     "summary_source": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
     "kind": "研究 / 公司动态"
+  },
+  "doi:10.1111/ijsa.70074": {
+    "title_zh": "大语言模型能否从简短小组讨论推断人格？",
+    "summary": "研究把 363 名参与者在模拟招聘评估中的小组讨论转成文字，用 Gemini 2.0 Flash 推断人格等特质，并在 100 份记录上与训练过的人工评分者比较。模型重复评分较稳定，与特质量表的相关仅为 0.07 至 0.20，且存在区分效度和性别群体差异问题，尚不足以单独用于人员选拔。",
+    "summary_source": "https://onlinelibrary.wiley.com/doi/full/10.1111/ijsa.70074"
+  },
+  "doi:10.1007/s43681-026-01005-6": {
+    "title_zh": "ChatGPT 的道德建议能影响判断，附加理由未明显增强影响",
+    "summary": "一项预注册随机实验分析了通过理解检查的 1,269 名参与者。面对同一道电车难题，参与者的判断随建议方向变化，但添加理由或将同一建议标为来自人类顾问，都未显著改变采纳情况。实验使用单一假设情境，约半数招募者通过理解检查。",
+    "summary_source": "https://link.springer.com/article/10.1007/s43681-026-01005-6"
+  },
+  "url:https://github.com/QwenLM/qwen-code/releases/tag/v0.29.10": {
+    "title_zh": "Qwen Code 0.29.10 更新 Web Shell",
+    "summary": "千问发布 Qwen Code 0.29.10。Web Shell 优先展示仍在进行的拉取请求，提示词历史按使用频率排序，最多可固定 30 条，并在连接同一后台服务的设备间同步。分屏新增状态指示、快捷键和窗格切换，便于同时查看多个会话。",
+    "summary_source": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.10",
+    "kind": "产品发布"
+  },
+  "doi:10.1038/s41586-025-09991-z": {
+    "title_zh": "农药残留与欧洲土壤生物多样性变化相关",
+    "summary": "研究调查了欧洲 26 国的 373 个林地、草地和农田样点，约 70% 检出农药残留。统计模型中，残留与土壤生物多样性的关联强度仅次于土壤性质，同时关联到氮磷循环相关微生物功能和部分有益类群的变化。这是跨地点评估，难以据此单独确定某一种农药的因果效应。",
+    "summary_source": "https://www.nature.com/articles/s41586-025-09991-z"
+  },
+  "url:https://openai.com/index/reconstructing-molecular-structures-with-ai": {
+    "title_zh": "OpenAI 评估 AI 重建冷冻电镜分子结构的能力",
+    "summary": "OpenAI 与 Ligo Biosciences 发布 CryoAnalysisBench，包含 100 项冷冻电镜数据分析任务。官方称，GPT-6.2 Astra 在部分标准样品上的重建分辨率接近专家结果，也出现过早期判断失误影响后续分析的情况。这是基准评测，结果随样品和任务而异。",
+    "summary_source": "https://openai.com/index/reconstructing-molecular-structures-with-ai/",
+    "kind": "技术报告"
+  },
+  "url:https://openai.com/policies/au-privacy-information": {
+    "title_zh": "OpenAI 补充澳大利亚用户隐私说明",
+    "summary": "OpenAI 面向澳大利亚用户补充说明自 12 月 10 日生效。说明列出程序可能使用的资料，包括账号设置、使用记录和对话内容，以及可能用于辅助判断的事项，如年龄保护、账号管理、功能访问和个性化。",
+    "summary_source": "https://openai.com/policies/au-privacy-information/",
+    "kind": "公司动态"
   }
 }
