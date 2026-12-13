@@ -3163,6 +3163,42 @@
         "url:https://doi.org/10.1056/nejmoa2610159"
       ],
       "doi": "10.1056/nejmoa2610159"
+    },
+    {
+      "first_pushed": "2026-12-13",
+      "title": "From Tasks to Traits: Can LLMs Infer Personality From Brief Assessment Center Behavior?",
+      "url": "https://doi.org/10.1111/ijsa.70074",
+      "keys": [
+        "doi:10.1111/ijsa.70074",
+        "title:fromtaskstotraitscanllmsinferpersonalityfrombriefassessmentcenterbehavior",
+        "title:大语言模型能否从简短小组讨论推断人格",
+        "url:https://doi.org/10.1111/ijsa.70074"
+      ],
+      "doi": "10.1111/ijsa.70074"
+    },
+    {
+      "first_pushed": "2026-12-13",
+      "title": "Justification optional: ChatGPT’s advice can still influence human judgments about moral dilemmas",
+      "url": "https://doi.org/10.1007/s43681-026-01005-6",
+      "keys": [
+        "doi:10.1007/s43681-026-01005-6",
+        "title:chatgpt的道德建议能影响判断附加理由未明显增强影响",
+        "title:justificationoptionalchatgptsadvicecanstillinfluencehumanjudgmentsaboutmoraldilemmas",
+        "url:https://doi.org/10.1007/s43681-026-01005-6"
+      ],
+      "doi": "10.1007/s43681-026-01005-6"
+    },
+    {
+      "first_pushed": "2026-12-13",
+      "title": "Pesticide residues alter taxonomic and functional biodiversity in soils",
+      "url": "https://doi.org/10.1038/s41586-025-09991-z",
+      "keys": [
+        "doi:10.1038/s41586-025-09991-z",
+        "title:pesticideresiduesaltertaxonomicandfunctionalbiodiversityinsoils",
+        "title:农药残留与欧洲土壤生物多样性变化相关",
+        "url:https://doi.org/10.1038/s41586-025-09991-z"
+      ],
+      "doi": "10.1038/s41586-025-09991-z"
     }
   ],
   "news": [
@@ -6947,6 +6983,39 @@
         "title:howmozillausedgpt6cybertofind146firefoxbugs",
         "title:mozilla用gpt6cyber辅助发现firefox漏洞",
         "url:https://openai.com/business/customer-stories/mozilla-firefox-security"
+      ],
+      "company": "OpenAI"
+    },
+    {
+      "first_pushed": "2026-12-13",
+      "title": "Qwen Code · Release v0.29.10",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.29.10",
+      "keys": [
+        "title:qwencode02910更新webshell",
+        "title:qwencodereleasev02910",
+        "url:https://github.com/QwenLM/qwen-code/releases/tag/v0.29.10"
+      ],
+      "company": "Qwen"
+    },
+    {
+      "first_pushed": "2026-12-13",
+      "title": "Additional privacy information for Australian users",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "keys": [
+        "title:additionalprivacyinformationforaustralianusers",
+        "title:openai补充澳大利亚用户隐私说明",
+        "url:https://openai.com/policies/au-privacy-information"
+      ],
+      "company": "OpenAI"
+    },
+    {
+      "first_pushed": "2026-12-13",
+      "title": "Reconstructing molecular structures with AI",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "keys": [
+        "title:openai评估ai重建冷冻电镜分子结构的能力",
+        "title:reconstructingmolecularstructureswithai",
+        "url:https://openai.com/index/reconstructing-molecular-structures-with-ai"
       ],
       "company": "OpenAI"
     }
