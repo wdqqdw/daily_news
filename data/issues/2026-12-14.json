@@ -1,0 +1,317 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T09:48:37+08:00",
+  "label": "DAILY EDITION",
+  "papers": [
+    {
+      "type": "journal-article",
+      "title": "Large language models accurately identify decision reasons in verbal reports",
+      "doi": "10.1073/pnas.2526798123",
+      "url": "https://doi.org/10.1073/pnas.2526798123",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "publisher": "National Academy of Sciences",
+      "published": "2026-06-30",
+      "authors": "Fuławka et al.",
+      "citations": 1,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1073%2Fpnas.2526798123",
+      "slot": 1,
+      "freshness": "近期研究 · 其他期刊补充",
+      "reason": "题录涉及语言模型与人的认知、行为或神经表征，适合追踪 LLM 对人的理解与建模。",
+      "evidence": "检索时间：2026-12-14；来源：Crossref；引用数 1，距发表 167 天。优先匹配期刊品牌与主题，再考虑新近程度和引用。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。",
+      "summary": "两项实验共分析 86 名参与者在有报酬的抽奖选择任务中写下的理由。大语言模型从文字中识别预先定义的理由，由这些理由推导的选项与实际选择在 95% 的试次中一致。理由随题目结构的变化比个体差异更明显，结果反映的是参与者表达出来的理由。",
+      "tag": "认知与行为建模",
+      "ranking_score": 3.2657,
+      "title_zh": "大语言模型从自由文本识别人做风险选择的理由",
+      "summary_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13342909/",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "type": "journal-article",
+      "title": "Measuring undergraduate students' reliance on Generative AI during problem-solving: Scale development and validation",
+      "doi": "10.1016/j.compedu.2025.105329",
+      "url": "https://doi.org/10.1016/j.compedu.2025.105329",
+      "journal": "Computers & Education",
+      "publisher": "Elsevier BV",
+      "published": "2025-04-19",
+      "authors": "Hou et al.",
+      "citations": 94,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1016%2Fj.compedu.2025.105329",
+      "publication_date_source": "https://studylib.net/doc/27769742/1-s2.0-s0360131525000971-main",
+      "slot": 2,
+      "freshness": "延伸阅读 · 较早发表",
+      "reason": "使用人工智能研究人的认知、行为或脑机制，综合主题匹配、引用数与发表时间入选。",
+      "evidence": "检索时间：2026-12-14；来源：Crossref；引用数 94，距发表 604 天。评分依据公开题录、引用总数与发表时间。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。发表日期已按经来源核实的首次在线日期校正。",
+      "summary": "研究在同一门本科课程的两项课堂任务中收集问卷，以探索性和验证性因子分析检验量表，区分反思式、谨慎式、不加思考和协作式使用。量表总体内部一致性系数为 0.84。研究还对照了 8 份高分组的对话记录，结果能否推广到其他课程仍待检验。",
+      "tag": "研究人的人工智能工作",
+      "ranking_score": 13.7663,
+      "title_zh": "怎样测量本科生解决问题时对生成式 AI 的依赖？",
+      "summary_source": "https://www.sciencedirect.com/science/article/abs/pii/S0360131525000971",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "type": "journal-article",
+      "title": "Retatrutide, a Triple Hormone Receptor Agonist, for Treatment of Obesity",
+      "doi": "10.1056/nejmoa2604169",
+      "url": "https://doi.org/10.1056/nejmoa2604169",
+      "journal": "New England Journal of Medicine",
+      "publisher": "Massachusetts Medical Society",
+      "published": "2026-09-29",
+      "authors": "Jastreboff et al.",
+      "citations": 27,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1056%2Fnejmoa2604169",
+      "publication_date_source": "https://mediacenteratypon.nejmgroup-production.org/NEJMoa2604169.pdf",
+      "slot": 3,
+      "freshness": "近期研究",
+      "reason": "本次跨领域候选中热度评分最高的未读研究：公开记录 27 次引用，约 10.66 次 / 月。",
+      "evidence": "检索时间：2026-12-14；来源：Crossref；引用数 27，距发表 76 天。评分依据公开题录、引用总数与发表时间。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。发表日期已按经来源核实的首次在线日期校正。",
+      "summary": "这项三期随机双盲试验纳入 2,339 名无糖尿病的肥胖成年人。80 周时，Retatrutide 各组平均体重下降 17.6% 至 25.0%，安慰剂组下降 3.9%。膝骨关节炎和睡眠呼吸暂停亚组的相应指标也有改善，最常见的不良事件为胃肠道症状。",
+      "tag": "跨学科 / 引用热度",
+      "ranking_score": 11.0279,
+      "title_zh": "Retatrutide 的 80 周肥胖治疗随机试验",
+      "summary_source": "https://mediacenteratypon.nejmgroup-production.org/NEJMoa2604169.pdf",
+      "summary_method": "人工核对公开原文"
+    }
+  ],
+  "news": [
+    {
+      "company": "Qwen",
+      "kind": "产品发布",
+      "published": "2026-12-13",
+      "title": "Qwen Code · Release v0.30.0",
+      "summary": "Qwen Code 0.30.0 的 Web Shell 支持流式跨会话搜索，并可生成标题草稿供用户审核。子会话可在独立 Git 工作区中修改代码，每个工作区默认并发会话上限由 32 提升至 128。",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.0",
+      "source_feed": "https://github.com/QwenLM/qwen-code/releases.atom",
+      "title_zh": "Qwen Code 0.30.0 支持跨会话搜索和独立 Git 工作区",
+      "summary_source": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.0",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "company": "OpenAI",
+      "kind": "技术报告",
+      "published": "2026-12-09",
+      "title": "How much water and electricity does AI use?",
+      "summary": "OpenAI 根据 2026 年 7 月的请求和数据中心记录估算，每次请求用电中位数为 0.33 瓦时、均值为 2.9 瓦时。报告分开统计数据中心直接耗水与发电耗水，后者只覆盖美国站点。结果来自单月样本，重任务会明显抬高均值。",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "source_feed": "https://openai.com/news/rss.xml",
+      "title_zh": "OpenAI 发布 ChatGPT 与 Codex 推理的水电消耗报告",
+      "summary_source": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "company": "OpenAI",
+      "kind": "公司动态",
+      "published": "2026-12-08",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "summary": "投资机构 Millennium 签订多年协议，将扩大员工对 ChatGPT、Codex 和 OpenAI 技术支持的使用。双方此前已在研究与分析工作中使用相关模型，OpenAI 的应用工程团队将继续与 Millennium 识别适合部署的业务场景。",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "source_feed": "https://openai.com/news/rss.xml",
+      "title_zh": "Millennium 与 OpenAI 扩大多年合作",
+      "summary_source": "https://openai.com/index/millennium-expands-openai-access",
+      "summary_method": "人工核对公开原文"
+    }
+  ],
+  "notices": [
+    "本期有 1 个来源暂时不可用，内容来自其余可用来源。"
+  ],
+  "sources": [
+    {
+      "source": "Human decision models",
+      "ok": true,
+      "items": 125
+    },
+    {
+      "source": "AI human judgement",
+      "ok": true,
+      "items": 83
+    },
+    {
+      "source": "AI cognitive strategies",
+      "ok": true,
+      "items": 64
+    },
+    {
+      "source": "AI personality correlations",
+      "ok": true,
+      "items": 77
+    },
+    {
+      "source": "LLM human modelling",
+      "ok": true,
+      "items": 76
+    },
+    {
+      "source": "Human reasoning models",
+      "ok": true,
+      "items": 83
+    },
+    {
+      "source": "LLM human concepts",
+      "ok": true,
+      "items": 111
+    },
+    {
+      "source": "Human visual representations",
+      "ok": true,
+      "items": 120
+    },
+    {
+      "source": "Human concept formation",
+      "ok": true,
+      "items": 103
+    },
+    {
+      "source": "Human sentence representations",
+      "ok": true,
+      "items": 99
+    },
+    {
+      "source": "LLM social norms",
+      "ok": true,
+      "items": 73
+    },
+    {
+      "source": "LLM human memory",
+      "ok": true,
+      "items": 99
+    },
+    {
+      "source": "LLM belief modelling",
+      "ok": true,
+      "items": 92
+    },
+    {
+      "source": "LLM social experiments",
+      "ok": true,
+      "items": 72
+    },
+    {
+      "source": "AI human empathy",
+      "ok": true,
+      "items": 72
+    },
+    {
+      "source": "LLM cognition",
+      "ok": true,
+      "items": 83
+    },
+    {
+      "source": "AI human behaviour",
+      "ok": true,
+      "items": 74
+    },
+    {
+      "source": "Human interaction",
+      "ok": true,
+      "items": 67
+    },
+    {
+      "source": "AI human cognition impact",
+      "ok": true,
+      "items": 80
+    },
+    {
+      "source": "LLM brain alignment",
+      "ok": true,
+      "items": 90
+    },
+    {
+      "source": "AI personality prediction",
+      "ok": true,
+      "items": 118
+    },
+    {
+      "source": "AI human decisions",
+      "ok": true,
+      "items": 119
+    },
+    {
+      "source": "LLM social reaction prediction",
+      "ok": true,
+      "items": 75
+    },
+    {
+      "source": "Indexed LLM human research",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "source": "Human representational alignment",
+      "ok": true,
+      "items": 75
+    },
+    {
+      "source": "LLM personality inference",
+      "ok": true,
+      "items": 54
+    },
+    {
+      "source": "Neural models of cognition",
+      "ok": true,
+      "items": 136
+    },
+    {
+      "source": "News OpenAI",
+      "ok": true,
+      "items": 37
+    },
+    {
+      "source": "News Google DeepMind",
+      "ok": true,
+      "items": 8
+    },
+    {
+      "source": "News NVIDIA",
+      "ok": true,
+      "items": 18
+    },
+    {
+      "source": "Cross-discipline recent citations",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "source": "News Microsoft Research",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "source": "Page https://www.anthropic.com/news",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "source": "Page https://deepseek.com/en/news/",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "source": "News Qwen",
+      "ok": true,
+      "items": 4
+    },
+    {
+      "source": "Cross-discipline annual citations",
+      "ok": true,
+      "items": 78
+    },
+    {
+      "source": "Page https://api-docs.deepseek.com/news/",
+      "ok": false,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "Indexed AI human research",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "source": "Verified full-text methods",
+      "ok": true,
+      "items": 2
+    }
+  ],
+  "candidate_count": 1996
+}

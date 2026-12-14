@@ -3199,6 +3199,42 @@
         "url:https://doi.org/10.1038/s41586-025-09991-z"
       ],
       "doi": "10.1038/s41586-025-09991-z"
+    },
+    {
+      "first_pushed": "2026-12-14",
+      "title": "Large language models accurately identify decision reasons in verbal reports",
+      "url": "https://doi.org/10.1073/pnas.2526798123",
+      "keys": [
+        "doi:10.1073/pnas.2526798123",
+        "title:largelanguagemodelsaccuratelyidentifydecisionreasonsinverbalreports",
+        "title:大语言模型从自由文本识别人做风险选择的理由",
+        "url:https://doi.org/10.1073/pnas.2526798123"
+      ],
+      "doi": "10.1073/pnas.2526798123"
+    },
+    {
+      "first_pushed": "2026-12-14",
+      "title": "Measuring undergraduate students' reliance on Generative AI during problem-solving: Scale development and validation",
+      "url": "https://doi.org/10.1016/j.compedu.2025.105329",
+      "keys": [
+        "doi:10.1016/j.compedu.2025.105329",
+        "title:measuringundergraduatestudentsrelianceongenerativeaiduringproblemsolvingscaledevelopmentandvalidation",
+        "title:怎样测量本科生解决问题时对生成式ai的依赖",
+        "url:https://doi.org/10.1016/j.compedu.2025.105329"
+      ],
+      "doi": "10.1016/j.compedu.2025.105329"
+    },
+    {
+      "first_pushed": "2026-12-14",
+      "title": "Retatrutide, a Triple Hormone Receptor Agonist, for Treatment of Obesity",
+      "url": "https://doi.org/10.1056/nejmoa2604169",
+      "keys": [
+        "doi:10.1056/nejmoa2604169",
+        "title:retatrutideatriplehormonereceptoragonistfortreatmentofobesity",
+        "title:retatrutide的80周肥胖治疗随机试验",
+        "url:https://doi.org/10.1056/nejmoa2604169"
+      ],
+      "doi": "10.1056/nejmoa2604169"
     }
   ],
   "news": [
@@ -7016,6 +7052,39 @@
         "title:openai评估ai重建冷冻电镜分子结构的能力",
         "title:reconstructingmolecularstructureswithai",
         "url:https://openai.com/index/reconstructing-molecular-structures-with-ai"
+      ],
+      "company": "OpenAI"
+    },
+    {
+      "first_pushed": "2026-12-14",
+      "title": "Qwen Code · Release v0.30.0",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.0",
+      "keys": [
+        "title:qwencode0300支持跨会话搜索和独立git工作区",
+        "title:qwencodereleasev0300",
+        "url:https://github.com/QwenLM/qwen-code/releases/tag/v0.30.0"
+      ],
+      "company": "Qwen"
+    },
+    {
+      "first_pushed": "2026-12-14",
+      "title": "How much water and electricity does AI use?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "keys": [
+        "title:howmuchwaterandelectricitydoesaiuse",
+        "title:openai发布chatgpt与codex推理的水电消耗报告",
+        "url:https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+      ],
+      "company": "OpenAI"
+    },
+    {
+      "first_pushed": "2026-12-14",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "keys": [
+        "title:millenniumexpandsaccesstoopenaimodelsandexpertise",
+        "title:millennium与openai扩大多年合作",
+        "url:https://openai.com/index/millennium-expands-openai-access"
       ],
       "company": "OpenAI"
     }
