@@ -50,7 +50,7 @@ NSC = re.compile(r'^(Nature(?:\s+.+)?|Science(?:\s+.+)?|Cell(?:\s+.+)?)$', re.I)
 NSC_PUBLISHERS = re.compile(r'springer|nature|american association for the advancement|elsevier|cell press', re.I)
 ESTABLISHED_PUBLISHERS = re.compile(r'springer|nature|elsevier|wiley|american association for the advancement|cell press|american (?:chemical|physical|psychological) society|royal society|national academy of sciences|oxford|cambridge|association for computing machinery|ieee|iop publishing|sage|frontiers|public library of science|plos|massachusetts medical society|american medical association|bmj|aps', re.I)
 THEORY_ONLY = re.compile(r'middle.range theoretical framework|synthesi[sz]ing .*theor|proposes? a research agenda|conceptual (?:analysis|framework|argument)|discussion framework|open forum (?:paper|contribution)|narrative review|systematic review|\b(?:this|our) (?:comprehensive |scoping |narrative |systematic )?review\b', re.I)
-NON_RESEARCH_TYPE = re.compile(r'review|editorial|comment|perspective|news|letter|preprint|retract',re.I)
+NON_RESEARCH_TYPE = re.compile(r'review|editorial|comment|perspective|news|letter|preprint|retract|technical[ -]report',re.I)
 HUMAN_DATA = re.compile(r'\b(participants?|subjects?|patients?|respondents?|volunteers?|fMRI|EEG|ECoG|electrocorticograph\w*|magnetic resonance|neural (?:datasets?|responses?|activity)|brain (?:recordings?|activity|responses?)|human (?:behavio\w*|choices?|decisions?|ratings?|judg\w*|performance|memory|(?:reaction|response|reading) times?))\b',re.I)
 MODEL_SUBJECTS = re.compile(r'\b(?:LLMs?|language models?)\)?\s+as (?:test )?subjects\b',re.I)
 SIMULATED_HUMAN_REFERENCES = re.compile(r'\b(?:simulat(?:es?|ed|ing)|proxies for|substitutes for)\s+(?:data from\s+)?human\s+(?:participants?|subjects?|respondents?)\b',re.I)
@@ -492,6 +492,14 @@ def relevant(p, slot):
         human_social_decisions = (re.search(r'\bhuman social decisions\b',title,re.I)
                                   and observed_comparison and MODELLING.search(text))
         if human_social_decisions and LLM.search(text):return True
+
+        # Stated reasons can model human choice when checked against observed decisions.
+        verbal_decisions = (re.search(r'\bdecision reasons? in verbal reports?\b',title,re.I)
+                            and observed_comparison
+                            and re.search(r'\bfree.text (?:verbal )?reports?\b',conversation_source,re.I)
+                            and re.search(r'\bactual choices?\b',conversation_source,re.I)
+                            and re.search(r'\b(?:align\w*|agree\w*|predict\w*)\b',conversation_source,re.I))
+        if verbal_decisions and LLM.search(text):return True
         # Recorded therapist responses provide human conversational behaviour.
         # Require a transcript-based comparison, not synthetic therapist agents
         # or a claim that response similarity establishes treatment efficacy.
@@ -667,15 +675,17 @@ def relevant(p, slot):
                            and re.search(r'\bpredict\w*\b',text,re.I)
                            and not re.search(r'\b(?:synthetic|simulated) human (?:fMRI|neural)\b',text,re.I))
         if cortical_vision and AI.search(text):return p.get('citations',0)>=5
-        # Validated dependency scales study human relationships with LLMs.
-        # Keep this in the human-research slot and retain the influence gate.
-        llm_dependency = (re.search(r'\b(?:dependency|dependencies)\b',title,re.I)
+        # Empirical scales can measure dependency on LLMs or reliance on generative AI.
+        genai_reliance = re.search(r'\breliance on generative AI\b',title,re.I)
+        dependency = re.search(r'\b(?:dependency|dependencies)\b',title,re.I)
+        reliance_scale = ((genai_reliance or dependency)
                           and re.search(r'\bscale\b',title,re.I)
                           and observed_comparison
                           and re.search(r'\bquestionnaire\b',text,re.I)
                           and re.search(r'\bfactor analyses\b',text,re.I)
                           and re.search(r'\b(?:validat\w*|validity)\b',text,re.I))
-        if llm_dependency and LLM.search(text):return p.get('citations',0)>=5
+        if reliance_scale and (genai_reliance or LLM.search(text)):
+            return p.get('citations',0)>=5
         # Training-distribution experiments compare human memory and rule
         # generalization with transformers, rather than model-only learning.
         human_rule_learning = (re.search(r'\blearning in humans\b',title,re.I)

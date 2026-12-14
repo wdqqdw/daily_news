@@ -940,5 +940,28 @@
     "checked_on": "2026-12-13",
     "discover": true,
     "notes": "A preregistered randomized online experiment measured human moral judgments in a trolley dilemma after advice derived from ChatGPT, a large language model. The 1269 human participants who passed comprehension checks were analyzed. Judgments shifted with the recommendation direction. Supplying a justification or relabeling the same advice as a human moral advisor did not significantly change acceptance. The single vignette and comprehension exclusions limit generalization."
+  },
+  "10.1073/pnas.2526798123": {
+    "doi": "10.1073/pnas.2526798123",
+    "title": "Large language models accurately identify decision reasons in verbal reports",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13342909/",
+    "checked_on": "2026-12-14",
+    "discover": true,
+    "notes": "Two empirical studies with 86 human participants collected free-text verbal reports and actual choices between monetary lotteries. A large language model classified stated decision reasons; choices implied by identified reasons agreed with actual choices in 95 percent of trials. Reasons varied more by the structure of the choice problem than by the individual. The study examines reported reasons for risky decisions, which need not capture all underlying cognitive processes."
+  },
+  "10.1016/j.compedu.2025.105329": {
+    "doi": "10.1016/j.compedu.2025.105329",
+    "title": "Measuring undergraduate students' reliance on Generative AI during problem-solving: Scale development and validation",
+    "source": "https://www.sciencedirect.com/science/article/abs/pii/S0360131525000971",
+    "checked_on": "2026-12-14",
+    "discover": true,
+    "notes": "Undergraduate human participants completed a questionnaire after two classroom problem-solving tasks involving generative AI. Exploratory and confirmatory factor analyses validated a scale measuring reflective, cautious, thoughtless and collaborative use. Overall internal consistency was 0.84. Self-reported usage was compared qualitatively with eight selected group chat histories. The single course and purposive choice of high-scoring groups limit generalization."
+  },
+  "10.1056/nejmoa2604169": {
+    "doi": "10.1056/nejmoa2604169",
+    "title": "Retatrutide, a Triple Hormone Receptor Agonist, for Treatment of Obesity",
+    "source": "https://mediacenteratypon.nejmgroup-production.org/NEJMoa2604169.pdf",
+    "checked_on": "2026-12-14",
+    "notes": "TRIUMPH-1 was a double-blind randomized phase 3 trial enrolling 2339 adults with obesity without diabetes. At week 80, mean body weight fell 17.6 to 25.0 percent across retatrutide groups and 3.9 percent on placebo. Knee pain and sleep apnea measures improved in their respective subgroups; gastrointestinal adverse effects were most common. The original article first appeared on September 29, 2026."
   }
 }

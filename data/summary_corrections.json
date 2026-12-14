@@ -2866,5 +2866,38 @@
     "summary": "OpenAI 面向澳大利亚用户补充说明自 12 月 10 日生效。说明列出程序可能使用的资料，包括账号设置、使用记录和对话内容，以及可能用于辅助判断的事项，如年龄保护、账号管理、功能访问和个性化。",
     "summary_source": "https://openai.com/policies/au-privacy-information/",
     "kind": "公司动态"
+  },
+  "doi:10.1073/pnas.2526798123": {
+    "title_zh": "大语言模型从自由文本识别人做风险选择的理由",
+    "summary": "两项实验共分析 86 名参与者在有报酬的抽奖选择任务中写下的理由。大语言模型从文字中识别预先定义的理由，由这些理由推导的选项与实际选择在 95% 的试次中一致。理由随题目结构的变化比个体差异更明显，结果反映的是参与者表达出来的理由。",
+    "summary_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13342909/"
+  },
+  "doi:10.1016/j.compedu.2025.105329": {
+    "title_zh": "怎样测量本科生解决问题时对生成式 AI 的依赖？",
+    "summary": "研究在同一门本科课程的两项课堂任务中收集问卷，以探索性和验证性因子分析检验量表，区分反思式、谨慎式、不加思考和协作式使用。量表总体内部一致性系数为 0.84。研究还对照了 8 份高分组的对话记录，结果能否推广到其他课程仍待检验。",
+    "summary_source": "https://www.sciencedirect.com/science/article/abs/pii/S0360131525000971"
+  },
+  "doi:10.1056/nejmoa2604169": {
+    "title_zh": "Retatrutide 的 80 周肥胖治疗随机试验",
+    "summary": "这项三期随机双盲试验纳入 2,339 名无糖尿病的肥胖成年人。80 周时，Retatrutide 各组平均体重下降 17.6% 至 25.0%，安慰剂组下降 3.9%。膝骨关节炎和睡眠呼吸暂停亚组的相应指标也有改善，最常见的不良事件为胃肠道症状。",
+    "summary_source": "https://mediacenteratypon.nejmgroup-production.org/NEJMoa2604169.pdf"
+  },
+  "url:https://github.com/QwenLM/qwen-code/releases/tag/v0.30.0": {
+    "title_zh": "Qwen Code 0.30.0 支持跨会话搜索和独立 Git 工作区",
+    "summary": "Qwen Code 0.30.0 的 Web Shell 支持流式跨会话搜索，并可生成标题草稿供用户审核。子会话可在独立 Git 工作区中修改代码，每个工作区默认并发会话上限由 32 提升至 128。",
+    "summary_source": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.0",
+    "kind": "产品发布"
+  },
+  "url:https://openai.com/index/how-much-water-and-electricity-does-ai-use": {
+    "title_zh": "OpenAI 发布 ChatGPT 与 Codex 推理的水电消耗报告",
+    "summary": "OpenAI 根据 2026 年 7 月的请求和数据中心记录估算，每次请求用电中位数为 0.33 瓦时、均值为 2.9 瓦时。报告分开统计数据中心直接耗水与发电耗水，后者只覆盖美国站点。结果来自单月样本，重任务会明显抬高均值。",
+    "summary_source": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+    "kind": "技术报告"
+  },
+  "url:https://openai.com/index/millennium-expands-openai-access": {
+    "title_zh": "Millennium 与 OpenAI 扩大多年合作",
+    "summary": "投资机构 Millennium 签订多年协议，将扩大员工对 ChatGPT、Codex 和 OpenAI 技术支持的使用。双方此前已在研究与分析工作中使用相关模型，OpenAI 的应用工程团队将继续与 Millennium 识别适合部署的业务场景。",
+    "summary_source": "https://openai.com/index/millennium-expands-openai-access",
+    "kind": "公司动态"
   }
 }

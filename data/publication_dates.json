@@ -185,5 +185,15 @@
     "published": "2025-11-08",
     "source": "https://www.nejm.org/doi/10.1056/NEJMoa2512133",
     "reason": "NEJM records first online publication on 8 November 2025, preceding the February 2026 issue. The study is outside the 365-day hotspot window on 11 December 2026."
+  },
+  "10.1016/j.compedu.2025.105329": {
+    "published": "2025-04-19",
+    "source": "https://studylib.net/doc/27769742/1-s2.0-s0360131525000971-main",
+    "reason": "原文页脚标明首次在线日期；Crossref 仅提供卷期年月。"
+  },
+  "10.1056/nejmoa2604169": {
+    "published": "2026-09-29",
+    "source": "https://mediacenteratypon.nejmgroup-production.org/NEJMoa2604169.pdf",
+    "reason": "原始论文注明 9 月 29 日首次在线发表，11 月 5 日是卷期日期。"
   }
 }

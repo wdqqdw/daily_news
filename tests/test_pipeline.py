@@ -351,6 +351,30 @@ class SelectionTests(unittest.TestCase):
                          p['abstract'].replace('factor analyses','model comparisons')):
             self.assertFalse(relevant(dict(p,abstract=abstract),2))
 
+    def test_generative_ai_reliance_scale_requires_empirical_validation(self):
+        p = paper('10.1/reliance', 'Measuring students’ reliance on generative AI: Scale development and validation',
+                  citations=5, abstract='Human participants completed a questionnaire after using generative AI. '
+                  'Exploratory and confirmatory factor analyses validated reliance measures.')
+        self.assertTrue(relevant(p, 2))
+        self.assertFalse(relevant(p, 1))
+        self.assertFalse(relevant(dict(p, citations=4), 2))
+        self.assertFalse(relevant(dict(p, publication_types=['Technical Report']), 2))
+        for original, replacement in [('Human participants', 'Simulated human participants'),
+                                      ('questionnaire', 'model benchmark'),
+                                      ('factor analyses', 'language analysis')]:
+            self.assertFalse(relevant(dict(p, abstract=p['abstract'].replace(original, replacement)), 2))
+
+    def test_verbal_decision_reasons_require_actual_human_choices(self):
+        p = paper('10.1/verbal-decisions', 'Large language models identify decision reasons in verbal reports',
+                  citations=0, abstract='Human participants provided free-text verbal reports. '
+                  'Choices implied by classified reports agreed with their actual choices.')
+        self.assertTrue(relevant(p, 1))
+        self.assertFalse(relevant(dict(p, publication_types=['Technical Report']), 1))
+        for original, replacement in [('Human participants', 'Simulated human participants'),
+                                      ('free-text verbal reports', 'model outputs'),
+                                      ('actual choices', 'synthetic labels')]:
+            self.assertFalse(relevant(dict(p, abstract=p['abstract'].replace(original, replacement)), 1))
+
     def test_facial_emotions_require_observed_human_comparison(self):
         p=paper('10.1/facial','Large language models identifying human facial emotions',
                 abstract='We compare model responses with human ratings and ground-truth labels for facial expressions.')
