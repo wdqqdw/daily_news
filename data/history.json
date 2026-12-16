@@ -3235,6 +3235,42 @@
         "url:https://doi.org/10.1056/nejmoa2604169"
       ],
       "doi": "10.1056/nejmoa2604169"
+    },
+    {
+      "first_pushed": "2026-12-16",
+      "title": "Inferring Personality From Social Media Activity Using Large Language Models: Cross‐Model Agreement, Temporal Stability, and Convergent Validity With Self‐Reports",
+      "url": "https://doi.org/10.1111/jopy.70019",
+      "keys": [
+        "doi:10.1111/jopy.70019",
+        "title:inferringpersonalityfromsocialmediaactivityusinglargelanguagemodelscrossmodelagreementtemporalstabilityandconvergentvaliditywithselfreports",
+        "title:大语言模型从两年社交媒体发帖中推断人格",
+        "url:https://doi.org/10.1111/jopy.70019"
+      ],
+      "doi": "10.1111/jopy.70019"
+    },
+    {
+      "first_pushed": "2026-12-16",
+      "title": "Does AI help humans make better decisions? A statistical evaluation framework for experimental and observational studies",
+      "url": "https://doi.org/10.1073/pnas.2505106122",
+      "keys": [
+        "doi:10.1073/pnas.2505106122",
+        "title:doesaihelphumansmakebetterdecisionsastatisticalevaluationframeworkforexperimentalandobservationalstudies",
+        "title:风险评估建议能否改善法官的保释决定",
+        "url:https://doi.org/10.1073/pnas.2505106122"
+      ],
+      "doi": "10.1073/pnas.2505106122"
+    },
+    {
+      "first_pushed": "2026-12-16",
+      "title": "Atorvastatin, Cardiovascular Events, and Disability-free Survival in Older Adults",
+      "url": "https://doi.org/10.1056/nejmoa2607314",
+      "keys": [
+        "doi:10.1056/nejmoa2607314",
+        "title:atorvastatincardiovasculareventsanddisabilityfreesurvivalinolderadults",
+        "title:阿托伐他汀减少老年人心血管事件无失能生存期差异不显著",
+        "url:https://doi.org/10.1056/nejmoa2607314"
+      ],
+      "doi": "10.1056/nejmoa2607314"
     }
   ],
   "news": [
@@ -7087,6 +7123,72 @@
         "url:https://openai.com/index/millennium-expands-openai-access"
       ],
       "company": "OpenAI"
+    },
+    {
+      "first_pushed": "2026-12-16",
+      "title": "Qwen Code · Release v0.30.3",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.3",
+      "keys": [
+        "title:qwencode0303增加拉取请求管理与会话恢复功能",
+        "title:qwencodereleasev0303",
+        "url:https://github.com/QwenLM/qwen-code/releases/tag/v0.30.3"
+      ],
+      "company": "Qwen"
+    },
+    {
+      "first_pushed": "2026-12-16",
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "keys": [
+        "title:openai平台刊文讨论人类判断的委托边界",
+        "title:thejudgementbubble",
+        "url:https://openai.com/index/the-judgement-bubble"
+      ],
+      "company": "OpenAI"
+    },
+    {
+      "first_pushed": "2026-12-16",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "keys": [
+        "title:googledeepmind发布支持分段编辑的音乐模型lyria4",
+        "title:lyria4evolvingmusicgenerationintocoproduction",
+        "url:https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production"
+      ],
+      "company": "Google DeepMind"
+    },
+    {
+      "first_pushed": "2026-12-16",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "keys": [
+        "title:aiuseisacceleratingsoisthegapbetweencompanies",
+        "title:openai报告称企业ai使用量增长企业间差距扩大",
+        "url:https://openai.com/index/enterprise-ai-in-2027"
+      ],
+      "company": "OpenAI"
+    },
+    {
+      "first_pushed": "2026-12-16",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "keys": [
+        "title:geminidecision2afrontierdecisionmodel",
+        "title:googledeepmind发布多模态判断模型geminidecision2",
+        "url:https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model"
+      ],
+      "company": "Google DeepMind"
+    },
+    {
+      "first_pushed": "2026-12-16",
+      "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+      "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+      "keys": [
+        "title:nvidia分享企业评估与定制开放模型的案例",
+        "title:whatshouldcompaniesinvestinwhenaimodelskeepgettingbetter",
+        "url:https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better"
+      ],
+      "company": "NVIDIA"
     }
   ]
 }

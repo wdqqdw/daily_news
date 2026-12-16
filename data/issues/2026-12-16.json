@@ -1,0 +1,352 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T10:27:51+08:00",
+  "label": "DAILY EDITION",
+  "papers": [
+    {
+      "type": "journal-article",
+      "title": "Inferring Personality From Social Media Activity Using Large Language Models: Cross‐Model Agreement, Temporal Stability, and Convergent Validity With Self‐Reports",
+      "doi": "10.1111/jopy.70019",
+      "url": "https://doi.org/10.1111/jopy.70019",
+      "journal": "Journal of Personality",
+      "publisher": "Wiley",
+      "published": "2025-09-02",
+      "authors": "Marengo et al.",
+      "citations": 4,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1111%2Fjopy.70019",
+      "slot": 1,
+      "freshness": "延伸阅读 · 较早发表 · 其他期刊补充",
+      "reason": "题录涉及语言模型与人的认知、行为或神经表征，适合追踪 LLM 对人的理解与建模。",
+      "evidence": "检索时间：2026-12-16；来源：Crossref；引用数 4，距发表 470 天。优先匹配期刊品牌与主题，再考虑新近程度和引用。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。",
+      "summary": "研究用 Gemini 1.5 Pro 和 GPT-4o 分析 1,214 名意大利参与者两年的 Facebook 帖文，并与大五人格自评比较。汇总不同模型和时间段的结果后，与自评的相关系数为 0.18 至 0.31。预测的稳定性有改善，但与自评一致度有限，样本也集中在年轻用户。",
+      "tag": "认知与行为建模",
+      "ranking_score": 6.0487,
+      "title_zh": "大语言模型从两年社交媒体发帖中推断人格",
+      "summary_source": "https://onlinelibrary.wiley.com/doi/full/10.1111/jopy.70019",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "type": "journal-article",
+      "title": "Does AI help humans make better decisions? A statistical evaluation framework for experimental and observational studies",
+      "doi": "10.1073/pnas.2505106122",
+      "url": "https://doi.org/10.1073/pnas.2505106122",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "publisher": "National Academy of Sciences",
+      "published": "2025-09-17",
+      "authors": "Ben-Michael et al.",
+      "citations": 15,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1073%2Fpnas.2505106122",
+      "slot": 2,
+      "freshness": "延伸阅读 · 较早发表",
+      "reason": "使用人工智能研究人的认知、行为或脑机制，综合主题匹配、引用数与发表时间入选。",
+      "evidence": "检索时间：2026-12-16；来源：Crossref；引用数 15，距发表 455 天。评分依据公开题录、引用总数与发表时间。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。",
+      "summary": "研究用一地法院的随机试验检验风险评估建议，随机决定法官在案件中是否看到系统建议。提供建议并未显著改善研究所衡量的分类表现，另行比较中，单独使用风险评分或大语言模型的表现较弱。研究使用单一司法辖区的中期数据，结论限于这一决策场景。",
+      "tag": "研究人的人工智能工作",
+      "ranking_score": 9.5573,
+      "title_zh": "风险评估建议能否改善法官的保释决定？",
+      "summary_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478102/",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "type": "journal-article",
+      "title": "Atorvastatin, Cardiovascular Events, and Disability-free Survival in Older Adults",
+      "doi": "10.1056/nejmoa2607314",
+      "url": "https://doi.org/10.1056/nejmoa2607314",
+      "journal": "New England Journal of Medicine",
+      "publisher": "Massachusetts Medical Society",
+      "published": "2026-08-29",
+      "authors": "Zoungas et al.",
+      "citations": 35,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1056%2Fnejmoa2607314",
+      "publication_date_source": "https://www.nejm.org/doi/full/10.1056/nejmoa2607314",
+      "slot": 3,
+      "freshness": "近期研究",
+      "reason": "本次跨领域候选中热度评分最高的未读研究：公开记录 35 次引用，约 9.63 次 / 月。",
+      "evidence": "检索时间：2026-12-16；来源：Crossref；引用数 35，距发表 109 天。评分依据公开题录、引用总数与发表时间。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。发表日期已按经来源核实的首次在线日期校正。",
+      "summary": "随机双盲试验纳入 9,971 名至少 70 岁、无心血管病史、糖尿病或痴呆的社区老人。中位随访 5.9 年，阿托伐他汀组主要心血管事件风险较低（风险比 0.70），由死亡、痴呆或持续失能构成的终点差异不显著（风险比 0.94）。",
+      "tag": "跨学科 / 引用热度",
+      "ranking_score": 10.9483,
+      "title_zh": "阿托伐他汀减少老年人心血管事件，无失能生存期差异不显著",
+      "summary_source": "https://mediacenteratypon.nejmgroup-production.org/NEJMoa2607314.pdf",
+      "summary_method": "人工核对公开原文"
+    }
+  ],
+  "news": [
+    {
+      "company": "Qwen",
+      "kind": "产品发布",
+      "published": "2026-12-15",
+      "title": "Qwen Code · Release v0.30.3",
+      "summary": "千问在会话卡片中加入更新分支和撤销变更请求的操作，并在服务商因重复工具调用拒绝请求时，先压缩一次上下文再重试。该版本也用缓存和合并请求缓解忙碌后台服务的用量仪表板超时。",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.3",
+      "source_feed": "https://github.com/QwenLM/qwen-code/releases.atom",
+      "title_zh": "Qwen Code 0.30.3 增加拉取请求管理与会话恢复功能",
+      "summary_source": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.3",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "company": "OpenAI",
+      "kind": "观点 / 公司动态",
+      "published": "2026-12-15",
+      "title": "The judgement bubble",
+      "summary": "两位作者讨论，即便 AI 能提供高质量建议，人仍需理解建议、在现场及时反应并承担决定。文章用实时交流等情境说明沟通与执行成本如何限制委托范围，属于作者对未来经济的分析观点。",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "source_feed": "https://openai.com/news/rss.xml",
+      "title_zh": "OpenAI 平台刊文讨论人类判断的委托边界",
+      "summary_source": "https://openai.com/index/the-judgement-bubble",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "company": "Google DeepMind",
+      "kind": "产品发布",
+      "published": "2026-12-15",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "summary": "Lyria 4 可围绕用户提供的录音先制定带时间标记的歌曲结构，再编辑指定段落或替换单独乐器音轨。Google Flow Music、Gemini API 与 AI Studio 等开始提供相关功能，具体编辑和上传能力因产品与地区而异。",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "source_feed": "https://deepmind.google/blog/rss.xml",
+      "title_zh": "Google DeepMind 发布支持分段编辑的音乐模型 Lyria 4",
+      "summary_source": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "company": "OpenAI",
+      "kind": "研究 / 公司动态",
+      "published": "2026-12-15",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "summary": "OpenAI 按每名活跃用户的输出词元数比较企业客户。用量前 10% 的企业与居中企业的比值，从 5 月的 4.9 倍扩大到 11 月的 8.1 倍。报告也列举了代理在编程和跨软件工作中的使用案例。",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "source_feed": "https://openai.com/news/rss.xml",
+      "title_zh": "OpenAI 报告称企业 AI 使用量增长，企业间差距扩大",
+      "summary_source": "https://openai.com/index/enterprise-ai-in-2027",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "company": "Google DeepMind",
+      "kind": "产品发布",
+      "published": "2026-12-15",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "summary": "Gemini Decision 2 接收文本、图像、音频、视频或 PDF，直接为固定选项输出概率或评分。Google 称它改善了长上下文判断和多模态评估表现，并已在 Google AI Studio 提供，同时面向企业用户开放公开预览。",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "source_feed": "https://deepmind.google/blog/rss.xml",
+      "title_zh": "Google DeepMind 发布多模态判断模型 Gemini Decision 2",
+      "summary_source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "company": "NVIDIA",
+      "kind": "研究 / 公司动态",
+      "published": "2026-12-14",
+      "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+      "summary": "NVIDIA 介绍了企业如何用真实任务评估开放模型，把部署中的错误和人工纠正反馈给后续训练。文章列举 Glean 和 Shopify 的内部案例，并建议在模型迭代中持续追踪质量、延迟与执行成本。",
+      "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+      "source_feed": "https://blogs.nvidia.com/feed/",
+      "title_zh": "NVIDIA 分享企业评估与定制开放模型的案例",
+      "summary_source": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+      "summary_method": "人工核对公开原文"
+    }
+  ],
+  "notices": [
+    "本期有 1 个来源暂时不可用，内容来自其余可用来源。"
+  ],
+  "sources": [
+    {
+      "source": "Human decision models",
+      "ok": true,
+      "items": 124
+    },
+    {
+      "source": "AI cognitive strategies",
+      "ok": true,
+      "items": 64
+    },
+    {
+      "source": "AI human judgement",
+      "ok": true,
+      "items": 83
+    },
+    {
+      "source": "AI personality correlations",
+      "ok": true,
+      "items": 77
+    },
+    {
+      "source": "Human reasoning models",
+      "ok": true,
+      "items": 82
+    },
+    {
+      "source": "LLM human memory",
+      "ok": true,
+      "items": 99
+    },
+    {
+      "source": "LLM human concepts",
+      "ok": true,
+      "items": 112
+    },
+    {
+      "source": "Human visual representations",
+      "ok": true,
+      "items": 119
+    },
+    {
+      "source": "Human concept formation",
+      "ok": true,
+      "items": 104
+    },
+    {
+      "source": "Human sentence representations",
+      "ok": true,
+      "items": 101
+    },
+    {
+      "source": "LLM human modelling",
+      "ok": true,
+      "items": 75
+    },
+    {
+      "source": "LLM belief modelling",
+      "ok": true,
+      "items": 97
+    },
+    {
+      "source": "LLM social norms",
+      "ok": true,
+      "items": 71
+    },
+    {
+      "source": "LLM social experiments",
+      "ok": true,
+      "items": 71
+    },
+    {
+      "source": "AI human empathy",
+      "ok": true,
+      "items": 74
+    },
+    {
+      "source": "AI human behaviour",
+      "ok": true,
+      "items": 75
+    },
+    {
+      "source": "Human interaction",
+      "ok": true,
+      "items": 68
+    },
+    {
+      "source": "AI human cognition impact",
+      "ok": true,
+      "items": 81
+    },
+    {
+      "source": "LLM brain alignment",
+      "ok": true,
+      "items": 91
+    },
+    {
+      "source": "AI human decisions",
+      "ok": true,
+      "items": 119
+    },
+    {
+      "source": "LLM cognition",
+      "ok": true,
+      "items": 83
+    },
+    {
+      "source": "AI personality prediction",
+      "ok": true,
+      "items": 119
+    },
+    {
+      "source": "LLM personality inference",
+      "ok": true,
+      "items": 55
+    },
+    {
+      "source": "LLM social reaction prediction",
+      "ok": true,
+      "items": 75
+    },
+    {
+      "source": "Neural models of cognition",
+      "ok": true,
+      "items": 138
+    },
+    {
+      "source": "Cross-discipline annual citations",
+      "ok": true,
+      "items": 77
+    },
+    {
+      "source": "Cross-discipline recent citations",
+      "ok": true,
+      "items": 11
+    },
+    {
+      "source": "News OpenAI",
+      "ok": true,
+      "items": 39
+    },
+    {
+      "source": "News Google DeepMind",
+      "ok": true,
+      "items": 8
+    },
+    {
+      "source": "News NVIDIA",
+      "ok": true,
+      "items": 18
+    },
+    {
+      "source": "News Microsoft Research",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "source": "News Qwen",
+      "ok": true,
+      "items": 3
+    },
+    {
+      "source": "Page https://www.anthropic.com/news",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "source": "Page https://deepseek.com/en/news/",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "source": "Human representational alignment",
+      "ok": true,
+      "items": 73
+    },
+    {
+      "source": "Page https://api-docs.deepseek.com/news/",
+      "ok": false,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "Indexed LLM human research",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "source": "Indexed AI human research",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "source": "Verified full-text methods",
+      "ok": true,
+      "items": 2
+    }
+  ],
+  "candidate_count": 1998
+}
