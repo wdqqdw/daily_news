@@ -963,5 +963,28 @@
     "source": "https://mediacenteratypon.nejmgroup-production.org/NEJMoa2604169.pdf",
     "checked_on": "2026-12-14",
     "notes": "TRIUMPH-1 was a double-blind randomized phase 3 trial enrolling 2339 adults with obesity without diabetes. At week 80, mean body weight fell 17.6 to 25.0 percent across retatrutide groups and 3.9 percent on placebo. Knee pain and sleep apnea measures improved in their respective subgroups; gastrointestinal adverse effects were most common. The original article first appeared on September 29, 2026."
+  },
+  "10.1111/jopy.70019": {
+    "doi": "10.1111/jopy.70019",
+    "title": "Inferring Personality From Social Media Activity Using Large Language Models: Cross‐Model Agreement, Temporal Stability, and Convergent Validity With Self‐Reports",
+    "source": "https://onlinelibrary.wiley.com/doi/full/10.1111/jopy.70019",
+    "checked_on": "2026-12-16",
+    "discover": true,
+    "notes": "Two large language models predicted Big Five personality from two years of Facebook posts by 1214 Italian human participants. Authors compared predictions with self-reported trait scores. Aggregating model predictions over time improved stability, while correlations against self-reports ranged from 0.18 to 0.31. The convenience sample and single brief self-report measure limit generalization."
+  },
+  "10.1073/pnas.2505106122": {
+    "doi": "10.1073/pnas.2505106122",
+    "title": "Does AI help humans make better decisions? A statistical evaluation framework for experimental and observational studies",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478102/",
+    "checked_on": "2026-12-16",
+    "discover": true,
+    "notes": "A randomized controlled trial analyzed decision data from human judges in actual bail hearings. In randomly selected cases the judge received algorithmic recommendations from a pretrial risk assessment. Recommendations did not improve classification accuracy. An offline comparison assessed a large language model and risk scores against observed human decisions and found worse classification performance. The analysis uses interim data from one jurisdiction."
+  },
+  "10.1056/nejmoa2607314": {
+    "doi": "10.1056/nejmoa2607314",
+    "title": "Atorvastatin, Cardiovascular Events, and Disability-free Survival in Older Adults",
+    "source": "https://mediacenteratypon.nejmgroup-production.org/NEJMoa2607314.pdf",
+    "checked_on": "2026-12-16",
+    "notes": "A randomized double-blind trial assigned 9971 community-dwelling adults aged at least 70 without a history of cardiovascular disease, diabetes or dementia to atorvastatin or placebo. At median 5.9 years, major cardiovascular events were less frequent (hazard ratio 0.70). The disability-free survival endpoint did not significantly differ (hazard ratio 0.94)."
   }
 }

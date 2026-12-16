@@ -1,9 +1,9 @@
 {
   "feeds": [
-    {"company":"OpenAI","url":"https://openai.com/news/rss.xml"},
-    {"company":"Google DeepMind","url":"https://deepmind.google/blog/rss.xml"},
+    {"company":"OpenAI","url":"https://openai.com/news/rss.xml","exclude_urls":["https://openai.com/index/dynamic-weird-machine-programming/"]},
+    {"company":"Google DeepMind","url":"https://deepmind.google/blog/rss.xml","exclude_urls":["https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/"]},
     {"company":"NVIDIA","url":"https://blogs.nvidia.com/feed/"},
-    {"company":"Microsoft Research","url":"https://www.microsoft.com/en-us/research/feed/"},
+    {"company":"Microsoft Research","url":"https://www.microsoft.com/en-us/research/feed/","exclude_urls":["https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/"]},
     {"company":"Qwen","url":"https://github.com/QwenLM/qwen-code/releases.atom"}
   ],
   "pages": [

@@ -2899,5 +2899,56 @@
     "summary": "投资机构 Millennium 签订多年协议，将扩大员工对 ChatGPT、Codex 和 OpenAI 技术支持的使用。双方此前已在研究与分析工作中使用相关模型，OpenAI 的应用工程团队将继续与 Millennium 识别适合部署的业务场景。",
     "summary_source": "https://openai.com/index/millennium-expands-openai-access",
     "kind": "公司动态"
+  },
+  "doi:10.1111/jopy.70019": {
+    "title_zh": "大语言模型从两年社交媒体发帖中推断人格",
+    "summary": "研究用 Gemini 1.5 Pro 和 GPT-4o 分析 1,214 名意大利参与者两年的 Facebook 帖文，并与大五人格自评比较。汇总不同模型和时间段的结果后，与自评的相关系数为 0.18 至 0.31。预测的稳定性有改善，但与自评一致度有限，样本也集中在年轻用户。",
+    "summary_source": "https://onlinelibrary.wiley.com/doi/full/10.1111/jopy.70019"
+  },
+  "doi:10.1073/pnas.2505106122": {
+    "title_zh": "风险评估建议能否改善法官的保释决定？",
+    "summary": "研究用一地法院的随机试验检验风险评估建议，随机决定法官在案件中是否看到系统建议。提供建议并未显著改善研究所衡量的分类表现，另行比较中，单独使用风险评分或大语言模型的表现较弱。研究使用单一司法辖区的中期数据，结论限于这一决策场景。",
+    "summary_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12478102/"
+  },
+  "doi:10.1056/nejmoa2607314": {
+    "title_zh": "阿托伐他汀减少老年人心血管事件，无失能生存期差异不显著",
+    "summary": "随机双盲试验纳入 9,971 名至少 70 岁、无心血管病史、糖尿病或痴呆的社区老人。中位随访 5.9 年，阿托伐他汀组主要心血管事件风险较低（风险比 0.70），由死亡、痴呆或持续失能构成的终点差异不显著（风险比 0.94）。",
+    "summary_source": "https://mediacenteratypon.nejmgroup-production.org/NEJMoa2607314.pdf"
+  },
+  "url:https://github.com/QwenLM/qwen-code/releases/tag/v0.30.3": {
+    "title_zh": "Qwen Code 0.30.3 增加拉取请求管理与会话恢复功能",
+    "summary": "千问在会话卡片中加入更新分支和撤销变更请求的操作，并在服务商因重复工具调用拒绝请求时，先压缩一次上下文再重试。该版本也用缓存和合并请求缓解忙碌后台服务的用量仪表板超时。",
+    "summary_source": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.3",
+    "kind": "产品发布"
+  },
+  "url:https://openai.com/index/the-judgement-bubble": {
+    "title_zh": "OpenAI 平台刊文讨论人类判断的委托边界",
+    "summary": "两位作者讨论，即便 AI 能提供高质量建议，人仍需理解建议、在现场及时反应并承担决定。文章用实时交流等情境说明沟通与执行成本如何限制委托范围，属于作者对未来经济的分析观点。",
+    "summary_source": "https://openai.com/index/the-judgement-bubble",
+    "kind": "观点 / 公司动态"
+  },
+  "url:https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production": {
+    "title_zh": "Google DeepMind 发布支持分段编辑的音乐模型 Lyria 4",
+    "summary": "Lyria 4 可围绕用户提供的录音先制定带时间标记的歌曲结构，再编辑指定段落或替换单独乐器音轨。Google Flow Music、Gemini API 与 AI Studio 等开始提供相关功能，具体编辑和上传能力因产品与地区而异。",
+    "summary_source": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+    "kind": "产品发布"
+  },
+  "url:https://openai.com/index/enterprise-ai-in-2027": {
+    "title_zh": "OpenAI 报告称企业 AI 使用量增长，企业间差距扩大",
+    "summary": "OpenAI 按每名活跃用户的输出词元数比较企业客户。用量前 10% 的企业与居中企业的比值，从 5 月的 4.9 倍扩大到 11 月的 8.1 倍。报告也列举了代理在编程和跨软件工作中的使用案例。",
+    "summary_source": "https://openai.com/index/enterprise-ai-in-2027",
+    "kind": "研究 / 公司动态"
+  },
+  "url:https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model": {
+    "title_zh": "Google DeepMind 发布多模态判断模型 Gemini Decision 2",
+    "summary": "Gemini Decision 2 接收文本、图像、音频、视频或 PDF，直接为固定选项输出概率或评分。Google 称它改善了长上下文判断和多模态评估表现，并已在 Google AI Studio 提供，同时面向企业用户开放公开预览。",
+    "summary_source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+    "kind": "产品发布"
+  },
+  "url:https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better": {
+    "title_zh": "NVIDIA 分享企业评估与定制开放模型的案例",
+    "summary": "NVIDIA 介绍了企业如何用真实任务评估开放模型，把部署中的错误和人工纠正反馈给后续训练。文章列举 Glean 和 Shopify 的内部案例，并建议在模型迭代中持续追踪质量、延迟与执行成本。",
+    "summary_source": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+    "kind": "研究 / 公司动态"
   }
 }

@@ -29,6 +29,22 @@ def paper(doi,title=None,**extra):
     p.update(extra);return p
 
 class SelectionTests(unittest.TestCase):
+    def test_decision_evaluation_framework_requires_an_observed_trial(self):
+        candidate = paper(
+            '10.1/decision-trial',
+            'Does AI help humans make better decisions? A statistical evaluation framework for experimental and observational studies',
+            citations=5,
+            abstract='A randomized controlled trial tracked observed decisions by human participants. '
+                     'Algorithmic recommendations did not improve classification accuracy.',
+        )
+        self.assertTrue(relevant(candidate, 2))
+        self.assertFalse(relevant(dict(candidate, citations=4), 2))
+        self.assertFalse(relevant(dict(candidate, publication_types=['Technical Report']), 2))
+        for evidence in ('randomized controlled trial', 'human participants',
+                         'Algorithmic recommendations', 'classification accuracy'):
+            abstract = candidate['abstract'].replace(evidence, 'model outputs')
+            self.assertFalse(relevant(dict(candidate, abstract=abstract), 2))
+
     def test_human_ai_verification_keeps_observation_and_influence_gates(self):
         p=paper('10.1/verification','Bias in the Loop: How Humans Evaluate AI-Generated Suggestions',citations=5,
                 abstract='A randomized experiment with human participants measures cognitive bias, error correction and accuracy when evaluating AI-generated suggestions.')
@@ -1591,6 +1607,15 @@ class NetworkTests(unittest.TestCase):
             self.assertEqual([c.args[0] for c in sleep.call_args_list],[10,20,40])
 
 class ParsingTests(unittest.TestCase):
+    def test_rss_excludes_only_the_configured_article(self):
+        rss = '''<rss><channel>
+            <item><title>Omitted report</title><link>https://example.com/report/?utm_source=rss</link><pubDate>2026-09-15</pubDate></item>
+            <item><title>New model</title><link>https://example.com/next/</link><pubDate>2026-09-15</pubDate></item>
+        </channel></rss>'''
+        config = {'company': 'Example', 'url': 'https://example.com/rss',
+                  'exclude_urls': ['https://www.example.com/report']}
+        self.assertEqual([item['title'] for item in parse_feed(rss, config, TODAY)], ['New model'])
+
     def test_nvidia_game_catalogue_does_not_displace_ai_news(self):
         articles=[('Fall Into 25 New Games on GeForce NOW This October','geforce-now-thursday-october-2026-games-list'),
                   ('Cloud Deployment Incoming: Call of Duty Arrives on GeForce NOW','geforce-now-thursday-call-of-duty'),

@@ -25,7 +25,7 @@ import xml.etree.ElementTree as ET
 from zoneinfo import ZoneInfo
 
 from build import ROOT, DATA, build, validate
-from history import item_keys, load_history, history_keys, assert_unseen, canonical_doi
+from history import item_keys, load_history, history_keys, assert_unseen, canonical_doi, canonical_url
 from summarize import enrich, source_text, apply_editorial_corrections, verified_paper_notes
 
 TZ = ZoneInfo('Asia/Shanghai')
@@ -732,6 +732,15 @@ def relevant(p, slot):
                               and re.search(r'\berror correction\b',text,re.I)
                               and re.search(r'\baccuracy\b',text,re.I))
         if human_verification and AI.search(text):return p.get('citations',0)>=5
+        # Evaluation methods qualify when tested in a trial of observed decisions.
+        decision_trial = (
+            re.search(r'\bAI help(?:s)? humans make better decisions\b', title, re.I)
+            and observed_comparison
+            and re.search(r'\brandomi[sz]ed controlled trial\b', text, re.I)
+            and re.search(r'\b(?:algorithmic|AI.generated) recommendations?\b', text, re.I)
+            and re.search(r'\b(?:misclassification|classification (?:performance|accuracy))\b', text, re.I)
+        )
+        if decision_trial:return p.get('citations',0)>=5
         # Rewriting studies can test human trait inference from language even
         # when the title says linguistic diversity rather than human cognition.
         # Require observed people and paired author-attribute predictions.
@@ -957,6 +966,7 @@ def parse_feed(content, config, today):
     root = ET.fromstring(content)
     items = root.findall('.//item') or root.findall('{http://www.w3.org/2005/Atom}entry')
     result = []
+    excluded = {canonical_url(url) for url in config.get('exclude_urls', ())}
     def local(tag): return tag.rsplit('}',1)[-1]
     for item in items:
         fields = {local(x.tag):x for x in item}
@@ -969,6 +979,8 @@ def parse_feed(content, config, today):
             for x in item:
                 if local(x.tag)=='link' and x.get('rel','alternate')=='alternate':
                     url=x.get('href','');break
+        if not url.startswith('https://') or canonical_url(url) in excluded:
+            continue
         published = parse_date(txt('pubDate','published','date','updated'))
         title = clean(txt('title'))
         # Weekly game catalogues are not AI research or company AI progress.
@@ -978,7 +990,7 @@ def parse_feed(content, config, today):
             if not re.fullmatch(r'(?:Release\s+)?v\d+\.\d+\.\d+',title):continue
             title = 'Qwen Code · '+title
         source_text = clean(txt('encoded','content','description','summary'))
-        if not published or not title or not url.startswith('https://'): continue
+        if not published or not title: continue
         if not 0 <= (today-published).days <= 21: continue
         result.append({'company':config['company'],'kind':news_kind(title), 'published':str(published), 'title':title,'summary':'','_source_text':source_text,'url':url, 'source_feed':config['url']})
     return result

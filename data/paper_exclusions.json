@@ -12,6 +12,11 @@
     "reason": "原文研究对象为 ChatGPT 与 DeepSeek，比较其对四道物理题的回答与研究者编写的参考答案；没有检验 LLM 对人类信念或行为的建模，也没有独立人类被试研究。",
     "source": "https://doi.org/10.46627/sipose.v5i3.676"
   },
+  "10.1145/3731567": {
+    "slots": [3],
+    "reason": "作者维护的项目出版列表将同一 DOI 的期刊论文列为 2025 年发表，Crossref 的 DOI 注册记录也始于 2025 年 4 月。近期题录日期存在冲突，暂不作为一年内热点。",
+    "source": "https://xai-liacs.github.io/LLaMEA/publications.html"
+  },
   "10.1021/acselectrochem.5c00334": {
     "slots": [
       1,
