@@ -492,6 +492,16 @@ def relevant(p, slot):
         human_social_decisions = (re.search(r'\bhuman social decisions\b',title,re.I)
                                   and observed_comparison and MODELLING.search(text))
         if human_social_decisions and LLM.search(text):return True
+        # Moral decision biases are human-behaviour modelling when the model
+        # is explicitly compared with people's measured dilemma responses.
+        moral_decision_bias = (re.search(r'\bmoral decision.making\b',title,re.I)
+                              and re.search(r'\bcognitive biases?\b',title,re.I)
+                              and observed_comparison
+                              and re.search(r'\bhuman participants\b',conversation_source,re.I)
+                              and re.search(r'\bmoral dilemmas?\b',conversation_source,re.I)
+                              and re.search(r'\bcompar\w*\b',conversation_source,re.I)
+                              and re.search(r'\b(?:omission bias|framing)\b',conversation_source,re.I))
+        if moral_decision_bias and LLM.search(title):return True
 
         # Stated reasons can model human choice when checked against observed decisions.
         verbal_decisions = (re.search(r'\bdecision reasons? in verbal reports?\b',title,re.I)
@@ -578,6 +588,16 @@ def relevant(p, slot):
         return bool((COGNITION.search(title) or LANGUAGE_COGNITION.search(title) or human_reactions or human_conversation or human_communication or human_concepts or human_affect or human_imitation or human_language_prediction or empathic_judgement or human_moral_estimation or human_lexical) and (HUMAN_SUBJECT_TITLE.search(title) or empathic_judgement or human_moral_estimation) and (PERSON_TARGET.search(text) or LANGUAGE_COGNITION.search(title) or human_reactions or human_conversation or human_communication or human_concepts or human_affect or human_imitation or human_language_prediction or empathic_judgement or human_moral_estimation or human_lexical) and (MODELLING.search(text) or empathic_judgement or human_moral_estimation or human_lexical) and LLM.search(text))
     if slot == 2:
         text = title + ' ' + p.get('abstract','')[:1400]
+        # A randomized warning intervention can measure human advice-taking
+        # even when the title does not identify the participants as people.
+        advice_warning_trial = (re.search(r'\bwarnings?\b',title,re.I)
+                                and re.search(r'\brandomi[sz]ed controlled trial\b',title,re.I)
+                                and observed_comparison
+                                and re.search(r'\bmedical students\b',conversation_source,re.I)
+                                and re.search(r'\b(?:randomi[sz]ed|randomly assigned)\b',conversation_source,re.I)
+                                and re.search(r'\badvice.taking\b',conversation_source,re.I)
+                                and re.search(r'\bdiagnostic (?:choices?|decisions?|behaviou?r)\b',conversation_source,re.I))
+        if advice_warning_trial and LLM.search(title):return p.get('citations',0)>=5
         # Joint demographic stereotypes qualify through observed human choices,
         # learned image analysis and an empirical census benchmark.
         demographic_distortion = (re.search(r'\bage and gender distortion\b',title,re.I)

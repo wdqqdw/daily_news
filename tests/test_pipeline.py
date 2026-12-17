@@ -29,6 +29,42 @@ def paper(doi,title=None,**extra):
     p.update(extra);return p
 
 class SelectionTests(unittest.TestCase):
+    def test_moral_decision_bias_requires_measured_human_comparison(self):
+        candidate = paper(
+            '10.1/moral-bias',
+            'Large language models show cognitive biases in moral decision-making',
+            abstract='We compared human participants with model responses to moral dilemmas. '
+                     'The experiments measured differences in omission bias and framing.',
+        )
+        self.assertTrue(relevant(candidate,1))
+        self.assertFalse(relevant(dict(candidate,publication_types=['Technical Report']),1))
+        for abstract in (
+            'LLMs simulate human participants to measure omission bias in moral dilemmas.',
+            'We compared models on moral dilemmas and measured omission bias.',
+            'We compared human participants on moral dilemmas without measuring decision biases.',
+        ):
+            self.assertFalse(relevant(dict(candidate,abstract=abstract),1))
+
+    def test_advice_warning_trial_requires_human_choices_and_influence(self):
+        candidate = paper(
+            '10.1/warning-trial',
+            'ChatGPT warnings fail: A randomized controlled trial',
+            abstract='Human participants were medical students randomly assigned to warning conditions. '
+                     'The trial measured advice-taking through changes in diagnostic choices.',
+            citations=11,
+        )
+        self.assertTrue(relevant(candidate,2))
+        self.assertFalse(relevant(candidate,1))
+        self.assertFalse(relevant(dict(candidate,citations=4),2))
+        self.assertFalse(relevant(dict(candidate,publication_types=['Review']),2))
+        for abstract in (
+            'Simulated human participants from language models were medical students randomly assigned to warning conditions. '
+            'The trial measured advice-taking and diagnostic choices.',
+            'Human participants who were medical students rated warning text without randomization or making diagnostic choices.',
+            'Human participants who were medical students randomly assigned cases to evaluate model diagnostic accuracy.',
+        ):
+            self.assertFalse(relevant(dict(candidate,abstract=abstract),2))
+
     def test_decision_evaluation_framework_requires_an_observed_trial(self):
         candidate = paper(
             '10.1/decision-trial',

@@ -986,5 +986,29 @@
     "source": "https://mediacenteratypon.nejmgroup-production.org/NEJMoa2607314.pdf",
     "checked_on": "2026-12-16",
     "notes": "A randomized double-blind trial assigned 9971 community-dwelling adults aged at least 70 without a history of cardiovascular disease, diabetes or dementia to atorvastatin or placebo. At median 5.9 years, major cardiovascular events were less frequent (hazard ratio 0.70). The disability-free survival endpoint did not significantly differ (hazard ratio 0.94)."
+  },
+  "10.1073/pnas.2412015122": {
+    "doi": "10.1073/pnas.2412015122",
+    "title": "Large language models show amplified cognitive biases in moral decision-making",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12207438/",
+    "checked_on": "2026-12-17",
+    "discover": true,
+    "notes": "The researchers compared responses produced by large language models with judgments elicited from human participants in several experiments on moral dilemmas and collective action. The first study tested a representative US sample of 285 people on 22 scenarios; more model choices favored collective benefit, and models displayed greater omission bias. A second preregistered experiment with 474 people reproduced the omission pattern and found that most models were more susceptible than humans to changing the yes-or-no framing of the same decision. The work characterizes differences between human and model judgments, rather than effects on subsequent human actions. Published as an original research article on 20 June 2025."
+  },
+  "10.1111/medu.70056": {
+    "doi": "10.1111/medu.70056",
+    "title": "‘ChatGPT can make mistakes’ warnings fail: A randomized controlled trial",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/40998694/",
+    "checked_on": "2026-12-17",
+    "discover": true,
+    "notes": "This randomized controlled experiment recruited 186 human participants who were fourth-year medical students. Participants evaluated three ambiguous diagnostic vignettes, made initial diagnostic choices, and then received disagreeing feedback attributed to ChatGPT. The medical students were randomly assigned to receive the feedback with or without a prominently displayed fallibility warning. Advice-taking was assessed through diagnostic choices after feedback. Changes in diagnosis occurred in 15.3 percent of the control arm and 15.9 percent of the warning arm, with no statistically significant difference. The students also placed relatively low weight on advice overall. Published online 25 September 2025."
+  },
+  "10.1056/nejmoa2608510": {
+    "doi": "10.1056/nejmoa2608510",
+    "title": "Eplontersen for Transthyretin Amyloid Cardiomyopathy",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42663301/",
+    "checked_on": "2026-12-17",
+    "discover": true,
+    "notes": "An international, randomized and double-blind phase 3 study evaluated eplontersen added to existing care in people with transthyretin amyloid cardiomyopathy. A total of 1432 randomized patients received at least one intervention dose: 715 assigned eplontersen and 717 placebo. Over 140 weeks the prespecified combined outcome of cardiovascular deaths and repeat cardiovascular events showed a rate ratio of 0.89 with a 95 percent confidence interval from 0.73 to 1.09 and P of 0.28. The study therefore did not establish a significant reduction of its primary outcome. First published online 28 August 2026."
   }
 }

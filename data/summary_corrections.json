@@ -2950,5 +2950,56 @@
     "summary": "NVIDIA 介绍了企业如何用真实任务评估开放模型，把部署中的错误和人工纠正反馈给后续训练。文章列举 Glean 和 Shopify 的内部案例，并建议在模型迭代中持续追踪质量、延迟与执行成本。",
     "summary_source": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
     "kind": "研究 / 公司动态"
+  },
+  "doi:10.1073/pnas.2412015122": {
+    "title_zh": "大语言模型在道德决策中表现出放大的认知偏差",
+    "summary": "研究将大语言模型与真实被试的道德判断进行比较。首项实验招募285人，考察22种两难情境，模型在集体行动任务中更倾向利他，在道德困境中更偏好不采取行动。另一项474人的预注册实验重复了这一偏差，并发现多数模型对是非问题的措辞方向更敏感。",
+    "summary_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12207438/"
+  },
+  "doi:10.1111/medu.70056": {
+    "title_zh": "“ChatGPT 可能出错”的提示能否改变医学生采纳建议的行为",
+    "summary": "这项随机对照试验招募186名四年级医学生，他们判断三个有歧义的病例，再收到与初次选择相反的 ChatGPT 诊断建议。无警示和有警示两组更改诊断的比例分别为15.3%和15.9%，差异无统计学意义。整体建议采纳权重较低，说明在该实验情境中，加入通用警示未明显改变决策行为。",
+    "summary_source": "https://pubmed.ncbi.nlm.nih.gov/40998694/"
+  },
+  "doi:10.1056/nejmoa2608510": {
+    "title_zh": "Eplontersen 治疗转甲状腺素蛋白淀粉样变性心肌病的三期试验",
+    "summary": "研究在1432名接受至少一次研究干预的患者中开展随机双盲三期试验，比较标准治疗基础上加用 Eplontersen 或安慰剂的结果。至第140周，心血管死亡及反复心血管事件的复合终点事件率比为0.89（95%置信区间0.73至1.09），未达到统计学显著差异。",
+    "summary_source": "https://pubmed.ncbi.nlm.nih.gov/42663301/"
+  },
+  "url:https://github.com/QwenLM/qwen-code/releases/tag/v0.30.5": {
+    "title_zh": "Qwen Code 0.30.5 加入应用内拉取请求审查及计划模式",
+    "summary": "千问在网页终端加入拉取请求详情视图，支持查看变更文件与持续集成状态，并提供合并和草稿功能。任务范围不清楚时，代码助手可主动进入只读计划模式，待方案获批后恢复此前的权限设置。",
+    "summary_source": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.5",
+    "kind": "产品发布"
+  },
+  "url:https://openai.com/business/customer-stories/deutsche-telekom-iaw": {
+    "title_zh": "德国电信使用 OpenAI 模型推出电话实时翻译服务",
+    "summary": "德国电信将语音翻译接入移动通话网络，通过 OpenAI API 和 Codex 辅助开发 Magenta AI Assistant。该服务于12月上线，设计目标是在普通电话中实时翻译双方的讲话，无需额外安装应用或使用特定手机。",
+    "summary_source": "https://openai.com/business/customer-stories/deutsche-telekom-iaw/",
+    "kind": "合作 / 应用案例"
+  },
+  "url:https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1": {
+    "title_zh": "Google 发布 Gemini Live Duplex 1 与 Gemini Live 1 语音模型",
+    "summary": "Gemini Live Duplex 1 支持同时处理持续输入的声音、实时视频和自身语音输出，能够在对话中响应插话及画面变化。Gemini Live 1 面向规模化语音代理，改善多语言任务完成表现。两款模型均已在 Google AI Studio 和实时交互 API 提供。",
+    "summary_source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+    "kind": "产品发布"
+  },
+  "url:https://openai.com/business/customer-stories/brex-daybreak-security-reviews": {
+    "title_zh": "Brex 测试 OpenAI Daybreak 辅助安全审查",
+    "summary": "OpenAI 分享了金融科技公司 Brex 在应用安全领域测试 Daybreak 的案例。该团队希望让工程师更快判断告警的重要性，减少处理误报的时间，并把精力留给复杂调查。工程师仍负责作出修复决定并验证结果。",
+    "summary_source": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews/",
+    "kind": "合作 / 应用案例"
+  },
+  "url:https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium": {
+    "title_zh": "Google DeepMind 发布面向网络防御的 Gemini Titanium",
+    "summary": "Google 介绍了面向软件安全审查及事件调查的专用模型 Gemini Titanium，并报告其在内部安全测试中的表现提升。目前模型仅向符合额外资格审核和安全控制要求的受信任合作伙伴开放。",
+    "summary_source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "kind": "产品发布"
+  },
+  "url:https://github.com/QwenLM/qwen-code/releases/tag/v0.30.2": {
+    "title_zh": "Qwen Code 0.30.2 改善任务验证反馈与无障碍阅读",
+    "summary": "该版本保留目标验证器驳回任务结果的反馈，直到相应后续请求真正送达模型；同时增加高对比度、明显焦点边框的无障碍预设，以及利用设备端文字转语音功能朗读助手消息的设置。",
+    "summary_source": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.2",
+    "kind": "产品发布"
   }
 }

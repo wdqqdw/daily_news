@@ -335,5 +335,19 @@
     ],
     "reason": "PubMed 明确标注 Clinical Trial Protocol；正文报告 ZEUS 试验设计和基线特征，疗效与安全性检验仍属未来目标，不作为已完成结果的原创研究推送。",
     "source": "https://pubmed.ncbi.nlm.nih.gov/41369941/"
+  },
+  "10.1001/jama.2026.16613": {
+    "slots": [
+      1,
+      2,
+      3
+    ],
+    "reason": "JAMA 将该文明确标记为 Editorial，内容更新作者使用人工智能的出版政策，未报告原创实证研究。",
+    "source": "https://jamanetwork.com/journals/jama/fullarticle/2852772"
+  },
+  "10.36838/ijhsr811.75": {
+    "slots": [1, 2],
+    "reason": "原文摘要描述给语言模型提供人格及网页布局进行模拟操作，比较的是模型在不同设定下的行为，缺少可核实的真实被试对照。",
+    "source": "https://doi.org/10.36838/IJHSR811.75"
   }
 }
