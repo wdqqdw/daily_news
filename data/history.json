@@ -3307,6 +3307,18 @@
         "url:https://doi.org/10.1056/nejmoa2608510"
       ],
       "doi": "10.1056/nejmoa2608510"
+    },
+    {
+      "first_pushed": "2026-12-17",
+      "title": "‘ChatGPT can make mistakes’ warnings fail: A randomized controlled trial",
+      "url": "https://doi.org/10.1111/medu.70056",
+      "keys": [
+        "doi:10.1111/medu.70056",
+        "title:chatgptcanmakemistakeswarningsfailarandomizedcontrolledtrial",
+        "title:chatgpt可能出错的提示能否改变医学生采纳建议的行为",
+        "url:https://doi.org/10.1111/medu.70056"
+      ],
+      "doi": "10.1111/medu.70056"
     }
   ],
   "news": [

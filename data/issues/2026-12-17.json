@@ -28,27 +28,26 @@
     },
     {
       "type": "journal-article",
-      "title": "When technology meets personality: toward human-centered AI design",
-      "doi": "10.1007/s00146-025-02720-0",
-      "url": "https://doi.org/10.1007/s00146-025-02720-0",
-      "journal": "AI & SOCIETY",
-      "publisher": "Springer Science and Business Media LLC",
-      "published": "2025-11-14",
-      "authors": "Amichai-Hamburger et al.",
-      "citations": 5,
+      "title": "‘ChatGPT can make mistakes’ warnings fail: A randomized controlled trial",
+      "doi": "10.1111/medu.70056",
+      "url": "https://doi.org/10.1111/medu.70056",
+      "journal": "Medical Education",
+      "publisher": "Wiley",
+      "published": "2025-09-25",
+      "authors": "Kıyak et al.",
+      "citations": 11,
       "metadata_source": "Crossref",
-      "metadata_url": "https://api.crossref.org/works/10.1007%2Fs00146-025-02720-0",
+      "metadata_url": "https://api.crossref.org/works/10.1111%2Fmedu.70056",
       "slot": 2,
       "freshness": "延伸阅读 · 较早发表",
       "reason": "使用人工智能研究人的认知、行为或脑机制，综合主题匹配、引用数与发表时间入选。",
-      "evidence": "检索时间：2026-12-17；来源：Crossref；引用数 5，距发表 398 天。评分依据公开题录、引用总数与发表时间。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。",
-      "summary": "本文探讨了五大人格理论和特质（大五人格、依附理论、寻求刺激、封闭需要和认知需求）对技术态度、采用和使用的影响。研究指出，将技术与不同的人格特质相匹配可以显著提升用户体验和促进福祉，强调了设计技术以适应多样受众的必要性。",
+      "evidence": "检索时间：2026-12-17；来源：Crossref；引用数 11，距发表 448 天。评分依据公开题录、引用总数与发表时间。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。",
+      "summary": "这项随机对照试验招募186名四年级医学生，他们判断三个有歧义的病例，再收到与初次选择相反的 ChatGPT 诊断建议。无警示和有警示两组更改诊断的比例分别为15.3%和15.9%，差异无统计学意义。整体建议采纳权重较低，说明在该实验情境中，加入通用警示未明显改变决策行为。",
       "tag": "研究人的人工智能工作",
-      "ranking_score": 7.704,
-      "title_zh": "当技术遇见个性：迈向以人为本的AI设计",
-      "summary_method": "AI 根据公开摘要整理",
-      "summary_source": "https://api.crossref.org/works/10.1007%2Fs00146-025-02720-0",
-      "summary_model": "Qwen/Qwen2.5-7B-Instruct-GGUF"
+      "ranking_score": 7.7037,
+      "title_zh": "“ChatGPT 可能出错”的提示能否改变医学生采纳建议的行为",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/40998694/",
+      "summary_method": "人工核对公开原文"
     },
     {
       "type": "journal-article",
@@ -151,7 +150,8 @@
     }
   ],
   "notices": [
-    "本期有 3 个来源暂时不可用，内容来自其余可用来源。"
+    "本期有 3 个来源暂时不可用，内容来自其余可用来源。",
+    "本期第二篇已校正：此前误收录综述；修订说明与原条目保留于当天归档。"
   ],
   "sources": [
     {
@@ -350,5 +350,37 @@
       "items": 3
     }
   ],
-  "candidate_count": 2002
+  "candidate_count": 2002,
+  "previous_items": {
+    "papers": [
+      {
+        "type": "journal-article",
+        "title": "When technology meets personality: toward human-centered AI design",
+        "doi": "10.1007/s00146-025-02720-0",
+        "url": "https://doi.org/10.1007/s00146-025-02720-0",
+        "journal": "AI & SOCIETY",
+        "publisher": "Springer Science and Business Media LLC",
+        "published": "2025-11-14",
+        "authors": "Amichai-Hamburger et al.",
+        "citations": 5,
+        "metadata_source": "Crossref",
+        "metadata_url": "https://api.crossref.org/works/10.1007%2Fs00146-025-02720-0",
+        "slot": 2,
+        "freshness": "延伸阅读 · 较早发表",
+        "reason": "使用人工智能研究人的认知、行为或脑机制，综合主题匹配、引用数与发表时间入选。",
+        "evidence": "检索时间：2026-12-17；来源：Crossref；引用数 5，距发表 398 天。评分依据公开题录、引用总数与发表时间。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。",
+        "summary": "本文探讨了五大人格理论和特质（大五人格、依附理论、寻求刺激、封闭需要和认知需求）对技术态度、采用和使用的影响。研究指出，将技术与不同的人格特质相匹配可以显著提升用户体验和促进福祉，强调了设计技术以适应多样受众的必要性。",
+        "tag": "研究人的人工智能工作",
+        "ranking_score": 7.704,
+        "title_zh": "当技术遇见个性：迈向以人为本的AI设计",
+        "summary_method": "AI 根据公开摘要整理",
+        "summary_source": "https://api.crossref.org/works/10.1007%2Fs00146-025-02720-0",
+        "summary_model": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+        "previous_category": "原分类 · 研究人的人工智能工作（综述误入，已撤回）"
+      }
+    ],
+    "news": []
+  },
+  "revision_note": "12月17日复核出版方原文发现，原第二篇明确标记为综述，现更换为有真实被试数据及引用记录的医学生随机对照研究。原条目保留修订记录、阅读标记及永久去重记录。",
+  "corrected_at": "2026-12-17T09:50:17+08:00"
 }
