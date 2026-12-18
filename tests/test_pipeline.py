@@ -29,6 +29,35 @@ def paper(doi,title=None,**extra):
     p.update(extra);return p
 
 class SelectionTests(unittest.TestCase):
+    def test_perspective_dependent_gratitude_uses_observed_human_ratings(self):
+        title = 'Can large language models reproduce humans’ perspective-dependent judgements of gratitude?'
+        metadata = {'DOI':'10.1/gratitude','type':'journal-article','title':[title],
+                    'container-title':['Frontiers in Psychology'],'publisher':'Frontiers Media SA',
+                    'published-online':{'date-parts':[[2026,7,1]]}}
+        self.assertIsNotNone(normalize_work(metadata,TODAY))
+        self.assertIsNone(normalize_work(dict(metadata,title=['A perspective on gratitude']),TODAY))
+        candidate = paper('10.1/gratitude',title,abstract='Human participants rated helping scenarios from the '
+                          'benefactor and beneficiary roles. We compared their ratings with language models.')
+        self.assertTrue(relevant(candidate,1))
+        self.assertFalse(relevant(dict(candidate,publication_types=['Perspective']),1))
+        for abstract in ('LLMs simulate human participants in helping scenarios from the benefactor and beneficiary roles.',
+                         'We compared model ratings of helping scenarios from the benefactor and beneficiary roles.',
+                         'Human participants rated helping scenarios without differentiating the roles.'):
+            self.assertFalse(relevant(dict(candidate,abstract=abstract),1))
+
+    def test_chatbot_social_connection_requires_observed_experimental_outcomes(self):
+        candidate = paper('10.1/connection','Can humans feel connected to AI? Perceived responsiveness drives social connection with AI chatbots',
+                          abstract='Two experiments compared human participants across chatbot response style conditions, '
+                                   'measuring self-disclosure and interpersonal closeness.',citations=10)
+        self.assertTrue(relevant(candidate,2))
+        self.assertFalse(relevant(candidate,1))
+        self.assertFalse(relevant(dict(candidate,citations=4),2))
+        self.assertFalse(relevant(dict(candidate,publication_types=['Review']),2))
+        for abstract in ('LLMs simulate human participants. Experiments compared response style, self-disclosure and interpersonal closeness.',
+                         'Human participants rated the quality of synthetic conversations without self-disclosure.',
+                         'Human participants discussed chatbot response style and interpersonal closeness in an opinion essay.'):
+            self.assertFalse(relevant(dict(candidate,abstract=abstract),2))
+
     def test_moral_decision_bias_requires_measured_human_comparison(self):
         candidate = paper(
             '10.1/moral-bias',

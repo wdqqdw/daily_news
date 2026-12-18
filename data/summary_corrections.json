@@ -3001,5 +3001,44 @@
     "summary": "该版本保留目标验证器驳回任务结果的反馈，直到相应后续请求真正送达模型；同时增加高对比度、明显焦点边框的无障碍预设，以及利用设备端文字转语音功能朗读助手消息的设置。",
     "summary_source": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.2",
     "kind": "产品发布"
+  },
+  "doi:10.3389/fpsyg.2026.1831256": {
+    "title_zh": "大语言模型能否复现人类随角色改变的感恩判断？",
+    "summary": "研究让48名中国大学生从施助者或受助者的视角评价24个日常帮助情境，并让12种语言模型回答相同材料。模型普遍能识别情境中需求紧迫程度的变化，却较弱地反映角色视角带来的感恩评分差异；其中11种模型的角色效应可信地小于真实被试。结果揭示了模型理解社会角色视角的局限。",
+    "summary_source": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1831256/full"
+  },
+  "doi:10.1177/02654075261438164": {
+    "title_zh": "人能否与 AI 建立社会联结？感知到的回应性如何影响亲近感",
+    "summary": "研究通过两项实验（分别163人与158人）操纵聊天机器人的回应风格，并在第二项实验加入话题深度条件。温暖、富有共情的回应提高了参与者感知的共情、人性化程度和亲近感。中介分析显示，深入话题与更多自我披露、更强的感知回应性及亲近感相关。",
+    "summary_source": "https://journals.sagepub.com/doi/10.1177/02654075261438164"
+  },
+  "doi:10.1093/g3journal/jkag074": {
+    "title_zh": "蜗牛图作为衡量基因组组装质量的可视化标记",
+    "summary": "研究将基因组组装的连续性、碱基组成和完整度等指标集中呈现在蜗牛图中，并提出经过组装规模和模糊碱基校正的蜗牛评分。通过比较真实基因组组装数据，研究发现该评分与图形所反映的总体质量较为一致，完整的蜗牛图还可揭示单一 N50 指标难以反映的质量差异。",
+    "summary_source": "https://academic.oup.com/g3journal/article/16/6/jkag074/8606825"
+  },
+  "url:https://github.com/QwenLM/qwen-code/releases/tag/v0.30.6": {
+    "title_zh": "Qwen Code 0.30.6 改善上下文管理和子会话监控",
+    "summary": "千问新增可固定的上下文用量信息面板及压缩阈值百分比设置。网页终端将命令输出集中在实时卡片中，并加入按工作区及父会话分组的子会话视图。后台服务也增加24小时用量图表。",
+    "summary_source": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.6",
+    "kind": "产品发布"
+  },
+  "url:https://openai.com/index/global-post-election-report": {
+    "title_zh": "OpenAI 发布 2026 年全球选举相关工作报告",
+    "summary": "OpenAI 汇总了2026年在提供可靠选举流程信息、防范工具滥用和支持选举安全方面的工作，包括与第三方信息机构合作、改进产品保障措施及向相关组织分享观察结果。报告依据公司自身运行和调查经验。",
+    "summary_source": "https://openai.com/index/global-post-election-report/",
+    "kind": "公司报告"
+  },
+  "url:https://openai.com/business/customer-stories/perfectted": {
+    "title_zh": "PerfectTed 利用 OpenAI 工具改善营销和活动运作",
+    "summary": "OpenAI 介绍英国饮料品牌 PerfectTed 使用 ChatGPT 辅助创意设计，借助 API 与 Codex 自动整理活动申请并连接仓储物流工具的案例。公司估计活动团队因此节省约600小时工作量，营销活动准备周期也有所缩短。",
+    "summary_source": "https://openai.com/business/customer-stories/perfectted/",
+    "kind": "合作 / 应用案例"
+  },
+  "url:https://github.com/QwenLM/qwen-code/releases/tag/v0.30.1": {
+    "title_zh": "Qwen Code 0.30.1 增加多会话管理与任务中途提问",
+    "summary": "千问增加对多个子会话的并行监控、工作树及拉取请求关系查看，并支持在托管会话中重新打开此前的工具结果。网页终端也加入代理任务执行期间的提问功能，使用户回复能够在后续执行中传递给模型。",
+    "summary_source": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.1",
+    "kind": "产品发布"
   }
 }

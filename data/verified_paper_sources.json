@@ -1010,5 +1010,29 @@
     "checked_on": "2026-12-17",
     "discover": true,
     "notes": "An international, randomized and double-blind phase 3 study evaluated eplontersen added to existing care in people with transthyretin amyloid cardiomyopathy. A total of 1432 randomized patients received at least one intervention dose: 715 assigned eplontersen and 717 placebo. Over 140 weeks the prespecified combined outcome of cardiovascular deaths and repeat cardiovascular events showed a rate ratio of 0.89 with a 95 percent confidence interval from 0.73 to 1.09 and P of 0.28. The study therefore did not establish a significant reduction of its primary outcome. First published online 28 August 2026."
+  },
+  "10.3389/fpsyg.2026.1831256": {
+    "doi": "10.3389/fpsyg.2026.1831256",
+    "title": "Can large language models reproduce humans’ perspective-dependent judgements of gratitude? Evidence from Claude, GPT, Gemini, DeepSeek, Qwen, and Doubao",
+    "source": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1831256/full",
+    "checked_on": "2026-12-18",
+    "discover": true,
+    "notes": "The researchers compared 48 Chinese university students, human participants who rated helping scenarios from either the beneficiary or benefactor role, with twelve language models given the same Chinese materials. The 24 scenarios varied the situation in four ways, measuring willingness to help, need, difficulty, and gratitude. Model ratings generally captured or exaggerated the contrast between situations with an urgent need and those where the need was already met. In contrast, eleven of twelve models showed a credibly smaller role-dependent gratitude difference than the human sample. These experiments distinguish sensitivity to situational need from modelling the human effect of perspective. The publisher identifies the article as original research, published on 14 October 2026."
+  },
+  "10.1177/02654075261438164": {
+    "doi": "10.1177/02654075261438164",
+    "title": "Can humans feel connected to AI? Perceived responsiveness drives social connection with AI chatbots",
+    "source": "https://journals.sagepub.com/doi/10.1177/02654075261438164",
+    "checked_on": "2026-12-18",
+    "discover": true,
+    "notes": "Two experiments compared human participants interacting with chatbots that differed in response style. In Study 1, 163 participants chatted with relational, default, or non-relational systems; the more relational responses were associated with higher perceived empathy, human likeness and interpersonal closeness. Study 2, with 158 participants, manipulated conversational depth alongside the chatbot style and reproduced the style effect. Mediation analysis was consistent with deeper topics encouraging self-disclosure, greater perceived responsiveness, and stronger interpersonal closeness. Outcomes were participants’ reported perceptions in these experimental interactions. The publisher labels the paper research article, first published online 25 March 2026."
+  },
+  "10.1093/g3journal/jkag074": {
+    "doi": "10.1093/g3journal/jkag074",
+    "title": "Snail plots are badges of genome assembly quality",
+    "source": "https://academic.oup.com/g3journal/article/16/6/jkag074/8606825",
+    "checked_on": "2026-12-18",
+    "discover": true,
+    "notes": "The authors describe a visualization for assessing the quality of genome assemblies across genome sizes, combining information about contiguity, composition, and completeness. They compare real genome assemblies of different quality and introduce a numerical snail score using area under the Nx curve, normalized by the longest scaffold and corrected for ambiguous nucleotide bases. The resulting score agreed closely with qualitative assessments from the visualization. The article demonstrates how the full plots show quality features that individual N50 statistics alone cannot capture. Oxford Academic records the journal article as first published 6 April 2026."
   }
 }
