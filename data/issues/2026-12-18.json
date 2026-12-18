@@ -1,0 +1,329 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T13:20:12+08:00",
+  "label": "DAILY EDITION",
+  "papers": [
+    {
+      "type": "journal-article",
+      "title": "Can large language models reproduce humans’ perspective-dependent judgements of gratitude? Evidence from Claude, GPT, Gemini, DeepSeek, Qwen, and Doubao",
+      "doi": "10.3389/fpsyg.2026.1831256",
+      "url": "https://doi.org/10.3389/fpsyg.2026.1831256",
+      "journal": "Frontiers in Psychology",
+      "publisher": "Frontiers Media SA",
+      "published": "2026-10-14",
+      "authors": "Chen et al.",
+      "citations": 0,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.3389%2Ffpsyg.2026.1831256",
+      "slot": 1,
+      "freshness": "近期研究 · 其他期刊补充",
+      "reason": "题录涉及语言模型与人的认知、行为或神经表征，适合追踪 LLM 对人的理解与建模。",
+      "evidence": "检索时间：2026-12-18；来源：Crossref；引用数 0，距发表 65 天。优先匹配期刊品牌与主题，再考虑新近程度和引用。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。",
+      "summary": "研究让48名中国大学生从施助者或受助者的视角评价24个日常帮助情境，并让12种语言模型回答相同材料。模型普遍能识别情境中需求紧迫程度的变化，却较弱地反映角色视角带来的感恩评分差异；其中11种模型的角色效应可信地小于真实被试。结果揭示了模型理解社会角色视角的局限。",
+      "tag": "认知与行为建模",
+      "ranking_score": 3.0907,
+      "title_zh": "大语言模型能否复现人类随角色改变的感恩判断？",
+      "summary_source": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1831256/full",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "type": "journal-article",
+      "title": "Can humans feel connected to AI? Perceived responsiveness drives social connection with AI chatbots",
+      "doi": "10.1177/02654075261438164",
+      "url": "https://doi.org/10.1177/02654075261438164",
+      "journal": "Journal of Social and Personal Relationships",
+      "publisher": "SAGE Publications",
+      "published": "2026-03-25",
+      "authors": "Telari et al.",
+      "citations": 10,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1177%2F02654075261438164",
+      "publication_types": [],
+      "slot": 2,
+      "freshness": "延伸阅读 · 较早发表",
+      "reason": "使用人工智能研究人的认知、行为或脑机制，综合主题匹配、引用数与发表时间入选。",
+      "evidence": "检索时间：2026-12-18；来源：Crossref；引用数 10，距发表 268 天。评分依据公开题录、引用总数与发表时间。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。",
+      "summary": "研究通过两项实验（分别163人与158人）操纵聊天机器人的回应风格，并在第二项实验加入话题深度条件。温暖、富有共情的回应提高了参与者感知的共情、人性化程度和亲近感。中介分析显示，深入话题与更多自我披露、更强的感知回应性及亲近感相关。",
+      "tag": "研究人的人工智能工作",
+      "ranking_score": 8.8706,
+      "title_zh": "人能否与 AI 建立社会联结？感知到的回应性如何影响亲近感",
+      "summary_source": "https://journals.sagepub.com/doi/10.1177/02654075261438164",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "type": "journal-article",
+      "title": "Snail plots are badges of genome assembly quality",
+      "doi": "10.1093/g3journal/jkag074",
+      "url": "https://doi.org/10.1093/g3journal/jkag074",
+      "journal": "G3: Genes, Genomes, Genetics",
+      "publisher": "Oxford University Press (OUP)",
+      "published": "2026-04-06",
+      "authors": "Challis et al.",
+      "citations": 455,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1093%2Fg3journal%2Fjkag074",
+      "publication_types": [],
+      "slot": 3,
+      "freshness": "延伸阅读 · 较早发表",
+      "reason": "本次跨领域候选中热度评分最高的未读研究：公开记录 455 次引用，约 53.32 次 / 月。",
+      "evidence": "检索时间：2026-12-18；来源：Crossref；引用数 455，距发表 256 天。评分依据公开题录、引用总数与发表时间。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。",
+      "summary": "研究将基因组组装的连续性、碱基组成和完整度等指标集中呈现在蜗牛图中，并提出经过组装规模和模糊碱基校正的蜗牛评分。通过比较真实基因组组装数据，研究发现该评分与图形所反映的总体质量较为一致，完整的蜗牛图还可揭示单一 N50 指标难以反映的质量差异。",
+      "tag": "跨学科 / 引用热度",
+      "ranking_score": 18.2278,
+      "title_zh": "蜗牛图作为衡量基因组组装质量的可视化标记",
+      "summary_source": "https://academic.oup.com/g3journal/article/16/6/jkag074/8606825",
+      "summary_method": "人工核对公开原文"
+    }
+  ],
+  "news": [
+    {
+      "company": "Qwen",
+      "kind": "产品发布",
+      "published": "2026-12-17",
+      "title": "Qwen Code · Release v0.30.6",
+      "summary": "千问新增可固定的上下文用量信息面板及压缩阈值百分比设置。网页终端将命令输出集中在实时卡片中，并加入按工作区及父会话分组的子会话视图。后台服务也增加24小时用量图表。",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.6",
+      "source_feed": "https://github.com/QwenLM/qwen-code/releases.atom",
+      "title_zh": "Qwen Code 0.30.6 改善上下文管理和子会话监控",
+      "summary_source": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.6",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "company": "OpenAI",
+      "kind": "公司报告",
+      "published": "2026-12-17",
+      "title": "Global post-election report",
+      "summary": "OpenAI 汇总了2026年在提供可靠选举流程信息、防范工具滥用和支持选举安全方面的工作，包括与第三方信息机构合作、改进产品保障措施及向相关组织分享观察结果。报告依据公司自身运行和调查经验。",
+      "url": "https://openai.com/index/global-post-election-report",
+      "source_feed": "https://openai.com/news/rss.xml",
+      "title_zh": "OpenAI 发布 2026 年全球选举相关工作报告",
+      "summary_source": "https://openai.com/index/global-post-election-report/",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "company": "OpenAI",
+      "kind": "合作 / 应用案例",
+      "published": "2026-12-17",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "summary": "OpenAI 介绍英国饮料品牌 PerfectTed 使用 ChatGPT 辅助创意设计，借助 API 与 Codex 自动整理活动申请并连接仓储物流工具的案例。公司估计活动团队因此节省约600小时工作量，营销活动准备周期也有所缩短。",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "source_feed": "https://openai.com/news/rss.xml",
+      "title_zh": "PerfectTed 利用 OpenAI 工具改善营销和活动运作",
+      "summary_source": "https://openai.com/business/customer-stories/perfectted/",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "company": "Qwen",
+      "kind": "产品发布",
+      "published": "2026-12-15",
+      "title": "Qwen Code · Release v0.30.1",
+      "summary": "千问增加对多个子会话的并行监控、工作树及拉取请求关系查看，并支持在托管会话中重新打开此前的工具结果。网页终端也加入代理任务执行期间的提问功能，使用户回复能够在后续执行中传递给模型。",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.1",
+      "source_feed": "https://github.com/QwenLM/qwen-code/releases.atom",
+      "title_zh": "Qwen Code 0.30.1 增加多会话管理与任务中途提问",
+      "summary_source": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.1",
+      "summary_method": "人工核对公开原文"
+    }
+  ],
+  "notices": [
+    "本期有 1 个来源暂时不可用，内容来自其余可用来源。"
+  ],
+  "sources": [
+    {
+      "source": "AI cognitive strategies",
+      "ok": true,
+      "items": 64
+    },
+    {
+      "source": "Human decision models",
+      "ok": true,
+      "items": 124
+    },
+    {
+      "source": "AI human judgement",
+      "ok": true,
+      "items": 83
+    },
+    {
+      "source": "AI personality correlations",
+      "ok": true,
+      "items": 78
+    },
+    {
+      "source": "LLM human modelling",
+      "ok": true,
+      "items": 75
+    },
+    {
+      "source": "Human reasoning models",
+      "ok": true,
+      "items": 82
+    },
+    {
+      "source": "LLM human memory",
+      "ok": true,
+      "items": 98
+    },
+    {
+      "source": "LLM human concepts",
+      "ok": true,
+      "items": 110
+    },
+    {
+      "source": "Human visual representations",
+      "ok": true,
+      "items": 119
+    },
+    {
+      "source": "Human concept formation",
+      "ok": true,
+      "items": 104
+    },
+    {
+      "source": "Human sentence representations",
+      "ok": true,
+      "items": 102
+    },
+    {
+      "source": "LLM social norms",
+      "ok": true,
+      "items": 70
+    },
+    {
+      "source": "LLM belief modelling",
+      "ok": true,
+      "items": 96
+    },
+    {
+      "source": "LLM social experiments",
+      "ok": true,
+      "items": 72
+    },
+    {
+      "source": "AI human empathy",
+      "ok": true,
+      "items": 74
+    },
+    {
+      "source": "Indexed LLM human research",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "source": "LLM cognition",
+      "ok": true,
+      "items": 84
+    },
+    {
+      "source": "AI human behaviour",
+      "ok": true,
+      "items": 75
+    },
+    {
+      "source": "Human interaction",
+      "ok": true,
+      "items": 67
+    },
+    {
+      "source": "AI human cognition impact",
+      "ok": true,
+      "items": 81
+    },
+    {
+      "source": "LLM brain alignment",
+      "ok": true,
+      "items": 92
+    },
+    {
+      "source": "AI human decisions",
+      "ok": true,
+      "items": 118
+    },
+    {
+      "source": "AI personality prediction",
+      "ok": true,
+      "items": 119
+    },
+    {
+      "source": "LLM social reaction prediction",
+      "ok": true,
+      "items": 76
+    },
+    {
+      "source": "Human representational alignment",
+      "ok": true,
+      "items": 71
+    },
+    {
+      "source": "Neural models of cognition",
+      "ok": true,
+      "items": 140
+    },
+    {
+      "source": "Cross-discipline annual citations",
+      "ok": true,
+      "items": 77
+    },
+    {
+      "source": "News OpenAI",
+      "ok": true,
+      "items": 43
+    },
+    {
+      "source": "News Google DeepMind",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "source": "News NVIDIA",
+      "ok": true,
+      "items": 18
+    },
+    {
+      "source": "News Microsoft Research",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "source": "News Qwen",
+      "ok": true,
+      "items": 5
+    },
+    {
+      "source": "Page https://www.anthropic.com/news",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "source": "Page https://deepseek.com/en/news/",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "source": "Cross-discipline recent citations",
+      "ok": true,
+      "items": 11
+    },
+    {
+      "source": "Indexed AI human research",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "source": "Page https://api-docs.deepseek.com/news/",
+      "ok": false,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "LLM personality inference",
+      "ok": true,
+      "items": 55
+    },
+    {
+      "source": "Verified full-text methods",
+      "ok": true,
+      "items": 3
+    }
+  ],
+  "candidate_count": 1995
+}

@@ -3319,6 +3319,42 @@
         "url:https://doi.org/10.1111/medu.70056"
       ],
       "doi": "10.1111/medu.70056"
+    },
+    {
+      "first_pushed": "2026-12-18",
+      "title": "Can large language models reproduce humans’ perspective-dependent judgements of gratitude? Evidence from Claude, GPT, Gemini, DeepSeek, Qwen, and Doubao",
+      "url": "https://doi.org/10.3389/fpsyg.2026.1831256",
+      "keys": [
+        "doi:10.3389/fpsyg.2026.1831256",
+        "title:canlargelanguagemodelsreproducehumansperspectivedependentjudgementsofgratitudeevidencefromclaudegptgeminideepseekqwenanddoubao",
+        "title:大语言模型能否复现人类随角色改变的感恩判断",
+        "url:https://doi.org/10.3389/fpsyg.2026.1831256"
+      ],
+      "doi": "10.3389/fpsyg.2026.1831256"
+    },
+    {
+      "first_pushed": "2026-12-18",
+      "title": "Can humans feel connected to AI? Perceived responsiveness drives social connection with AI chatbots",
+      "url": "https://doi.org/10.1177/02654075261438164",
+      "keys": [
+        "doi:10.1177/02654075261438164",
+        "title:canhumansfeelconnectedtoaiperceivedresponsivenessdrivessocialconnectionwithaichatbots",
+        "title:人能否与ai建立社会联结感知到的回应性如何影响亲近感",
+        "url:https://doi.org/10.1177/02654075261438164"
+      ],
+      "doi": "10.1177/02654075261438164"
+    },
+    {
+      "first_pushed": "2026-12-18",
+      "title": "Snail plots are badges of genome assembly quality",
+      "url": "https://doi.org/10.1093/g3journal/jkag074",
+      "keys": [
+        "doi:10.1093/g3journal/jkag074",
+        "title:snailplotsarebadgesofgenomeassemblyquality",
+        "title:蜗牛图作为衡量基因组组装质量的可视化标记",
+        "url:https://doi.org/10.1093/g3journal/jkag074"
+      ],
+      "doi": "10.1093/g3journal/jkag074"
     }
   ],
   "news": [
@@ -7301,6 +7337,50 @@
         "title:qwencode0302改善任务验证反馈与无障碍阅读",
         "title:qwencodereleasev0302",
         "url:https://github.com/QwenLM/qwen-code/releases/tag/v0.30.2"
+      ],
+      "company": "Qwen"
+    },
+    {
+      "first_pushed": "2026-12-18",
+      "title": "Qwen Code · Release v0.30.6",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.6",
+      "keys": [
+        "title:qwencode0306改善上下文管理和子会话监控",
+        "title:qwencodereleasev0306",
+        "url:https://github.com/QwenLM/qwen-code/releases/tag/v0.30.6"
+      ],
+      "company": "Qwen"
+    },
+    {
+      "first_pushed": "2026-12-18",
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
+      "keys": [
+        "title:globalpostelectionreport",
+        "title:openai发布2026年全球选举相关工作报告",
+        "url:https://openai.com/index/global-post-election-report"
+      ],
+      "company": "OpenAI"
+    },
+    {
+      "first_pushed": "2026-12-18",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "keys": [
+        "title:perfecttedismakingaieveryonesadvantage",
+        "title:perfectted利用openai工具改善营销和活动运作",
+        "url:https://openai.com/business/customer-stories/perfectted"
+      ],
+      "company": "OpenAI"
+    },
+    {
+      "first_pushed": "2026-12-18",
+      "title": "Qwen Code · Release v0.30.1",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.1",
+      "keys": [
+        "title:qwencode0301增加多会话管理与任务中途提问",
+        "title:qwencodereleasev0301",
+        "url:https://github.com/QwenLM/qwen-code/releases/tag/v0.30.1"
       ],
       "company": "Qwen"
     }
