@@ -3355,6 +3355,42 @@
         "url:https://doi.org/10.1093/g3journal/jkag074"
       ],
       "doi": "10.1093/g3journal/jkag074"
+    },
+    {
+      "first_pushed": "2026-12-19",
+      "title": "Large language models exhibit speciesist bias against animals",
+      "url": "https://doi.org/10.1038/s41467-026-72297-9",
+      "keys": [
+        "doi:10.1038/s41467-026-72297-9",
+        "title:largelanguagemodelsexhibitspeciesistbiasagainstanimals",
+        "title:大语言模型表现出对动物的物种歧视偏差",
+        "url:https://doi.org/10.1038/s41467-026-72297-9"
+      ],
+      "doi": "10.1038/s41467-026-72297-9"
+    },
+    {
+      "first_pushed": "2026-12-19",
+      "title": "Peer perceptions of clinicians using generative AI in medical decision-making",
+      "url": "https://doi.org/10.1038/s41746-025-01901-x",
+      "keys": [
+        "doi:10.1038/s41746-025-01901-x",
+        "title:peerperceptionsofcliniciansusinggenerativeaiinmedicaldecisionmaking",
+        "title:同行对临床医生使用生成式ai进行医疗决策的看法",
+        "url:https://doi.org/10.1038/s41746-025-01901-x"
+      ],
+      "doi": "10.1038/s41746-025-01901-x"
+    },
+    {
+      "first_pushed": "2026-12-19",
+      "title": "Bimagrumab plus semaglutide alone or in combination for the treatment of obesity: a randomized phase 2 trial",
+      "url": "https://doi.org/10.1038/s41591-026-04204-0",
+      "keys": [
+        "doi:10.1038/s41591-026-04204-0",
+        "title:bimagrumabplussemaglutidealoneorincombinationforthetreatmentofobesityarandomizedphase2trial",
+        "title:bimagrumab与司美格鲁肽联合治疗肥胖的二期随机试验",
+        "url:https://doi.org/10.1038/s41591-026-04204-0"
+      ],
+      "doi": "10.1038/s41591-026-04204-0"
     }
   ],
   "news": [
@@ -7383,6 +7419,39 @@
         "url:https://github.com/QwenLM/qwen-code/releases/tag/v0.30.1"
       ],
       "company": "Qwen"
+    },
+    {
+      "first_pushed": "2026-12-19",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "keys": [
+        "title:openai报告ai代理参与科研时的人类监督状况",
+        "title:stayingintheloopmeasuringhumanoversightofagentmediatedairesearch",
+        "url:https://openai.com/index/human-oversight-of-ai-research"
+      ],
+      "company": "OpenAI"
+    },
+    {
+      "first_pushed": "2026-12-19",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "keys": [
+        "title:howwebuiltintelligentuiinchatgpt",
+        "title:openai介绍chatgptintelligentui的实现方式",
+        "url:https://openai.com/index/how-we-built-intelligent-ui"
+      ],
+      "company": "OpenAI"
+    },
+    {
+      "first_pushed": "2026-12-19",
+      "title": "Introducing Gemini Helium",
+      "url": "https://deepmind.google/blog/introducing-gemini-helium/",
+      "keys": [
+        "title:google发布面向高频任务的geminihelium",
+        "title:introducinggeminihelium",
+        "url:https://deepmind.google/blog/introducing-gemini-helium"
+      ],
+      "company": "Google DeepMind"
     }
   ]
 }

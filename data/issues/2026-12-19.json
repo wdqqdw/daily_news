@@ -1,0 +1,317 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T10:22:37+08:00",
+  "label": "DAILY EDITION",
+  "papers": [
+    {
+      "type": "journal-article",
+      "title": "Large language models exhibit speciesist bias against animals",
+      "doi": "10.1038/s41467-026-72297-9",
+      "url": "https://doi.org/10.1038/s41467-026-72297-9",
+      "journal": "Nature Communications",
+      "publisher": "Springer Science and Business Media LLC",
+      "published": "2026-05-09",
+      "authors": "Jotautaitė et al.",
+      "citations": 2,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1038%2Fs41467-026-72297-9",
+      "slot": 1,
+      "freshness": "延伸阅读 · 较早发表",
+      "reason": "题录涉及语言模型与人的认知、行为或神经表征，适合追踪 LLM 对人的理解与建模。",
+      "evidence": "检索时间：2026-12-19；来源：Crossref；引用数 2，距发表 224 天。优先匹配期刊品牌与主题，再考虑新近程度和引用。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。",
+      "summary": "研究将大语言模型与既有真实人类心理测量数据进行比较。在物种歧视态度量表中，1122名人的平均分约为3.6（满分7），模型分数为1.8至3.3。但在人与动物之间选择救援对象的道德困境中，模型比参与既有实验的224名成人和249名儿童更偏向优先救人。不同测量方式揭示了模型与人类道德判断的差异。",
+      "tag": "认知与行为建模",
+      "ranking_score": 4.1601,
+      "title_zh": "大语言模型表现出对动物的物种歧视偏差",
+      "summary_source": "https://www.nature.com/articles/s41467-026-72297-9",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "type": "journal-article",
+      "title": "Peer perceptions of clinicians using generative AI in medical decision-making",
+      "doi": "10.1038/s41746-025-01901-x",
+      "url": "https://doi.org/10.1038/s41746-025-01901-x",
+      "journal": "npj Digital Medicine",
+      "publisher": "Springer Science and Business Media LLC",
+      "published": "2025-08-18",
+      "authors": "Yang et al.",
+      "citations": 33,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1038%2Fs41746-025-01901-x",
+      "slot": 2,
+      "freshness": "延伸阅读 · 较早发表",
+      "reason": "使用人工智能研究人的认知、行为或脑机制，综合主题匹配、引用数与发表时间入选。",
+      "evidence": "检索时间：2026-12-19；来源：Crossref；引用数 33，距发表 488 天。评分依据公开题录、引用总数与发表时间。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。",
+      "summary": "这项随机实验让276名临床工作者评价三个不同设定的医疗情境之一。医生未使用 AI、主要依赖 AI、用 AI 核验决策时，同行给出的临床技能评分分别为5.93、3.79和4.99（满分7）。结果说明，在该假设情境中，AI 的使用方式与同行对医生胜任力和医疗体验的评价有关。",
+      "tag": "研究人的人工智能工作",
+      "ranking_score": 11.7785,
+      "title_zh": "同行对临床医生使用生成式 AI 进行医疗决策的看法",
+      "summary_source": "https://www.nature.com/articles/s41746-025-01901-x",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "type": "journal-article",
+      "title": "Bimagrumab plus semaglutide alone or in combination for the treatment of obesity: a randomized phase 2 trial",
+      "doi": "10.1038/s41591-026-04204-0",
+      "url": "https://doi.org/10.1038/s41591-026-04204-0",
+      "journal": "Nature Medicine",
+      "publisher": "Springer Science and Business Media LLC",
+      "published": "2026-03-02",
+      "authors": "Heymsfield et al.",
+      "citations": 109,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1038%2Fs41591-026-04204-0",
+      "publication_types": [],
+      "slot": 3,
+      "freshness": "延伸阅读 · 较早发表",
+      "reason": "本次跨领域候选中热度评分最高的未读研究：公开记录 109 次引用，约 11.2 次 / 月。",
+      "evidence": "检索时间：2026-12-19；来源：Crossref；引用数 109，距发表 292 天。评分依据公开题录、引用总数与发表时间。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。",
+      "summary": "二期随机对照试验纳入507名成人，分为九个治疗组。第48周，较高剂量 Bimagrumab、司美格鲁肽及其联合组的估计平均体重分别下降9.3、14.2和17.8公斤，安慰剂组下降3.3公斤。研究同时记录了肌肉痉挛、胃肠道不适等不良事件，提供了进一步研究联合治疗的证据。",
+      "tag": "跨学科 / 引用热度",
+      "ranking_score": 12.3032,
+      "title_zh": "Bimagrumab 与司美格鲁肽联合治疗肥胖的二期随机试验",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/41772149/",
+      "summary_method": "人工核对公开原文"
+    }
+  ],
+  "news": [
+    {
+      "company": "OpenAI",
+      "kind": "研究 / 公司报告",
+      "published": "2026-12-18",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "summary": "OpenAI 调查内部研究人员如何监督 AI 代理所作的研究设计决策。公司称，4月至11月期间代理作出的此类决策数量增长16倍，研究人员在自己认为很重要的决策问题上正确识别代理实际操作的比例为51%。报告也讨论了代理如何帮助负责人收集决策信息。",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "source_feed": "https://openai.com/news/rss.xml",
+      "title_zh": "OpenAI 报告 AI 代理参与科研时的人类监督状况",
+      "summary_source": "https://openai.com/index/human-oversight-of-ai-research/",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "company": "OpenAI",
+      "kind": "技术进展",
+      "published": "2026-12-18",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "summary": "OpenAI 介绍一种支持富媒体和交互式组件的新回答格式，用于依照问题构建图表、交互工具等界面。系统由服务端编译器、客户端运行时和各平台的原生渲染组件组成，能够在回答生成过程中逐步展示内容。",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "source_feed": "https://openai.com/news/rss.xml",
+      "title_zh": "OpenAI 介绍 ChatGPT Intelligent UI 的实现方式",
+      "summary_source": "https://openai.com/index/how-we-built-intelligent-ui/",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "company": "Google DeepMind",
+      "kind": "产品发布",
+      "published": "2026-12-18",
+      "title": "Introducing Gemini Helium",
+      "summary": "Google 介绍面向复杂工作流和高频任务的 Gemini Helium。公司称，相较 Gemini Hydrogen，其默认推理设置在保持相近综合智能评分的情况下减少逾40%的输出词元。模型支持百万词元上下文，并开始在 Gemini API、AI Studio 和 Gemini 应用中提供。",
+      "url": "https://deepmind.google/blog/introducing-gemini-helium/",
+      "source_feed": "https://deepmind.google/blog/rss.xml",
+      "title_zh": "Google 发布面向高频任务的 Gemini Helium",
+      "summary_source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "publication_date_source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "summary_method": "人工核对公开原文"
+    }
+  ],
+  "notices": [
+    "本期有 1 个来源暂时不可用，内容来自其余可用来源。"
+  ],
+  "sources": [
+    {
+      "source": "Human decision models",
+      "ok": true,
+      "items": 124
+    },
+    {
+      "source": "AI cognitive strategies",
+      "ok": true,
+      "items": 62
+    },
+    {
+      "source": "AI personality correlations",
+      "ok": true,
+      "items": 78
+    },
+    {
+      "source": "LLM human modelling",
+      "ok": true,
+      "items": 76
+    },
+    {
+      "source": "Human reasoning models",
+      "ok": true,
+      "items": 82
+    },
+    {
+      "source": "LLM human memory",
+      "ok": true,
+      "items": 99
+    },
+    {
+      "source": "AI human judgement",
+      "ok": true,
+      "items": 83
+    },
+    {
+      "source": "Human visual representations",
+      "ok": true,
+      "items": 119
+    },
+    {
+      "source": "Human concept formation",
+      "ok": true,
+      "items": 104
+    },
+    {
+      "source": "Human sentence representations",
+      "ok": true,
+      "items": 101
+    },
+    {
+      "source": "LLM social norms",
+      "ok": true,
+      "items": 72
+    },
+    {
+      "source": "LLM belief modelling",
+      "ok": true,
+      "items": 94
+    },
+    {
+      "source": "LLM human concepts",
+      "ok": true,
+      "items": 111
+    },
+    {
+      "source": "AI human empathy",
+      "ok": true,
+      "items": 74
+    },
+    {
+      "source": "LLM cognition",
+      "ok": true,
+      "items": 84
+    },
+    {
+      "source": "AI human behaviour",
+      "ok": true,
+      "items": 75
+    },
+    {
+      "source": "Human interaction",
+      "ok": true,
+      "items": 69
+    },
+    {
+      "source": "LLM social experiments",
+      "ok": true,
+      "items": 71
+    },
+    {
+      "source": "LLM brain alignment",
+      "ok": true,
+      "items": 93
+    },
+    {
+      "source": "AI human decisions",
+      "ok": true,
+      "items": 118
+    },
+    {
+      "source": "AI personality prediction",
+      "ok": true,
+      "items": 120
+    },
+    {
+      "source": "AI human cognition impact",
+      "ok": true,
+      "items": 81
+    },
+    {
+      "source": "LLM personality inference",
+      "ok": true,
+      "items": 55
+    },
+    {
+      "source": "Human representational alignment",
+      "ok": true,
+      "items": 70
+    },
+    {
+      "source": "Neural models of cognition",
+      "ok": true,
+      "items": 138
+    },
+    {
+      "source": "Cross-discipline annual citations",
+      "ok": true,
+      "items": 74
+    },
+    {
+      "source": "LLM social reaction prediction",
+      "ok": true,
+      "items": 75
+    },
+    {
+      "source": "News OpenAI",
+      "ok": true,
+      "items": 50
+    },
+    {
+      "source": "News Google DeepMind",
+      "ok": true,
+      "items": 11
+    },
+    {
+      "source": "Cross-discipline recent citations",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "source": "News NVIDIA",
+      "ok": true,
+      "items": 18
+    },
+    {
+      "source": "News Microsoft Research",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "source": "Page https://www.anthropic.com/news",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "source": "Page https://deepseek.com/en/news/",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "source": "News Qwen",
+      "ok": true,
+      "items": 5
+    },
+    {
+      "source": "Page https://api-docs.deepseek.com/news/",
+      "ok": false,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "Indexed LLM human research",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "source": "Indexed AI human research",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "source": "Verified full-text methods",
+      "ok": true,
+      "items": 3
+    }
+  ],
+  "candidate_count": 1989
+}
