@@ -29,6 +29,31 @@ def paper(doi,title=None,**extra):
     p.update(extra);return p
 
 class SelectionTests(unittest.TestCase):
+    def test_speciesism_comparison_requires_observed_human_moral_responses(self):
+        candidate = paper('10.1/speciesism','Large language models exhibit speciesist bias against animals',
+                          abstract='We compared human participants with language models on the Speciesism Scale '
+                                   'and moral dilemmas involving animals.')
+        self.assertTrue(relevant(candidate,1))
+        self.assertFalse(relevant(dict(candidate,publication_types=['Review']),1))
+        for abstract in ('We compared models on the Speciesism Scale and moral dilemmas.',
+                         'LLMs simulate human participants on the Speciesism Scale and moral dilemmas.',
+                         'We compared human participants on unrelated cognitive tasks.'):
+            self.assertFalse(relevant(dict(candidate,abstract=abstract),1))
+
+    def test_clinician_peer_perceptions_require_a_measured_human_experiment(self):
+        candidate = paper('10.1/clinicians','Peer perceptions of clinicians using generative AI in medical decision-making',
+                          abstract='In a randomized experiment, practicing clinicians were human participants who '
+                                   'evaluated vignettes and supplied ratings of clinical skill.',citations=33)
+        self.assertTrue(relevant(candidate,2))
+        self.assertFalse(relevant(candidate,1))
+        self.assertFalse(relevant(dict(candidate,citations=4),2))
+        self.assertFalse(relevant(dict(candidate,publication_types=['Review']),2))
+        for abstract in ('LLMs simulate human participants as practicing clinicians in a randomized experiment '
+                         'with vignettes and ratings of clinical skill.',
+                         'Human participants were practicing clinicians who discussed AI in an opinion essay.',
+                         'A randomized experiment tested model ratings of clinical skill on vignettes.'):
+            self.assertFalse(relevant(dict(candidate,abstract=abstract),2))
+
     def test_perspective_dependent_gratitude_uses_observed_human_ratings(self):
         title = 'Can large language models reproduce humans’ perspective-dependent judgements of gratitude?'
         metadata = {'DOI':'10.1/gratitude','type':'journal-article','title':[title],

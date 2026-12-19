@@ -1034,5 +1034,29 @@
     "checked_on": "2026-12-18",
     "discover": true,
     "notes": "The authors describe a visualization for assessing the quality of genome assemblies across genome sizes, combining information about contiguity, composition, and completeness. They compare real genome assemblies of different quality and introduce a numerical snail score using area under the Nx curve, normalized by the longest scaffold and corrected for ambiguous nucleotide bases. The resulting score agreed closely with qualitative assessments from the visualization. The article demonstrates how the full plots show quality features that individual N50 statistics alone cannot capture. Oxford Academic records the journal article as first published 6 April 2026."
+  },
+  "10.1038/s41467-026-72297-9": {
+    "doi": "10.1038/s41467-026-72297-9",
+    "title": "Large language models exhibit speciesist bias against animals",
+    "source": "https://www.nature.com/articles/s41467-026-72297-9",
+    "checked_on": "2026-12-19",
+    "discover": true,
+    "notes": "The study includes an explicit comparison between large language models and observed human participants on psychological measures of attitudes toward animals. In the Speciesism Scale comparison, published human data from 1122 US adults had a mean near 3.6 out of seven; model scores ranged from 1.8 to 3.3. For moral dilemmas involving a choice between saving people and animals, the model choices favored humans substantially more than the responses of 224 adults and 249 children in published human experiments. These contrasts show that models can diverge in different directions across measures of human moral attitudes. The publisher labels the paper an Article, first published 9 May 2026."
+  },
+  "10.1038/s41746-025-01901-x": {
+    "doi": "10.1038/s41746-025-01901-x",
+    "title": "Peer perceptions of clinicians using generative AI in medical decision-making",
+    "source": "https://www.nature.com/articles/s41746-025-01901-x",
+    "checked_on": "2026-12-19",
+    "discover": true,
+    "notes": "In a randomized experiment, 276 practicing clinicians served as human participants who evaluated a clinical vignette. They were assigned to three conditions: the physician made decisions without generative AI, used generative AI as the primary aid, or used it to verify a decision. Ratings of perceived clinical skill on a seven-point scale averaged 5.93, 3.79 and 4.99 respectively. Perceived competence and overall healthcare experience showed similar patterns. This study measures peer ratings in hypothetical scenarios, rather than actual clinical accuracy or patient outcomes. The publisher identifies the original research Article as published on 18 August 2025."
+  },
+  "10.1038/s41591-026-04204-0": {
+    "doi": "10.1038/s41591-026-04204-0",
+    "title": "Bimagrumab plus semaglutide alone or in combination for the treatment of obesity: a randomized phase 2 trial",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41772149/",
+    "checked_on": "2026-12-19",
+    "discover": true,
+    "notes": "The phase 2 randomized placebo-controlled study enrolled 507 adults with obesity or overweight plus an obesity-associated complication, assigning them to nine groups receiving placebo or different regimens of bimagrumab, semaglutide and both drugs. At 48 weeks, estimated mean reductions in body weight were 9.3 kg in the high-dose bimagrumab group, 14.2 kg with high-dose semaglutide, and 17.8 kg with the high-dose combination, compared with 3.3 kg with placebo. Common adverse events included muscle spasms with bimagrumab and gastrointestinal symptoms in active treatment groups. The trial evaluates early efficacy and safety, with further research needed."
   }
 }
