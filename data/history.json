@@ -3391,6 +3391,42 @@
         "url:https://doi.org/10.1038/s41591-026-04204-0"
       ],
       "doi": "10.1038/s41591-026-04204-0"
+    },
+    {
+      "first_pushed": "2026-12-20",
+      "title": "Evaluating Large Language Models as Substitutes for Human Affective Ratings in Naturalistic Paradigms",
+      "url": "https://doi.org/10.1109/taffc.2026.3696891",
+      "keys": [
+        "doi:10.1109/taffc.2026.3696891",
+        "title:evaluatinglargelanguagemodelsassubstitutesforhumanaffectiveratingsinnaturalisticparadigms",
+        "title:评估大语言模型在自然情境中替代人类情感评分的能力",
+        "url:https://doi.org/10.1109/taffc.2026.3696891"
+      ],
+      "doi": "10.1109/taffc.2026.3696891"
+    },
+    {
+      "first_pushed": "2026-12-20",
+      "title": "Empowering Engineering Students Through Artificial Intelligence (AI): Blended Human–AI Creative Ideation Processes With ChatGPT",
+      "url": "https://doi.org/10.1002/cae.22817",
+      "keys": [
+        "doi:10.1002/cae.22817",
+        "title:empoweringengineeringstudentsthroughartificialintelligenceaiblendedhumanaicreativeideationprocesseswithchatgpt",
+        "title:借助人工智能赋能工程学生使用chatgpt的人机协同创意构思",
+        "url:https://doi.org/10.1002/cae.22817"
+      ],
+      "doi": "10.1002/cae.22817"
+    },
+    {
+      "first_pushed": "2026-12-20",
+      "title": "Deep contrastive learning enables genome-wide virtual screening",
+      "url": "https://doi.org/10.1126/science.ads9530",
+      "keys": [
+        "doi:10.1126/science.ads9530",
+        "title:deepcontrastivelearningenablesgenomewidevirtualscreening",
+        "title:深度对比学习助力全基因组药物虚拟筛选",
+        "url:https://doi.org/10.1126/science.ads9530"
+      ],
+      "doi": "10.1126/science.ads9530"
     }
   ],
   "news": [
@@ -7452,6 +7488,39 @@
         "url:https://deepmind.google/blog/introducing-gemini-helium"
       ],
       "company": "Google DeepMind"
+    },
+    {
+      "first_pushed": "2026-12-20",
+      "title": "Qwen Code · Release v0.30.8",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.8",
+      "keys": [
+        "title:qwencode0308改进托管代理运行能力",
+        "title:qwencodereleasev0308",
+        "url:https://github.com/QwenLM/qwen-code/releases/tag/v0.30.8"
+      ],
+      "company": "Qwen"
+    },
+    {
+      "first_pushed": "2026-12-20",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "keys": [
+        "title:introducinggptlive12withfullduplexvideo",
+        "title:openai发布支持全双工视频的gptlive12",
+        "url:https://openai.com/index/introducing-gpt-live-1-2"
+      ],
+      "company": "OpenAI"
+    },
+    {
+      "first_pushed": "2026-12-20",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "keys": [
+        "title:abundancewealthcounselors使用openai工具辅助日常工作",
+        "title:howasmallwealthfirmputschatgptcodexanddotstowork",
+        "url:https://openai.com/business/customer-stories/abundance-wealth-counselors"
+      ],
+      "company": "OpenAI"
     }
   ]
 }
