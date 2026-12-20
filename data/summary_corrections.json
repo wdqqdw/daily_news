@@ -3075,5 +3075,38 @@
     "kind": "产品发布",
     "published": "2026-12-18",
     "publication_date_source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+  },
+  "doi:10.1109/taffc.2026.3696891": {
+    "title_zh": "评估大语言模型在自然情境中替代人类情感评分的能力",
+    "summary": "研究对比了人类参与者与六种语言模型对叙事片段的情感评分，并与词汇情感规范比较。每个故事由40名年轻成人参与评价。模型对情感价性的评分与群体人类评分高度相关，且优于词汇基准；在独立的脑成像数据中，两类评分所关联的脑网络存在较大重叠。结果支持该情境下群体层面的情感建模。",
+    "summary_source": "https://ieeexplore.ieee.org/abstract/document/11535135"
+  },
+  "doi:10.1002/cae.22817": {
+    "title_zh": "借助人工智能赋能工程学生：使用 ChatGPT 的人机协同创意构思",
+    "summary": "研究对51名工业设计工程学生开展随机对照实验及问卷调查，比较使用和未使用 ChatGPT 时产生的728个创意构想。同行评分显示，两种条件下创意性及创新性差异未达统计学显著。学生整体认可 AI 辅助构思的便利性，同时担忧生成想法的趋同。结论限于此次教育情境与样本。",
+    "summary_source": "https://upcommons.upc.edu/entities/publication/55962715-5ce9-4a8e-90f8-01a33590b120"
+  },
+  "doi:10.1126/science.ads9530": {
+    "title_zh": "深度对比学习助力全基因组药物虚拟筛选",
+    "summary": "研究提出一种利用深度对比学习开展药物虚拟筛选的方法。作者在计算基准中比较了该方法与传统筛选及其他深度学习方法，报告其筛选表现和计算效率有所改善，并在实验验证中发现具有潜力的候选分子。研究为早期药物发现提供了新的计算研究思路。",
+    "summary_source": "https://pubmed.ncbi.nlm.nih.gov/41505557/"
+  },
+  "url:https://github.com/QwenLM/qwen-code/releases/tag/v0.30.8": {
+    "title_zh": "Qwen Code 0.30.8 改进托管代理运行能力",
+    "summary": "千问发布新版代码助手，增加托管代理的 Spring Boot 集成，支持嵌入式外部运行环境与工作区执行，并改进会话权限继承、工作区文件访问和运行失败后的恢复机制。",
+    "summary_source": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.8",
+    "kind": "产品发布"
+  },
+  "url:https://openai.com/index/introducing-gpt-live-1-2": {
+    "title_zh": "OpenAI 发布支持全双工视频的 GPT‑Live‑1.2",
+    "summary": "GPT‑Live‑1.2 能同时处理用户的语音、实时视频及模型语音输出，用于交互式指导、画面反馈和文字翻译。模型已在 API 提供，并成为 ChatGPT 部分付费方案的默认语音模型；公司同时增加了多语言语音选项。",
+    "summary_source": "https://openai.com/index/introducing-gpt-live-1-2/",
+    "kind": "产品发布"
+  },
+  "url:https://openai.com/business/customer-stories/abundance-wealth-counselors": {
+    "title_zh": "Abundance Wealth Counselors 使用 OpenAI 工具辅助日常工作",
+    "summary": "OpenAI 分享一家财富管理公司的应用案例。该公司利用 ChatGPT 整理表单及客户沟通记录，使用 Codex 开发内部工具，并通过代理追踪邮件中的待办事项及提醒。对外材料仍由人员审核，相关使用情况亦保留记录。",
+    "summary_source": "https://openai.com/business/customer-stories/abundance-wealth-counselors/",
+    "kind": "合作 / 应用案例"
   }
 }

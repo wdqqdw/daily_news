@@ -195,5 +195,10 @@
     "published": "2026-09-29",
     "source": "https://mediacenteratypon.nejmgroup-production.org/NEJMoa2604169.pdf",
     "reason": "原始论文注明 9 月 29 日首次在线发表，11 月 5 日是卷期日期。"
+  },
+  "10.1109/taffc.2026.3696891": {
+    "published": "2026-05-25",
+    "source": "https://ieeexplore.ieee.org/abstract/document/11535135",
+    "reason": "IEEE Xplore explicitly supplies Date of Publication 25 May 2026; Crossref only records the later July 2026 issue month."
   }
 }

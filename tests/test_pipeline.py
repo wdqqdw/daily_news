@@ -29,6 +29,30 @@ def paper(doi,title=None,**extra):
     p.update(extra);return p
 
 class SelectionTests(unittest.TestCase):
+    def test_narrative_affect_requires_measured_human_ratings_and_neural_data(self):
+        candidate = paper('10.1/narrative-affect','Evaluating Large Language Models as Substitutes for Human Affective Ratings in Naturalistic Paradigms',
+                          abstract='We compared ratings from human participants of hedonic valence in narrative segments with LLM ratings '
+                                   'and measured fMRI responses in people who heard the same narratives.')
+        self.assertTrue(relevant(candidate,1))
+        self.assertFalse(relevant(dict(candidate,publication_types=['Technical Report']),1))
+        for abstract in ('We compared LLM ratings of hedonic valence in narratives with simulated fMRI responses.',
+                         'We compared model ratings of hedonic valence in narratives with model-generated human ratings.',
+                         'Human participants rated narratives without neuroimaging or model predictions.'):
+            self.assertFalse(relevant(dict(candidate,abstract=abstract),1))
+
+    def test_creative_ideation_requires_actual_student_experimental_outcomes(self):
+        candidate = paper('10.1/ideation','Empowering Engineering Students Through Artificial Intelligence (AI): Blended Human–AI Creative Ideation Processes With ChatGPT',
+                          abstract='In a randomized controlled experiment, engineering students were human participants. '
+                                   'Their ideas were peer-assessed for creativity after using ChatGPT.',citations=64)
+        self.assertTrue(relevant(candidate,2))
+        self.assertFalse(relevant(dict(candidate,citations=4),2))
+        self.assertFalse(relevant(dict(candidate,publication_types=['Review']),2))
+        for abstract in ('LLMs simulate human participants who are engineering students in a randomized controlled experiment; '
+                         'their ideas were peer-assessed for creativity.',
+                         'Human participants discussed creativity and AI in an opinion essay.',
+                         'Engineering students supplied prompts to produce model ideas for a model-only benchmark.'):
+            self.assertFalse(relevant(dict(candidate,abstract=abstract),2))
+
     def test_speciesism_comparison_requires_observed_human_moral_responses(self):
         candidate = paper('10.1/speciesism','Large language models exhibit speciesist bias against animals',
                           abstract='We compared human participants with language models on the Speciesism Scale '

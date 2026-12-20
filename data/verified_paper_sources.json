@@ -1058,5 +1058,29 @@
     "checked_on": "2026-12-19",
     "discover": true,
     "notes": "The phase 2 randomized placebo-controlled study enrolled 507 adults with obesity or overweight plus an obesity-associated complication, assigning them to nine groups receiving placebo or different regimens of bimagrumab, semaglutide and both drugs. At 48 weeks, estimated mean reductions in body weight were 9.3 kg in the high-dose bimagrumab group, 14.2 kg with high-dose semaglutide, and 17.8 kg with the high-dose combination, compared with 3.3 kg with placebo. Common adverse events included muscle spasms with bimagrumab and gastrointestinal symptoms in active treatment groups. The trial evaluates early efficacy and safety, with further research needed."
+  },
+  "10.1109/taffc.2026.3696891": {
+    "doi": "10.1109/taffc.2026.3696891",
+    "title": "Evaluating Large Language Models as Substitutes for Human Affective Ratings in Naturalistic Paradigms",
+    "source": "https://ieeexplore.ieee.org/abstract/document/11535135",
+    "checked_on": "2026-12-20",
+    "discover": true,
+    "notes": "The researchers compared affective ratings of narrative segments collected from human participants, young adults, with ratings from five GPT models, Llama 3.1 and word-level affective norms. Each of the four narratives was rated by 40 people. Ratings of hedonic valence from the language models correlated strongly with aggregate human ratings and surpassed the lexical baseline. In a separate publicly available fMRI dataset of people listening to the same narratives, the brain networks associated with valence estimated by the language models substantially overlapped those measured using human ratings. The findings support group-average affect estimation in this setting and leave individual-level and broader demographic generalization unresolved. IEEE records 25 May 2026 as the publication date."
+  },
+  "10.1002/cae.22817": {
+    "doi": "10.1002/cae.22817",
+    "title": "Empowering Engineering Students Through Artificial Intelligence (AI): Blended Human–AI Creative Ideation Processes With ChatGPT",
+    "source": "https://upcommons.upc.edu/entities/publication/55962715-5ce9-4a8e-90f8-01a33590b120",
+    "checked_on": "2026-12-20",
+    "discover": true,
+    "notes": "A randomized controlled experiment with 51 industrial design engineering students as human participants compared creative ideation tasks completed with and without ChatGPT. Students produced 728 ideas, which were peer-assessed on measures including creativity, innovation, feasibility, complexity and overall impact, and completed a structured questionnaire. The quantitative comparison found no significant difference in creativity or innovation; students expressed broadly positive views on ideation support alongside concerns about repetitive and uniform ideas. The paper discusses benefits and limitations of AI-supported creative education for this particular student sample. The university repository records publication on 8 January 2025."
+  },
+  "10.1126/science.ads9530": {
+    "doi": "10.1126/science.ads9530",
+    "title": "Deep contrastive learning enables genome-wide virtual screening",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41505557/",
+    "checked_on": "2026-12-20",
+    "discover": true,
+    "notes": "The Science research article reports DrugCLIP, a deep contrastive learning approach for virtual screening in early drug discovery. The authors evaluate their approach against conventional computational screening methods and other learned models using established benchmarks, and report improvements in screening performance and computational efficiency. They also conduct experimental validation to establish that the approach can identify promising candidate molecules. These are findings in the reported research settings. The journal and PubMed record the article date as 8 January 2026."
   }
 }
