@@ -379,6 +379,15 @@ def relevant(p, slot):
         if LLM_REPORTING_ONLY.search(p.get('abstract','')):return False
         # Require cognition/people in title, LLM signal in title or abstract.
         text = title+' '+p.get('abstract','')[:1200]
+        # Collective dialogue simulation can model social behavior when it is
+        # evaluated against authentic conversations and independent human judgments.
+        collective_dialogue = (re.search(r'\bcollective turing tests?\b',title,re.I)
+                              and observed_comparison
+                              and re.search(r'\bauthentic human (?:conversations?|discussions?)\b',conversation_source,re.I)
+                              and re.search(r'\b(?:human participants|human raters)\b',conversation_source,re.I)
+                              and re.search(r'\b(?:identif\w*|distinguish\w*|classif\w*)\b',conversation_source,re.I)
+                              and LLM.search(text))
+        if collective_dialogue:return True
         # Internal-layer studies can model human language processing even
         # when the title only calls the model human-like. Require measured
         # reading and neural signals, not a model-only similarity analysis.
@@ -617,6 +626,16 @@ def relevant(p, slot):
         return bool((COGNITION.search(title) or LANGUAGE_COGNITION.search(title) or human_reactions or human_conversation or human_communication or human_concepts or human_affect or human_imitation or human_language_prediction or empathic_judgement or human_moral_estimation or human_lexical) and (HUMAN_SUBJECT_TITLE.search(title) or empathic_judgement or human_moral_estimation) and (PERSON_TARGET.search(text) or LANGUAGE_COGNITION.search(title) or human_reactions or human_conversation or human_communication or human_concepts or human_affect or human_imitation or human_language_prediction or empathic_judgement or human_moral_estimation or human_lexical) and (MODELLING.search(text) or empathic_judgement or human_moral_estimation or human_lexical) and LLM.search(text))
     if slot == 2:
         text = title + ' ' + p.get('abstract','')[:1400]
+        # Controlled advice-taking studies measure human trust and behavioral
+        # reliance while keeping the recommended decisions comparable.
+        explanation_reliance = (re.search(r'\bAI explanations? on trust and reliance\b',title,re.I)
+                               and observed_comparison
+                               and re.search(r'\b(?:between.subjects?|randomi[sz]ed)\b',conversation_source,re.I)
+                               and re.search(r'\bexperiment\b',conversation_source,re.I)
+                               and re.search(r'\b(?:identical|constant|same) recommendations?\b',conversation_source,re.I)
+                               and re.search(r'\b(?:behavioral|behavioural) reliance\b',conversation_source,re.I)
+                               and re.search(r'\battitudinal trust\b',conversation_source,re.I))
+        if explanation_reliance and AI.search(title):return p.get('citations',0)>=5
         # Peer evaluations of AI-assisted clinicians are measured social
         # judgments when the study actually varies AI use in human vignettes.
         clinician_perceptions = (re.search(r'\bpeer perceptions of clinicians\b',title,re.I)

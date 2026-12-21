@@ -3108,5 +3108,38 @@
     "summary": "OpenAI 分享一家财富管理公司的应用案例。该公司利用 ChatGPT 整理表单及客户沟通记录，使用 Codex 开发内部工具，并通过代理追踪邮件中的待办事项及提醒。对外材料仍由人员审核，相关使用情况亦保留记录。",
     "summary_source": "https://openai.com/business/customer-stories/abundance-wealth-counselors/",
     "kind": "合作 / 应用案例"
+  },
+  "doi:10.1038/s41598-026-62286-9": {
+    "title_zh": "集体图灵测试：大语言模型能够生成逼真的多人讨论",
+    "summary": "研究以 Reddit 上真实的人类多人讨论为对照，考察大语言模型模拟群体交流的能力。最终分析包含203名参与者的1205次判断，其中39%的判断将模型生成的讨论误认为真实人类交流。结果表明，模型生成的多人对话具有一定的表面真实性，为群体交流模拟及其有效性评估提供了实证依据。",
+    "summary_source": "https://www.nature.com/articles/s41598-026-62286-9"
+  },
+  "doi:10.1080/00140139.2026.2634115": {
+    "title_zh": "AI 解释如何影响信任与依赖：车间作业调度研究",
+    "summary": "研究招募253名专业人员及工科研究生开展组间实验。两种调度方案给出相同建议，分别呈现带简短解释的深度强化学习系统与透明的先入先出规则。前者获得更高的行为依赖度，自报信任的直接差异未达显著。实验同时改变了系统类型与解释呈现方式，结论反映这两项因素共同作用下的结果。",
+    "summary_source": "https://www.tandfonline.com/doi/full/10.1080/00140139.2026.2634115"
+  },
+  "doi:10.1038/s43246-025-01043-3": {
+    "title_zh": "利用大语言模型提取并重构材料科学文献中的知识",
+    "summary": "研究构建无机材料文献的知识提取数据集，并微调四种大语言模型，以识别材料、原料、合成方法、操作步骤和实验条件。作者在保留测试文献及其他材料领域中评估模型，在2205篇文章中提取了48925个实体。该方法为整理合成路线及构建结构化材料知识提供实践方案。",
+    "summary_source": "https://www.nature.com/articles/s43246-025-01043-3"
+  },
+  "url:https://github.com/QwenLM/qwen-code/releases/tag/v0.30.9": {
+    "title_zh": "Qwen Code 0.30.9 改进 Web Shell 与代理启动",
+    "summary": "千问代码助手新增钉钉登录支持、可选的本地代理预热机制和网页预览调试功能，并在 Web Shell 增加拉取请求查看界面。新版同时修复了请求重试退避及运行环境相关问题。",
+    "summary_source": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.9",
+    "kind": "产品发布"
+  },
+  "url:https://openai.com/business/customer-stories/qodo": {
+    "title_zh": "Qodo 使用 OpenAI 模型提升代码审查效率",
+    "summary": "OpenAI 分享代码审查平台 Qodo 的应用案例。据 Qodo 自身基准测试，GPT-5.6 较 GPT-5.5 的代码审查速度提升至1.5倍，每次审查的 token 用量约减半；升级至 GPT-6 Sol 后，用户采纳缺陷发现结果的比例相对提升约20%。这些指标来自该公司的测试与运营记录。",
+    "summary_source": "https://openai.com/business/customer-stories/qodo/",
+    "kind": "合作 / 应用案例"
+  },
+  "url:https://openai.com/index/market-beyond-your-means": {
+    "title_zh": "OpenAI 推出 ChatGPT 营销插件",
+    "summary": "OpenAI 推出 ChatGPT for Marketing，帮助团队利用客户调研、品牌规范与过往项目开展营销策划、内容制作和效果分析。插件支持连接协作及设计工具，并根据团队设置与权限获取相关工作资料。",
+    "summary_source": "https://openai.com/index/market-beyond-your-means/",
+    "kind": "产品发布"
   }
 }

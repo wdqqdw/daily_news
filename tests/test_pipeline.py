@@ -29,6 +29,29 @@ def paper(doi,title=None,**extra):
     p.update(extra);return p
 
 class SelectionTests(unittest.TestCase):
+    def test_collective_dialogue_requires_authentic_conversations_and_human_judgments(self):
+        candidate = paper('10.1/collective-dialogue','The collective Turing test: large language models can generate realistic multi-user discussions',
+                          abstract='Human participants identified authentic human conversations and LLM-generated discussions.')
+        self.assertTrue(relevant(candidate,1))
+        self.assertFalse(relevant(dict(candidate,publication_types=['Technical Report']),1))
+        for abstract in ('LLMs simulate human participants identifying authentic human conversations.',
+                         'Human participants identified discussions from two language models.',
+                         'Language models identified authentic human conversations without human raters.'):
+            self.assertFalse(relevant(dict(candidate,abstract=abstract),1))
+
+    def test_explanation_reliance_requires_measured_human_outcomes(self):
+        candidate = paper('10.1/explanation-reliance','Effects of AI explanations on trust and reliance: a study in job shop scheduling',
+                          abstract='In a between-subjects experiment, human participants received identical recommendations '
+                                   'and their behavioural reliance and attitudinal trust were measured.',citations=6)
+        self.assertTrue(relevant(candidate,2))
+        self.assertFalse(relevant(dict(candidate,citations=4),2))
+        self.assertFalse(relevant(dict(candidate,publication_types=['Review']),2))
+        for abstract in ('LLMs simulate human participants in a between-subjects experiment with identical recommendations, '
+                         'behavioural reliance and attitudinal trust.',
+                         'Human participants received identical recommendations in an experiment evaluating execution time.',
+                         'A between-subjects experiment evaluated model-generated decisions and attitudinal trust.'):
+            self.assertFalse(relevant(dict(candidate,abstract=abstract),2))
+
     def test_narrative_affect_requires_measured_human_ratings_and_neural_data(self):
         candidate = paper('10.1/narrative-affect','Evaluating Large Language Models as Substitutes for Human Affective Ratings in Naturalistic Paradigms',
                           abstract='We compared ratings from human participants of hedonic valence in narrative segments with LLM ratings '
