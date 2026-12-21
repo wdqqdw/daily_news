@@ -3427,6 +3427,42 @@
         "url:https://doi.org/10.1126/science.ads9530"
       ],
       "doi": "10.1126/science.ads9530"
+    },
+    {
+      "first_pushed": "2026-12-21",
+      "title": "The collective turing test: large language models can generate realistic multi-user discussions",
+      "url": "https://doi.org/10.1038/s41598-026-62286-9",
+      "keys": [
+        "doi:10.1038/s41598-026-62286-9",
+        "title:thecollectiveturingtestlargelanguagemodelscangeneraterealisticmultiuserdiscussions",
+        "title:集体图灵测试大语言模型能够生成逼真的多人讨论",
+        "url:https://doi.org/10.1038/s41598-026-62286-9"
+      ],
+      "doi": "10.1038/s41598-026-62286-9"
+    },
+    {
+      "first_pushed": "2026-12-21",
+      "title": "Effects of AI explanations on trust and reliance: a study in job shop scheduling",
+      "url": "https://doi.org/10.1080/00140139.2026.2634115",
+      "keys": [
+        "doi:10.1080/00140139.2026.2634115",
+        "title:ai解释如何影响信任与依赖车间作业调度研究",
+        "title:effectsofaiexplanationsontrustandrelianceastudyinjobshopscheduling",
+        "url:https://doi.org/10.1080/00140139.2026.2634115"
+      ],
+      "doi": "10.1080/00140139.2026.2634115"
+    },
+    {
+      "first_pushed": "2026-12-21",
+      "title": "Extracting and reconstructing knowledge in materials science literature using large language models",
+      "url": "https://doi.org/10.1038/s43246-025-01043-3",
+      "keys": [
+        "doi:10.1038/s43246-025-01043-3",
+        "title:extractingandreconstructingknowledgeinmaterialsscienceliteratureusinglargelanguagemodels",
+        "title:利用大语言模型提取并重构材料科学文献中的知识",
+        "url:https://doi.org/10.1038/s43246-025-01043-3"
+      ],
+      "doi": "10.1038/s43246-025-01043-3"
     }
   ],
   "news": [
@@ -7519,6 +7555,39 @@
         "title:abundancewealthcounselors使用openai工具辅助日常工作",
         "title:howasmallwealthfirmputschatgptcodexanddotstowork",
         "url:https://openai.com/business/customer-stories/abundance-wealth-counselors"
+      ],
+      "company": "OpenAI"
+    },
+    {
+      "first_pushed": "2026-12-21",
+      "title": "Qwen Code · Release v0.30.9",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.9",
+      "keys": [
+        "title:qwencode0309改进webshell与代理启动",
+        "title:qwencodereleasev0309",
+        "url:https://github.com/QwenLM/qwen-code/releases/tag/v0.30.9"
+      ],
+      "company": "Qwen"
+    },
+    {
+      "first_pushed": "2026-12-21",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "keys": [
+        "title:qodoreviewscode15xasfastwith50fewertokens",
+        "title:qodo使用openai模型提升代码审查效率",
+        "url:https://openai.com/business/customer-stories/qodo"
+      ],
+      "company": "OpenAI"
+    },
+    {
+      "first_pushed": "2026-12-21",
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "keys": [
+        "title:marketbeyondyourmeans",
+        "title:openai推出chatgpt营销插件",
+        "url:https://openai.com/index/market-beyond-your-means"
       ],
       "company": "OpenAI"
     }

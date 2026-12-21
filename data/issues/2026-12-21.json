@@ -1,0 +1,316 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T11:27:19+08:00",
+  "label": "DAILY EDITION",
+  "papers": [
+    {
+      "type": "journal-article",
+      "title": "The collective turing test: large language models can generate realistic multi-user discussions",
+      "doi": "10.1038/s41598-026-62286-9",
+      "url": "https://doi.org/10.1038/s41598-026-62286-9",
+      "journal": "Scientific Reports",
+      "publisher": "Springer Science and Business Media LLC",
+      "published": "2026-07-17",
+      "authors": "Bouleimen et al.",
+      "citations": 3,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1038%2Fs41598-026-62286-9",
+      "slot": 1,
+      "freshness": "近期研究 · 其他期刊补充",
+      "reason": "题录涉及语言模型与人的认知、行为或神经表征，适合追踪 LLM 对人的理解与建模。",
+      "evidence": "检索时间：2026-12-21；来源：Crossref；引用数 3，距发表 157 天。优先匹配期刊品牌与主题，再考虑新近程度和引用。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。",
+      "summary": "研究以 Reddit 上真实的人类多人讨论为对照，考察大语言模型模拟群体交流的能力。最终分析包含203名参与者的1205次判断，其中39%的判断将模型生成的讨论误认为真实人类交流。结果表明，模型生成的多人对话具有一定的表面真实性，为群体交流模拟及其有效性评估提供了实证依据。",
+      "tag": "认知与行为建模",
+      "ranking_score": 5.4129,
+      "title_zh": "集体图灵测试：大语言模型能够生成逼真的多人讨论",
+      "summary_source": "https://www.nature.com/articles/s41598-026-62286-9",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "type": "journal-article",
+      "title": "Effects of AI explanations on trust and reliance: a study in job shop scheduling",
+      "doi": "10.1080/00140139.2026.2634115",
+      "url": "https://doi.org/10.1080/00140139.2026.2634115",
+      "journal": "Ergonomics",
+      "publisher": "Informa UK Limited",
+      "published": "2026-03-11",
+      "authors": "Saßmannshausen et al.",
+      "citations": 6,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1080%2F00140139.2026.2634115",
+      "slot": 2,
+      "freshness": "延伸阅读 · 较早发表",
+      "reason": "使用人工智能研究人的认知、行为或脑机制，综合主题匹配、引用数与发表时间入选。",
+      "evidence": "检索时间：2026-12-21；来源：Crossref；引用数 6，距发表 285 天。评分依据公开题录、引用总数与发表时间。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。",
+      "summary": "研究招募253名专业人员及工科研究生开展组间实验。两种调度方案给出相同建议，分别呈现带简短解释的深度强化学习系统与透明的先入先出规则。前者获得更高的行为依赖度，自报信任的直接差异未达显著。实验同时改变了系统类型与解释呈现方式，结论反映这两项因素共同作用下的结果。",
+      "tag": "研究人的人工智能工作",
+      "ranking_score": 6.4536,
+      "title_zh": "AI 解释如何影响信任与依赖：车间作业调度研究",
+      "summary_source": "https://www.tandfonline.com/doi/full/10.1080/00140139.2026.2634115",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "type": "journal-article",
+      "title": "Extracting and reconstructing knowledge in materials science literature using large language models",
+      "doi": "10.1038/s43246-025-01043-3",
+      "url": "https://doi.org/10.1038/s43246-025-01043-3",
+      "journal": "Communications Materials",
+      "publisher": "Springer Science and Business Media LLC",
+      "published": "2026-01-08",
+      "authors": "Li et al.",
+      "citations": 17,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1038%2Fs43246-025-01043-3",
+      "publication_types": [],
+      "slot": 3,
+      "freshness": "延伸阅读 · 较早发表",
+      "reason": "本次跨领域候选中热度评分最高的未读研究：公开记录 17 次引用，约 1.47 次 / 月。",
+      "evidence": "检索时间：2026-12-21；来源：Crossref；引用数 17，距发表 347 天。评分依据公开题录、引用总数与发表时间。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。",
+      "summary": "研究构建无机材料文献的知识提取数据集，并微调四种大语言模型，以识别材料、原料、合成方法、操作步骤和实验条件。作者在保留测试文献及其他材料领域中评估模型，在2205篇文章中提取了48925个实体。该方法为整理合成路线及构建结构化材料知识提供实践方案。",
+      "tag": "跨学科 / 引用热度",
+      "ranking_score": 5.6754,
+      "title_zh": "利用大语言模型提取并重构材料科学文献中的知识",
+      "summary_source": "https://www.nature.com/articles/s43246-025-01043-3",
+      "summary_method": "人工核对公开原文"
+    }
+  ],
+  "news": [
+    {
+      "company": "Qwen",
+      "kind": "产品发布",
+      "published": "2026-12-20",
+      "title": "Qwen Code · Release v0.30.9",
+      "summary": "千问代码助手新增钉钉登录支持、可选的本地代理预热机制和网页预览调试功能，并在 Web Shell 增加拉取请求查看界面。新版同时修复了请求重试退避及运行环境相关问题。",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.9",
+      "source_feed": "https://github.com/QwenLM/qwen-code/releases.atom",
+      "title_zh": "Qwen Code 0.30.9 改进 Web Shell 与代理启动",
+      "summary_source": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.9",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "company": "OpenAI",
+      "kind": "合作 / 应用案例",
+      "published": "2026-12-18",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "summary": "OpenAI 分享代码审查平台 Qodo 的应用案例。据 Qodo 自身基准测试，GPT-5.6 较 GPT-5.5 的代码审查速度提升至1.5倍，每次审查的 token 用量约减半；升级至 GPT-6 Sol 后，用户采纳缺陷发现结果的比例相对提升约20%。这些指标来自该公司的测试与运营记录。",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "source_feed": "https://openai.com/news/rss.xml",
+      "title_zh": "Qodo 使用 OpenAI 模型提升代码审查效率",
+      "summary_source": "https://openai.com/business/customer-stories/qodo/",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "company": "OpenAI",
+      "kind": "产品发布",
+      "published": "2026-12-18",
+      "title": "Market beyond your means",
+      "summary": "OpenAI 推出 ChatGPT for Marketing，帮助团队利用客户调研、品牌规范与过往项目开展营销策划、内容制作和效果分析。插件支持连接协作及设计工具，并根据团队设置与权限获取相关工作资料。",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "source_feed": "https://openai.com/news/rss.xml",
+      "title_zh": "OpenAI 推出 ChatGPT 营销插件",
+      "summary_source": "https://openai.com/index/market-beyond-your-means/",
+      "summary_method": "人工核对公开原文"
+    }
+  ],
+  "notices": [
+    "本期有 1 个来源暂时不可用，内容来自其余可用来源。"
+  ],
+  "sources": [
+    {
+      "source": "Human decision models",
+      "ok": true,
+      "items": 124
+    },
+    {
+      "source": "AI human judgement",
+      "ok": true,
+      "items": 83
+    },
+    {
+      "source": "AI personality correlations",
+      "ok": true,
+      "items": 79
+    },
+    {
+      "source": "LLM human modelling",
+      "ok": true,
+      "items": 76
+    },
+    {
+      "source": "Human reasoning models",
+      "ok": true,
+      "items": 82
+    },
+    {
+      "source": "LLM human memory",
+      "ok": true,
+      "items": 100
+    },
+    {
+      "source": "AI cognitive strategies",
+      "ok": true,
+      "items": 64
+    },
+    {
+      "source": "Human visual representations",
+      "ok": true,
+      "items": 119
+    },
+    {
+      "source": "Human concept formation",
+      "ok": true,
+      "items": 104
+    },
+    {
+      "source": "Indexed LLM human research",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "source": "Human sentence representations",
+      "ok": true,
+      "items": 102
+    },
+    {
+      "source": "LLM social norms",
+      "ok": true,
+      "items": 72
+    },
+    {
+      "source": "LLM belief modelling",
+      "ok": true,
+      "items": 94
+    },
+    {
+      "source": "LLM human concepts",
+      "ok": true,
+      "items": 111
+    },
+    {
+      "source": "LLM social experiments",
+      "ok": true,
+      "items": 71
+    },
+    {
+      "source": "AI human empathy",
+      "ok": true,
+      "items": 74
+    },
+    {
+      "source": "LLM cognition",
+      "ok": true,
+      "items": 85
+    },
+    {
+      "source": "AI human behaviour",
+      "ok": true,
+      "items": 75
+    },
+    {
+      "source": "Human interaction",
+      "ok": true,
+      "items": 69
+    },
+    {
+      "source": "AI human cognition impact",
+      "ok": true,
+      "items": 80
+    },
+    {
+      "source": "LLM brain alignment",
+      "ok": true,
+      "items": 91
+    },
+    {
+      "source": "AI human decisions",
+      "ok": true,
+      "items": 118
+    },
+    {
+      "source": "AI personality prediction",
+      "ok": true,
+      "items": 119
+    },
+    {
+      "source": "LLM personality inference",
+      "ok": true,
+      "items": 55
+    },
+    {
+      "source": "Neural models of cognition",
+      "ok": true,
+      "items": 140
+    },
+    {
+      "source": "Human representational alignment",
+      "ok": true,
+      "items": 73
+    },
+    {
+      "source": "LLM social reaction prediction",
+      "ok": true,
+      "items": 76
+    },
+    {
+      "source": "News OpenAI",
+      "ok": true,
+      "items": 50
+    },
+    {
+      "source": "News Google DeepMind",
+      "ok": true,
+      "items": 11
+    },
+    {
+      "source": "News NVIDIA",
+      "ok": true,
+      "items": 18
+    },
+    {
+      "source": "News Microsoft Research",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "source": "Cross-discipline annual citations",
+      "ok": true,
+      "items": 73
+    },
+    {
+      "source": "Page https://www.anthropic.com/news",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "source": "Page https://deepseek.com/en/news/",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "source": "News Qwen",
+      "ok": true,
+      "items": 4
+    },
+    {
+      "source": "Cross-discipline recent citations",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "source": "Page https://api-docs.deepseek.com/news/",
+      "ok": false,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "Indexed AI human research",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "source": "Verified full-text methods",
+      "ok": true,
+      "items": 3
+    }
+  ],
+  "candidate_count": 1994
+}
