@@ -200,5 +200,10 @@
     "published": "2026-05-25",
     "source": "https://ieeexplore.ieee.org/abstract/document/11535135",
     "reason": "IEEE Xplore explicitly supplies Date of Publication 25 May 2026; Crossref only records the later July 2026 issue month."
+  },
+  "10.1111/cogs.70106": {
+    "published": "2025-09-01",
+    "source": "https://onlinelibrary.wiley.com/doi/10.1111/cogs.70106",
+    "reason": "The Wiley version of record explicitly gives first publication on 1 September 2025. Crossref deposits the month without the exact day."
   }
 }

@@ -3141,5 +3141,32 @@
     "summary": "OpenAI 推出 ChatGPT for Marketing，帮助团队利用客户调研、品牌规范与过往项目开展营销策划、内容制作和效果分析。插件支持连接协作及设计工具，并根据团队设置与权限获取相关工作资料。",
     "summary_source": "https://openai.com/index/market-beyond-your-means/",
     "kind": "产品发布"
+  },
+  "doi:10.1038/s41562-025-02360-w": {
+    "title_zh": "多模态大语言模型能够作出与人类判断相近的情境化仇恨言论评估",
+    "summary": "研究通过联合实验，将多模态大语言模型对不同情境下社交媒体帖文的评估与1854名人类参与者的判断比较。能力较强的模型能够再现人类判断对语境的敏感性，但实验仍发现与人口属性及词汇相关的系统性偏差，尤其在较小模型中。结果有助于评估模型对社会情境及人类判断的理解边界。",
+    "summary_source": "https://www.nature.com/articles/s41562-025-02360-w"
+  },
+  "doi:10.1111/cogs.70106": {
+    "title_zh": "大语言模型能否模拟人类口语对话？",
+    "summary": "研究比较 Switchboard 真实电话对话语料与四种大语言模型生成的六组对话，并邀请741名参与者辨别短片段、340名参与者辨别长片段。生成对话往往具有更长的发言轮次、过高的语言一致性，且在协调信号、开场和结束方式上与人类表现不同。研究说明利用语言模型模拟人际口语交流仍需实证验证。",
+    "summary_source": "https://onlinelibrary.wiley.com/doi/10.1111/cogs.70106"
+  },
+  "doi:10.1038/s41467-025-67998-6": {
+    "title_zh": "贝叶斯教学提升大语言模型的概率推理能力",
+    "summary": "研究考察大语言模型在用户偏好等信息不确定时更新信念的能力，并利用规范贝叶斯模型产生的预测数据开展监督训练。实验表明，这种训练能够改善模型在交互任务中的概率更新表现，并在未直接训练的新任务中体现一定的泛化能力。研究为提升模型在不确定情境下的推理提供了方法。",
+    "summary_source": "https://www.nature.com/articles/s41467-025-67998-6"
+  },
+  "url:https://openai.com/index/voyager": {
+    "title_zh": "OpenAI 推出 Voyager 计划及首个预览模型 GPT-Ada",
+    "summary": "OpenAI 宣布面向部分企业和研究机构开放 Voyager 合作计划，首个提供的模型为 GPT-Ada。公司介绍了芯片设计、计算效率优化、软件开发、动画游戏和机器人等方向的早期测试与合作成果，相关能力尚处于逐步开放和评估阶段。",
+    "summary_source": "https://openai.com/index/voyager/",
+    "kind": "产品发布"
+  },
+  "url:https://openai.com/index/gpt-ada-physics": {
+    "title_zh": "OpenAI 介绍 GPT-Ada 辅助理论物理研究的进展",
+    "summary": "OpenAI 介绍两项研究人员使用 GPT-Ada 开展的理论物理工作，包括构建较简洁的 M 理论宇宙加速膨胀模型，以及探索在连续时间和空间格点框架下模拟标准模型的方法。两项结果目前以预印本形式公布，仍有待进一步学术检验。",
+    "summary_source": "https://openai.com/index/gpt-ada-physics/",
+    "kind": "研究 / 公司动态"
   }
 }

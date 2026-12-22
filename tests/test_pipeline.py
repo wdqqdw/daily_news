@@ -29,6 +29,28 @@ def paper(doi,title=None,**extra):
     p.update(extra);return p
 
 class SelectionTests(unittest.TestCase):
+    def test_contextual_moderation_judgment_requires_observed_human_evaluations(self):
+        candidate = paper('10.1/contextual-judgment','Multimodal large language models can make context-sensitive hate speech evaluations aligned with human judgement',
+                          abstract='Conjoint experiments compared model evaluations with human judgments collected from human participants.')
+        self.assertTrue(relevant(candidate,1))
+        self.assertFalse(relevant(dict(candidate,publication_types=['Review']),1))
+        for abstract in ('Conjoint experiments simulate human participants with model-generated judgments.',
+                         'Human participants discussed moderation without a model comparison.',
+                         'Conjoint experiments compared evaluations from different language models.'):
+            self.assertFalse(relevant(dict(candidate,abstract=abstract),1))
+
+    def test_spoken_dialogue_requires_recorded_conversations_and_human_judges(self):
+        candidate = paper('10.1/spoken-dialogue','Can Large Language Models Simulate Spoken Human Conversations?',
+                          abstract='The study compared transcripts of human telephone conversations and language model output, '
+                                   'measured syntactic alignment, and asked human participants to distinguish the transcripts.',citations=11)
+        self.assertTrue(relevant(candidate,2))
+        self.assertFalse(relevant(dict(candidate,citations=4),2))
+        self.assertFalse(relevant(dict(candidate,publication_types=['Technical Report']),2))
+        for abstract in ('LLMs simulate human participants to distinguish transcripts of human telephone conversations and syntactic alignment.',
+                         'Human participants distinguish synthetic transcripts without recorded human conversations.',
+                         'LLMs measured syntactic alignment in transcripts of human telephone conversations without human ratings.'):
+            self.assertFalse(relevant(dict(candidate,abstract=abstract),2))
+
     def test_collective_dialogue_requires_authentic_conversations_and_human_judgments(self):
         candidate = paper('10.1/collective-dialogue','The collective Turing test: large language models can generate realistic multi-user discussions',
                           abstract='Human participants identified authentic human conversations and LLM-generated discussions.')

@@ -379,6 +379,15 @@ def relevant(p, slot):
         if LLM_REPORTING_ONLY.search(p.get('abstract','')):return False
         # Require cognition/people in title, LLM signal in title or abstract.
         text = title+' '+p.get('abstract','')[:1200]
+        # Context-sensitive moderation judgments can reveal how models approximate
+        # people's social evaluations when tested against actual human ratings.
+        contextual_judgment = (re.search(r'\bcontext.sensitive hate speech evaluations?\b',title,re.I)
+                               and observed_comparison
+                               and re.search(r'\bconjoint experiments?\b',conversation_source,re.I)
+                               and re.search(r'\b(?:human judgments?|human judgements?|human evaluations?)\b',conversation_source,re.I)
+                               and re.search(r'\b(?:compar\w*|benchmark\w*)\b',conversation_source,re.I)
+                               and LLM.search(text))
+        if contextual_judgment:return True
         # Collective dialogue simulation can model social behavior when it is
         # evaluated against authentic conversations and independent human judgments.
         collective_dialogue = (re.search(r'\bcollective turing tests?\b',title,re.I)
@@ -626,6 +635,16 @@ def relevant(p, slot):
         return bool((COGNITION.search(title) or LANGUAGE_COGNITION.search(title) or human_reactions or human_conversation or human_communication or human_concepts or human_affect or human_imitation or human_language_prediction or empathic_judgement or human_moral_estimation or human_lexical) and (HUMAN_SUBJECT_TITLE.search(title) or empathic_judgement or human_moral_estimation) and (PERSON_TARGET.search(text) or LANGUAGE_COGNITION.search(title) or human_reactions or human_conversation or human_communication or human_concepts or human_affect or human_imitation or human_language_prediction or empathic_judgement or human_moral_estimation or human_lexical) and (MODELLING.search(text) or empathic_judgement or human_moral_estimation or human_lexical) and LLM.search(text))
     if slot == 2:
         text = title + ' ' + p.get('abstract','')[:1400]
+        # Spoken-conversation comparisons study human interaction behavior using
+        # recorded speech and independent human judgments of the transcripts.
+        spoken_dialogue = (re.search(r'\bspoken human conversations?\b',title,re.I)
+                           and observed_comparison
+                           and re.search(r'\b(?:human telephone conversations?|recorded human conversations?)\b',conversation_source,re.I)
+                           and re.search(r'\btranscripts?\b',conversation_source,re.I)
+                           and re.search(r'\b(?:human judges|human raters|human participants)\b',conversation_source,re.I)
+                           and re.search(r'\b(?:syntactic|lexical|conceptual) alignment\b',conversation_source,re.I)
+                           and re.search(r'\b(?:distinguish\w*|identif\w*)\b',conversation_source,re.I))
+        if spoken_dialogue and LLM.search(text):return p.get('citations',0)>=5
         # Controlled advice-taking studies measure human trust and behavioral
         # reliance while keeping the recommended decisions comparable.
         explanation_reliance = (re.search(r'\bAI explanations? on trust and reliance\b',title,re.I)
