@@ -3463,6 +3463,42 @@
         "url:https://doi.org/10.1038/s43246-025-01043-3"
       ],
       "doi": "10.1038/s43246-025-01043-3"
+    },
+    {
+      "first_pushed": "2026-12-22",
+      "title": "Multimodal large language models can make context-sensitive hate speech evaluations aligned with human judgement",
+      "url": "https://doi.org/10.1038/s41562-025-02360-w",
+      "keys": [
+        "doi:10.1038/s41562-025-02360-w",
+        "title:multimodallargelanguagemodelscanmakecontextsensitivehatespeechevaluationsalignedwithhumanjudgement",
+        "title:多模态大语言模型能够作出与人类判断相近的情境化仇恨言论评估",
+        "url:https://doi.org/10.1038/s41562-025-02360-w"
+      ],
+      "doi": "10.1038/s41562-025-02360-w"
+    },
+    {
+      "first_pushed": "2026-12-22",
+      "title": "Can Large Language Models Simulate Spoken Human Conversations?",
+      "url": "https://doi.org/10.1111/cogs.70106",
+      "keys": [
+        "doi:10.1111/cogs.70106",
+        "title:canlargelanguagemodelssimulatespokenhumanconversations",
+        "title:大语言模型能否模拟人类口语对话",
+        "url:https://doi.org/10.1111/cogs.70106"
+      ],
+      "doi": "10.1111/cogs.70106"
+    },
+    {
+      "first_pushed": "2026-12-22",
+      "title": "Bayesian teaching enables probabilistic reasoning in large language models",
+      "url": "https://doi.org/10.1038/s41467-025-67998-6",
+      "keys": [
+        "doi:10.1038/s41467-025-67998-6",
+        "title:bayesianteachingenablesprobabilisticreasoninginlargelanguagemodels",
+        "title:贝叶斯教学提升大语言模型的概率推理能力",
+        "url:https://doi.org/10.1038/s41467-025-67998-6"
+      ],
+      "doi": "10.1038/s41467-025-67998-6"
     }
   ],
   "news": [
@@ -7588,6 +7624,28 @@
         "title:marketbeyondyourmeans",
         "title:openai推出chatgpt营销插件",
         "url:https://openai.com/index/market-beyond-your-means"
+      ],
+      "company": "OpenAI"
+    },
+    {
+      "first_pushed": "2026-12-22",
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "keys": [
+        "title:introducingopenaivoyager",
+        "title:openai推出voyager计划及首个预览模型gptada",
+        "url:https://openai.com/index/voyager"
+      ],
+      "company": "OpenAI"
+    },
+    {
+      "first_pushed": "2026-12-22",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "keys": [
+        "title:gptadahelpsphysicistsmakeprogressondecadesoldproblems",
+        "title:openai介绍gptada辅助理论物理研究的进展",
+        "url:https://openai.com/index/gpt-ada-physics"
       ],
       "company": "OpenAI"
     }

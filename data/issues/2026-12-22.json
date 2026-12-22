@@ -1,0 +1,305 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T13:01:32+08:00",
+  "label": "DAILY EDITION",
+  "papers": [
+    {
+      "type": "journal-article",
+      "title": "Multimodal large language models can make context-sensitive hate speech evaluations aligned with human judgement",
+      "doi": "10.1038/s41562-025-02360-w",
+      "url": "https://doi.org/10.1038/s41562-025-02360-w",
+      "journal": "Nature Human Behaviour",
+      "publisher": "Springer Science and Business Media LLC",
+      "published": "2025-12-15",
+      "authors": "Davidson",
+      "citations": 5,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1038%2Fs41562-025-02360-w",
+      "slot": 1,
+      "freshness": "延伸阅读 · 较早发表",
+      "reason": "题录涉及语言模型与人的认知、行为或神经表征，适合追踪 LLM 对人的理解与建模。",
+      "evidence": "检索时间：2026-12-22；来源：Crossref；引用数 5，距发表 372 天。优先匹配期刊品牌与主题，再考虑新近程度和引用。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。",
+      "summary": "研究通过联合实验，将多模态大语言模型对不同情境下社交媒体帖文的评估与1854名人类参与者的判断比较。能力较强的模型能够再现人类判断对语境的敏感性，但实验仍发现与人口属性及词汇相关的系统性偏差，尤其在较小模型中。结果有助于评估模型对社会情境及人类判断的理解边界。",
+      "tag": "认知与行为建模",
+      "ranking_score": 6.7551,
+      "title_zh": "多模态大语言模型能够作出与人类判断相近的情境化仇恨言论评估",
+      "summary_source": "https://www.nature.com/articles/s41562-025-02360-w",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "type": "journal-article",
+      "title": "Can Large Language Models Simulate Spoken Human Conversations?",
+      "doi": "10.1111/cogs.70106",
+      "url": "https://doi.org/10.1111/cogs.70106",
+      "journal": "Cognitive Science",
+      "publisher": "Wiley",
+      "published": "2025-09-01",
+      "authors": "Mayor et al.",
+      "citations": 11,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1111%2Fcogs.70106",
+      "publication_date_source": "https://onlinelibrary.wiley.com/doi/10.1111/cogs.70106",
+      "slot": 2,
+      "freshness": "延伸阅读 · 较早发表",
+      "reason": "使用人工智能研究人的认知、行为或脑机制，综合主题匹配、引用数与发表时间入选。",
+      "evidence": "检索时间：2026-12-22；来源：Crossref；引用数 11，距发表 477 天。评分依据公开题录、引用总数与发表时间。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。发表日期已按经来源核实的首次在线日期校正。",
+      "summary": "研究比较 Switchboard 真实电话对话语料与四种大语言模型生成的六组对话，并邀请741名参与者辨别短片段、340名参与者辨别长片段。生成对话往往具有更长的发言轮次、过高的语言一致性，且在协调信号、开场和结束方式上与人类表现不同。研究说明利用语言模型模拟人际口语交流仍需实证验证。",
+      "tag": "研究人的人工智能工作",
+      "ranking_score": 8.6667,
+      "title_zh": "大语言模型能否模拟人类口语对话？",
+      "summary_source": "https://onlinelibrary.wiley.com/doi/10.1111/cogs.70106",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "type": "journal-article",
+      "title": "Bayesian teaching enables probabilistic reasoning in large language models",
+      "doi": "10.1038/s41467-025-67998-6",
+      "url": "https://doi.org/10.1038/s41467-025-67998-6",
+      "journal": "Nature Communications",
+      "publisher": "Springer Science and Business Media LLC",
+      "published": "2026-01-07",
+      "authors": "Qiu et al.",
+      "citations": 14,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1038%2Fs41467-025-67998-6",
+      "publication_types": [],
+      "slot": 3,
+      "freshness": "延伸阅读 · 较早发表",
+      "reason": "本次跨领域候选中热度评分最高的未读研究：公开记录 14 次引用，约 1.2 次 / 月。",
+      "evidence": "检索时间：2026-12-22；来源：Crossref；引用数 14，距发表 349 天。评分依据公开题录、引用总数与发表时间。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。",
+      "summary": "研究考察大语言模型在用户偏好等信息不确定时更新信念的能力，并利用规范贝叶斯模型产生的预测数据开展监督训练。实验表明，这种训练能够改善模型在交互任务中的概率更新表现，并在未直接训练的新任务中体现一定的泛化能力。研究为提升模型在不确定情境下的推理提供了方法。",
+      "tag": "跨学科 / 引用热度",
+      "ranking_score": 5.15,
+      "title_zh": "贝叶斯教学提升大语言模型的概率推理能力",
+      "summary_source": "https://www.nature.com/articles/s41467-025-67998-6",
+      "summary_method": "人工核对公开原文"
+    }
+  ],
+  "news": [
+    {
+      "company": "OpenAI",
+      "kind": "产品发布",
+      "published": "2026-12-21",
+      "title": "Introducing OpenAI Voyager",
+      "summary": "OpenAI 宣布面向部分企业和研究机构开放 Voyager 合作计划，首个提供的模型为 GPT-Ada。公司介绍了芯片设计、计算效率优化、软件开发、动画游戏和机器人等方向的早期测试与合作成果，相关能力尚处于逐步开放和评估阶段。",
+      "url": "https://openai.com/index/voyager",
+      "source_feed": "https://openai.com/news/rss.xml",
+      "title_zh": "OpenAI 推出 Voyager 计划及首个预览模型 GPT-Ada",
+      "summary_source": "https://openai.com/index/voyager/",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "company": "OpenAI",
+      "kind": "研究 / 公司动态",
+      "published": "2026-12-21",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "summary": "OpenAI 介绍两项研究人员使用 GPT-Ada 开展的理论物理工作，包括构建较简洁的 M 理论宇宙加速膨胀模型，以及探索在连续时间和空间格点框架下模拟标准模型的方法。两项结果目前以预印本形式公布，仍有待进一步学术检验。",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "source_feed": "https://openai.com/news/rss.xml",
+      "title_zh": "OpenAI 介绍 GPT-Ada 辅助理论物理研究的进展",
+      "summary_source": "https://openai.com/index/gpt-ada-physics/",
+      "summary_method": "人工核对公开原文"
+    }
+  ],
+  "notices": [
+    "本期有 1 个来源暂时不可用，内容来自其余可用来源。"
+  ],
+  "sources": [
+    {
+      "source": "Human decision models",
+      "ok": true,
+      "items": 124
+    },
+    {
+      "source": "AI human judgement",
+      "ok": true,
+      "items": 83
+    },
+    {
+      "source": "AI personality correlations",
+      "ok": true,
+      "items": 78
+    },
+    {
+      "source": "AI cognitive strategies",
+      "ok": true,
+      "items": 64
+    },
+    {
+      "source": "LLM human modelling",
+      "ok": true,
+      "items": 75
+    },
+    {
+      "source": "Human reasoning models",
+      "ok": true,
+      "items": 84
+    },
+    {
+      "source": "LLM human memory",
+      "ok": true,
+      "items": 100
+    },
+    {
+      "source": "LLM human concepts",
+      "ok": true,
+      "items": 110
+    },
+    {
+      "source": "Human visual representations",
+      "ok": true,
+      "items": 119
+    },
+    {
+      "source": "Human concept formation",
+      "ok": true,
+      "items": 104
+    },
+    {
+      "source": "Human sentence representations",
+      "ok": true,
+      "items": 101
+    },
+    {
+      "source": "LLM social norms",
+      "ok": true,
+      "items": 73
+    },
+    {
+      "source": "LLM social experiments",
+      "ok": true,
+      "items": 72
+    },
+    {
+      "source": "AI human empathy",
+      "ok": true,
+      "items": 74
+    },
+    {
+      "source": "LLM belief modelling",
+      "ok": true,
+      "items": 94
+    },
+    {
+      "source": "LLM cognition",
+      "ok": true,
+      "items": 85
+    },
+    {
+      "source": "AI human behaviour",
+      "ok": true,
+      "items": 75
+    },
+    {
+      "source": "AI human cognition impact",
+      "ok": true,
+      "items": 79
+    },
+    {
+      "source": "LLM brain alignment",
+      "ok": true,
+      "items": 91
+    },
+    {
+      "source": "AI human decisions",
+      "ok": true,
+      "items": 118
+    },
+    {
+      "source": "Human interaction",
+      "ok": true,
+      "items": 70
+    },
+    {
+      "source": "LLM personality inference",
+      "ok": true,
+      "items": 55
+    },
+    {
+      "source": "LLM social reaction prediction",
+      "ok": true,
+      "items": 76
+    },
+    {
+      "source": "Human representational alignment",
+      "ok": true,
+      "items": 73
+    },
+    {
+      "source": "Neural models of cognition",
+      "ok": true,
+      "items": 138
+    },
+    {
+      "source": "AI personality prediction",
+      "ok": true,
+      "items": 119
+    },
+    {
+      "source": "Indexed LLM human research",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "source": "News OpenAI",
+      "ok": true,
+      "items": 53
+    },
+    {
+      "source": "News Google DeepMind",
+      "ok": true,
+      "items": 11
+    },
+    {
+      "source": "News NVIDIA",
+      "ok": true,
+      "items": 18
+    },
+    {
+      "source": "News Microsoft Research",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "source": "News Qwen",
+      "ok": true,
+      "items": 4
+    },
+    {
+      "source": "Page https://www.anthropic.com/news",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "source": "Page https://deepseek.com/en/news/",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "source": "Cross-discipline annual citations",
+      "ok": true,
+      "items": 73
+    },
+    {
+      "source": "Cross-discipline recent citations",
+      "ok": true,
+      "items": 8
+    },
+    {
+      "source": "Page https://api-docs.deepseek.com/news/",
+      "ok": false,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "Indexed AI human research",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "source": "Verified full-text methods",
+      "ok": true,
+      "items": 3
+    }
+  ],
+  "candidate_count": 1990
+}
