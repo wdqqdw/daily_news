@@ -635,6 +635,16 @@ def relevant(p, slot):
         return bool((COGNITION.search(title) or LANGUAGE_COGNITION.search(title) or human_reactions or human_conversation or human_communication or human_concepts or human_affect or human_imitation or human_language_prediction or empathic_judgement or human_moral_estimation or human_lexical) and (HUMAN_SUBJECT_TITLE.search(title) or empathic_judgement or human_moral_estimation) and (PERSON_TARGET.search(text) or LANGUAGE_COGNITION.search(title) or human_reactions or human_conversation or human_communication or human_concepts or human_affect or human_imitation or human_language_prediction or empathic_judgement or human_moral_estimation or human_lexical) and (MODELLING.search(text) or empathic_judgement or human_moral_estimation or human_lexical) and LLM.search(text))
     if slot == 2:
         text = title + ' ' + p.get('abstract','')[:1400]
+        # Advice-source experiments measure people's adoption of AI advice
+        # under randomized human versus AI labels, not model-only outcomes.
+        labelled_advice = (re.search(r'\b(?:advice source|AI advice|trustworthy as human experts)\b',title,re.I)
+                           and observed_comparison
+                           and re.search(r'\b(?:randomi[sz]ed|randomly assigned)\b',conversation_source,re.I)
+                           and re.search(r'\bexperiment\b',conversation_source,re.I)
+                           and re.search(r'\b(?:labelled|labeled)\b',conversation_source,re.I)
+                           and re.search(r'\bhuman experts?\b',conversation_source,re.I)
+                           and re.search(r'\bweight of advice\b',conversation_source,re.I))
+        if labelled_advice and AI.search(text):return p.get('citations',0)>=5
         # Spoken-conversation comparisons study human interaction behavior using
         # recorded speech and independent human judgments of the transcripts.
         spoken_dialogue = (re.search(r'\bspoken human conversations?\b',title,re.I)

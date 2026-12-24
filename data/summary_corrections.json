@@ -3168,5 +3168,44 @@
     "summary": "OpenAI 介绍两项研究人员使用 GPT-Ada 开展的理论物理工作，包括构建较简洁的 M 理论宇宙加速膨胀模型，以及探索在连续时间和空间格点框架下模拟标准模型的方法。两项结果目前以预印本形式公布，仍有待进一步学术检验。",
     "summary_source": "https://openai.com/index/gpt-ada-physics/",
     "kind": "研究 / 公司动态"
+  },
+  "doi:10.1080/12460125.2025.2594620": {
+    "title_zh": "人工智能与人类专家同样值得信任吗？建议来源及技术认知在组织决策中的作用",
+    "summary": "研究通过预注册随机实验采集403名参与者的1209次决策观察，比较标注为 AI 或人类专家的建议对初始判断的影响。两组建议采纳权重差异未达统计显著。对 AI 技术更加了解、对其影响评价更加积极的参与者往往给予 AI 建议更高权重。研究考察的是建议来源标签及个体差异对决策行为的影响。",
+    "summary_source": "https://www.tandfonline.com/doi/full/10.1080/12460125.2025.2594620"
+  },
+  "doi:10.1038/s41586-026-10506-7": {
+    "title_zh": "国家媒体管控对大语言模型的影响",
+    "summary": "研究通过六项分析考察媒体环境、训练数据和大语言模型输出之间的关系。作者开展跨国多语言审计、训练语料分析及开放权重模型的对照训练实验，发现输入语料能够影响模型对相关机构与人物的回答倾向，商业模型的回答也因提问语言而有所差异。跨国分析提供的是相关性证据。",
+    "summary_source": "https://www.nature.com/articles/s41586-026-10506-7"
+  },
+  "url:https://openai.com/index/animating-worlds": {
+    "title_zh": "OpenAI 展示 GPT-Ada 辅助制作可编辑动画",
+    "summary": "OpenAI 展示 Voyager 计划中 GPT-Ada 辅助艺术家创建动画的早期案例。模型通过编程和专业三维工具生成角色、环境与镜头，创作者可以独立调整各部分，包括光照、表演时序及场景构图。这些展示着重于可持续编辑的动画制作流程。",
+    "summary_source": "https://openai.com/index/animating-worlds/",
+    "kind": "研究 / 公司动态"
+  },
+  "url:https://github.com/QwenLM/qwen-code/releases/tag/v0.31.0": {
+    "title_zh": "Qwen Code 0.31.0 改进托管代理及会话搜索",
+    "summary": "千问代码助手发布新版本，托管模式新增可选 MySQL 数据库、扩展渠道支持及全文会话搜索，并改进代理并发和弱网络恢复。自动审批模式下，读取活动工作区之外的路径需要人工确认。",
+    "summary_source": "https://github.com/QwenLM/qwen-code/releases/tag/v0.31.0",
+    "kind": "产品发布"
+  },
+  "url:https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents": {
+    "title_zh": "Google DeepMind 发布面向 AI 代理的实时安全监督进展",
+    "summary": "Google DeepMind 分享安全监督代理的初步评估及技术白皮书。系统通过确定性安全规则、选择性 AI 判断与现有安全工具检查代理拟执行的动作，降低提示注入等风险。公司称相关防护正在逐步应用于 Antigravity 和 Gemini 部分功能。",
+    "summary_source": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "kind": "技术报告"
+  },
+  "url:https://openai.com/index/chatgpt-financial-services-updates": {
+    "title_zh": "OpenAI 更新金融服务版 ChatGPT",
+    "summary": "OpenAI 将 GPT-6.3 Astra 的推理与金融信息检索能力用于金融服务版 ChatGPT，新增公司筛选工具、LSEG 一致预期数据和 Grata 私营企业数据连接，并改进跨文档分析及办公软件协同，面向金融专业人员的工作流程。",
+    "summary_source": "https://openai.com/index/chatgpt-financial-services-updates/",
+    "kind": "产品发布"
+  },
+  "doi:10.1073/pnas.2521811123": {
+    "title_zh": "人工智能模型能够预测并协同调节人类记忆搜索",
+    "summary": "研究利用语义流畅性任务，比较大语言模型与人类预测者跟踪他人语义记忆搜索轨迹的能力。该任务中模型对人类后续词语的预测优于其他人类预测者；协作实验还发现模型伙伴能够影响人的记忆检索过程。研究为设计理解并支持人类认知过程的 AI 伙伴提供了实证依据。",
+    "summary_source": "https://api.crossref.org/works/10.1073%2Fpnas.2521811123"
   }
 }

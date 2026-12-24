@@ -1130,5 +1130,29 @@
     "checked_on": "2026-12-22",
     "discover": true,
     "notes": "The authors study how large language models update uncertain beliefs in interactive tasks including recommendation of flights under unknown user preferences. They compare model behavior with normative probabilistic inference and introduce a supervised training approach in which models learn from Bayesian predictions. Experiments show substantially improved belief updating after training, with improved probabilistic reasoning transferring to tasks outside the original training setting. The work concerns model computational reasoning in controlled tasks. Crossmark records first online publication of this original Nature Communications article on 7 January 2026."
+  },
+  "10.1080/12460125.2025.2594620": {
+    "doi": "10.1080/12460125.2025.2594620",
+    "title": "Is AI as trustworthy as human experts? The role of advice source, technology knowledge, and perceptions of AI’s impact in organizational decision-making",
+    "source": "https://www.tandfonline.com/doi/full/10.1080/12460125.2025.2594620",
+    "checked_on": "2026-12-24",
+    "discover": true,
+    "notes": "In a preregistered randomized online experiment, 403 human participants completed three estimation tasks, with 1209 observations in total. Advice was labelled as either coming from AI or from human experts. The researchers measured weight of advice, or how much a person revised an initial decision toward the recommendation. Behavioral acceptance did not differ significantly between the two labels. Greater AI technology knowledge and more positive perceptions of AI were associated with greater weighting of AI advice and decision confidence. The study tests the presentation of advice to lay participants and does not establish objective equivalence of AI and expert advice quality."
+  },
+  "10.1038/s41586-026-10506-7": {
+    "doi": "10.1038/s41586-026-10506-7",
+    "title": "State media control influences large language models",
+    "source": "https://www.nature.com/articles/s41586-026-10506-7",
+    "checked_on": "2026-12-24",
+    "discover": true,
+    "notes": "The research uses six complementary studies to examine relationships between media environments, language model training data and model responses. A cross-country audit finds associations between media freedom and the sentiment of answers about governments in different languages. The authors examine media content in training data, conduct a controlled additional-training experiment with an open-weight model, and compare outputs from commercial models across languages. They report that training inputs can affect the valence of subsequent answers, while the international associations are correlational. The article was published in Nature on 13 May 2026."
+  },
+  "10.1073/pnas.2521811123": {
+    "doi": "10.1073/pnas.2521811123",
+    "title": "AI models can predict and collaboratively modulate human memory search",
+    "source": "https://api.crossref.org/works/10.1073%2Fpnas.2521811123",
+    "checked_on": "2026-12-24",
+    "discover": true,
+    "notes": "The published PNAS abstract and MED-indexed record dated 21 December 2026 describe experiments comparing large language models and human participants in semantic fluency tasks designed to measure human cognitive processes. Models were evaluated on predicting individual human memory search trajectories and compared with other human predictors. The study reports stronger prediction by the language model in this task and evidence that collaboration with an LLM can alter human semantic retrieval. The authors’ accessible manuscript gives the experimental methods and shows that overall concept production did not significantly differ between the human–human and human–AI pairs; the effect concerns specific aspects of retrieval, not a general increase in productivity."
   }
 }

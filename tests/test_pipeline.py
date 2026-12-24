@@ -29,6 +29,18 @@ def paper(doi,title=None,**extra):
     p.update(extra);return p
 
 class SelectionTests(unittest.TestCase):
+    def test_labelled_advice_requires_real_human_decisions_and_influence(self):
+        candidate = paper('10.1/labelled-advice','Is AI as trustworthy as human experts? The role of advice source',
+                          abstract='In a randomized experiment human participants received advice labelled as AI or human experts, '
+                                   'and their weight of advice was measured.',citations=8)
+        self.assertTrue(relevant(candidate,2))
+        self.assertFalse(relevant(dict(candidate,citations=4),2))
+        self.assertFalse(relevant(dict(candidate,publication_types=['Technical Report']),2))
+        for abstract in ('LLMs simulate human participants in a randomized experiment with advice labelled as AI or human experts and weight of advice.',
+                         'Human participants discussed AI and human experts without randomization.',
+                         'Models evaluated the weight of advice labelled as AI in a model-only experiment.'):
+            self.assertFalse(relevant(dict(candidate,abstract=abstract),2))
+
     def test_contextual_moderation_judgment_requires_observed_human_evaluations(self):
         candidate = paper('10.1/contextual-judgment','Multimodal large language models can make context-sensitive hate speech evaluations aligned with human judgement',
                           abstract='Conjoint experiments compared model evaluations with human judgments collected from human participants.')
