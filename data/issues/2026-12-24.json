@@ -1,0 +1,329 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T09:39:12+08:00",
+  "label": "DAILY EDITION",
+  "papers": [
+    {
+      "type": "journal-article",
+      "title": "AI models can predict and collaboratively modulate human memory search",
+      "doi": "10.1073/pnas.2521811123",
+      "url": "https://doi.org/10.1073/pnas.2521811123",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "publisher": "National Academy of Sciences",
+      "published": "2026-12-21",
+      "authors": "Lacosse et al.",
+      "citations": 0,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1073%2Fpnas.2521811123",
+      "publication_types": [],
+      "slot": 1,
+      "freshness": "近期研究 · 其他期刊补充",
+      "reason": "题录涉及语言模型与人的认知、行为或神经表征，适合追踪 LLM 对人的理解与建模。",
+      "evidence": "检索时间：2026-12-24；来源：Crossref；引用数 0，距发表 3 天。优先匹配期刊品牌与主题，再考虑新近程度和引用。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。",
+      "summary": "研究利用语义流畅性任务，比较大语言模型与人类预测者跟踪他人语义记忆搜索轨迹的能力。该任务中模型对人类后续词语的预测优于其他人类预测者；协作实验还发现模型伙伴能够影响人的记忆检索过程。研究为设计理解并支持人类认知过程的 AI 伙伴提供了实证依据。",
+      "tag": "认知与行为建模",
+      "ranking_score": 3.9504,
+      "title_zh": "人工智能模型能够预测并协同调节人类记忆搜索",
+      "summary_source": "https://api.crossref.org/works/10.1073%2Fpnas.2521811123",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "type": "journal-article",
+      "title": "Is AI as trustworthy as human experts? The role of advice source, technology knowledge, and perceptions of AI’s impact in organizational decision-making",
+      "doi": "10.1080/12460125.2025.2594620",
+      "url": "https://doi.org/10.1080/12460125.2025.2594620",
+      "journal": "Journal of Decision Systems",
+      "publisher": "Informa UK Limited",
+      "published": "2025-12-03",
+      "authors": "Boob-Engel",
+      "citations": 8,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1080%2F12460125.2025.2594620",
+      "slot": 2,
+      "freshness": "延伸阅读 · 较早发表",
+      "reason": "使用人工智能研究人的认知、行为或脑机制，综合主题匹配、引用数与发表时间入选。",
+      "evidence": "检索时间：2026-12-24；来源：Crossref；引用数 8，距发表 386 天。评分依据公开题录、引用总数与发表时间。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。",
+      "summary": "研究通过预注册随机实验采集403名参与者的1209次决策观察，比较标注为 AI 或人类专家的建议对初始判断的影响。两组建议采纳权重差异未达统计显著。对 AI 技术更加了解、对其影响评价更加积极的参与者往往给予 AI 建议更高权重。研究考察的是建议来源标签及个体差异对决策行为的影响。",
+      "tag": "研究人的人工智能工作",
+      "ranking_score": 8.9431,
+      "title_zh": "人工智能与人类专家同样值得信任吗？建议来源及技术认知在组织决策中的作用",
+      "summary_source": "https://www.tandfonline.com/doi/full/10.1080/12460125.2025.2594620",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "type": "journal-article",
+      "title": "State media control influences large language models",
+      "doi": "10.1038/s41586-026-10506-7",
+      "url": "https://doi.org/10.1038/s41586-026-10506-7",
+      "journal": "Nature",
+      "publisher": "Springer Science and Business Media LLC",
+      "published": "2026-05-13",
+      "authors": "Waight et al.",
+      "citations": 9,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1038%2Fs41586-026-10506-7",
+      "publication_types": [],
+      "slot": 3,
+      "freshness": "延伸阅读 · 较早发表",
+      "reason": "本次跨领域候选中热度评分最高的未读研究：公开记录 9 次引用，约 1.2 次 / 月。",
+      "evidence": "检索时间：2026-12-24；来源：Crossref；引用数 9，距发表 225 天。评分依据公开题录、引用总数与发表时间。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。",
+      "summary": "研究通过六项分析考察媒体环境、训练数据和大语言模型输出之间的关系。作者开展跨国多语言审计、训练语料分析及开放权重模型的对照训练实验，发现输入语料能够影响模型对相关机构与人物的回答倾向，商业模型的回答也因提问语言而有所差异。跨国分析提供的是相关性证据。",
+      "tag": "跨学科 / 引用热度",
+      "ranking_score": 4.8112,
+      "title_zh": "国家媒体管控对大语言模型的影响",
+      "summary_source": "https://www.nature.com/articles/s41586-026-10506-7",
+      "summary_method": "人工核对公开原文"
+    }
+  ],
+  "news": [
+    {
+      "company": "OpenAI",
+      "kind": "研究 / 公司动态",
+      "published": "2026-12-23",
+      "title": "Animating worlds",
+      "summary": "OpenAI 展示 Voyager 计划中 GPT-Ada 辅助艺术家创建动画的早期案例。模型通过编程和专业三维工具生成角色、环境与镜头，创作者可以独立调整各部分，包括光照、表演时序及场景构图。这些展示着重于可持续编辑的动画制作流程。",
+      "url": "https://openai.com/index/animating-worlds",
+      "source_feed": "https://openai.com/news/rss.xml",
+      "title_zh": "OpenAI 展示 GPT-Ada 辅助制作可编辑动画",
+      "summary_source": "https://openai.com/index/animating-worlds/",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "company": "Qwen",
+      "kind": "产品发布",
+      "published": "2026-12-22",
+      "title": "Qwen Code · Release v0.31.0",
+      "summary": "千问代码助手发布新版本，托管模式新增可选 MySQL 数据库、扩展渠道支持及全文会话搜索，并改进代理并发和弱网络恢复。自动审批模式下，读取活动工作区之外的路径需要人工确认。",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.31.0",
+      "source_feed": "https://github.com/QwenLM/qwen-code/releases.atom",
+      "title_zh": "Qwen Code 0.31.0 改进托管代理及会话搜索",
+      "summary_source": "https://github.com/QwenLM/qwen-code/releases/tag/v0.31.0",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "company": "Google DeepMind",
+      "kind": "技术报告",
+      "published": "2026-12-22",
+      "title": "Bringing real-time security oversight to AI agents",
+      "summary": "Google DeepMind 分享安全监督代理的初步评估及技术白皮书。系统通过确定性安全规则、选择性 AI 判断与现有安全工具检查代理拟执行的动作，降低提示注入等风险。公司称相关防护正在逐步应用于 Antigravity 和 Gemini 部分功能。",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "source_feed": "https://deepmind.google/blog/rss.xml",
+      "title_zh": "Google DeepMind 发布面向 AI 代理的实时安全监督进展",
+      "summary_source": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "company": "OpenAI",
+      "kind": "产品发布",
+      "published": "2026-12-22",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "summary": "OpenAI 将 GPT-6.3 Astra 的推理与金融信息检索能力用于金融服务版 ChatGPT，新增公司筛选工具、LSEG 一致预期数据和 Grata 私营企业数据连接，并改进跨文档分析及办公软件协同，面向金融专业人员的工作流程。",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source_feed": "https://openai.com/news/rss.xml",
+      "title_zh": "OpenAI 更新金融服务版 ChatGPT",
+      "summary_source": "https://openai.com/index/chatgpt-financial-services-updates/",
+      "summary_method": "人工核对公开原文"
+    }
+  ],
+  "notices": [
+    "本期有 1 个来源暂时不可用，内容来自其余可用来源。"
+  ],
+  "sources": [
+    {
+      "source": "Human decision models",
+      "ok": true,
+      "items": 124
+    },
+    {
+      "source": "AI cognitive strategies",
+      "ok": true,
+      "items": 64
+    },
+    {
+      "source": "AI human judgement",
+      "ok": true,
+      "items": 79
+    },
+    {
+      "source": "AI personality correlations",
+      "ok": true,
+      "items": 79
+    },
+    {
+      "source": "LLM human modelling",
+      "ok": true,
+      "items": 75
+    },
+    {
+      "source": "Human reasoning models",
+      "ok": true,
+      "items": 83
+    },
+    {
+      "source": "LLM human memory",
+      "ok": true,
+      "items": 97
+    },
+    {
+      "source": "Human visual representations",
+      "ok": true,
+      "items": 119
+    },
+    {
+      "source": "LLM human concepts",
+      "ok": true,
+      "items": 110
+    },
+    {
+      "source": "Human concept formation",
+      "ok": true,
+      "items": 96
+    },
+    {
+      "source": "Human sentence representations",
+      "ok": true,
+      "items": 101
+    },
+    {
+      "source": "LLM social norms",
+      "ok": true,
+      "items": 72
+    },
+    {
+      "source": "LLM social experiments",
+      "ok": true,
+      "items": 72
+    },
+    {
+      "source": "LLM belief modelling",
+      "ok": true,
+      "items": 95
+    },
+    {
+      "source": "AI human empathy",
+      "ok": true,
+      "items": 74
+    },
+    {
+      "source": "LLM cognition",
+      "ok": true,
+      "items": 85
+    },
+    {
+      "source": "AI human behaviour",
+      "ok": true,
+      "items": 74
+    },
+    {
+      "source": "AI human cognition impact",
+      "ok": true,
+      "items": 80
+    },
+    {
+      "source": "Human interaction",
+      "ok": true,
+      "items": 70
+    },
+    {
+      "source": "AI human decisions",
+      "ok": true,
+      "items": 118
+    },
+    {
+      "source": "LLM brain alignment",
+      "ok": true,
+      "items": 92
+    },
+    {
+      "source": "AI personality prediction",
+      "ok": true,
+      "items": 117
+    },
+    {
+      "source": "Indexed LLM human research",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "source": "LLM personality inference",
+      "ok": true,
+      "items": 55
+    },
+    {
+      "source": "Neural models of cognition",
+      "ok": true,
+      "items": 139
+    },
+    {
+      "source": "Human representational alignment",
+      "ok": true,
+      "items": 71
+    },
+    {
+      "source": "Cross-discipline recent citations",
+      "ok": true,
+      "items": 9
+    },
+    {
+      "source": "News OpenAI",
+      "ok": true,
+      "items": 49
+    },
+    {
+      "source": "Indexed AI human research",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "source": "News Google DeepMind",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "source": "News NVIDIA",
+      "ok": true,
+      "items": 9
+    },
+    {
+      "source": "LLM social reaction prediction",
+      "ok": true,
+      "items": 76
+    },
+    {
+      "source": "News Microsoft Research",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "source": "Page https://www.anthropic.com/news",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "source": "Page https://deepseek.com/en/news/",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "source": "News Qwen",
+      "ok": true,
+      "items": 3
+    },
+    {
+      "source": "Page https://api-docs.deepseek.com/news/",
+      "ok": false,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "Cross-discipline annual citations",
+      "ok": true,
+      "items": 74
+    },
+    {
+      "source": "Verified full-text methods",
+      "ok": true,
+      "items": 3
+    }
+  ],
+  "candidate_count": 1978
+}

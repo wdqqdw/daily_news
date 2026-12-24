@@ -3499,6 +3499,42 @@
         "url:https://doi.org/10.1038/s41467-025-67998-6"
       ],
       "doi": "10.1038/s41467-025-67998-6"
+    },
+    {
+      "first_pushed": "2026-12-24",
+      "title": "AI models can predict and collaboratively modulate human memory search",
+      "url": "https://doi.org/10.1073/pnas.2521811123",
+      "keys": [
+        "doi:10.1073/pnas.2521811123",
+        "title:aimodelscanpredictandcollaborativelymodulatehumanmemorysearch",
+        "title:人工智能模型能够预测并协同调节人类记忆搜索",
+        "url:https://doi.org/10.1073/pnas.2521811123"
+      ],
+      "doi": "10.1073/pnas.2521811123"
+    },
+    {
+      "first_pushed": "2026-12-24",
+      "title": "Is AI as trustworthy as human experts? The role of advice source, technology knowledge, and perceptions of AI’s impact in organizational decision-making",
+      "url": "https://doi.org/10.1080/12460125.2025.2594620",
+      "keys": [
+        "doi:10.1080/12460125.2025.2594620",
+        "title:isaiastrustworthyashumanexpertstheroleofadvicesourcetechnologyknowledgeandperceptionsofaisimpactinorganizationaldecisionmaking",
+        "title:人工智能与人类专家同样值得信任吗建议来源及技术认知在组织决策中的作用",
+        "url:https://doi.org/10.1080/12460125.2025.2594620"
+      ],
+      "doi": "10.1080/12460125.2025.2594620"
+    },
+    {
+      "first_pushed": "2026-12-24",
+      "title": "State media control influences large language models",
+      "url": "https://doi.org/10.1038/s41586-026-10506-7",
+      "keys": [
+        "doi:10.1038/s41586-026-10506-7",
+        "title:statemediacontrolinfluenceslargelanguagemodels",
+        "title:国家媒体管控对大语言模型的影响",
+        "url:https://doi.org/10.1038/s41586-026-10506-7"
+      ],
+      "doi": "10.1038/s41586-026-10506-7"
     }
   ],
   "news": [
@@ -7646,6 +7682,50 @@
         "title:gptadahelpsphysicistsmakeprogressondecadesoldproblems",
         "title:openai介绍gptada辅助理论物理研究的进展",
         "url:https://openai.com/index/gpt-ada-physics"
+      ],
+      "company": "OpenAI"
+    },
+    {
+      "first_pushed": "2026-12-24",
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "keys": [
+        "title:animatingworlds",
+        "title:openai展示gptada辅助制作可编辑动画",
+        "url:https://openai.com/index/animating-worlds"
+      ],
+      "company": "OpenAI"
+    },
+    {
+      "first_pushed": "2026-12-24",
+      "title": "Qwen Code · Release v0.31.0",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.31.0",
+      "keys": [
+        "title:qwencode0310改进托管代理及会话搜索",
+        "title:qwencodereleasev0310",
+        "url:https://github.com/QwenLM/qwen-code/releases/tag/v0.31.0"
+      ],
+      "company": "Qwen"
+    },
+    {
+      "first_pushed": "2026-12-24",
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "keys": [
+        "title:bringingrealtimesecurityoversighttoaiagents",
+        "title:googledeepmind发布面向ai代理的实时安全监督进展",
+        "url:https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents"
+      ],
+      "company": "Google DeepMind"
+    },
+    {
+      "first_pushed": "2026-12-24",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "keys": [
+        "title:openai更新金融服务版chatgpt",
+        "title:thenewchatgptforfinancialservicesgetssmarterwithgpt63astra",
+        "url:https://openai.com/index/chatgpt-financial-services-updates"
       ],
       "company": "OpenAI"
     }
