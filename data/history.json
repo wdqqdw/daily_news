@@ -3535,6 +3535,42 @@
         "url:https://doi.org/10.1038/s41586-026-10506-7"
       ],
       "doi": "10.1038/s41586-026-10506-7"
+    },
+    {
+      "first_pushed": "2026-12-25",
+      "title": "Structural priming in humans and large language models",
+      "url": "https://doi.org/10.1016/j.jml.2025.104713",
+      "keys": [
+        "doi:10.1016/j.jml.2025.104713",
+        "title:structuralpriminginhumansandlargelanguagemodels",
+        "title:人类与大语言模型的句法结构启动效应",
+        "url:https://doi.org/10.1016/j.jml.2025.104713"
+      ],
+      "doi": "10.1016/j.jml.2025.104713"
+    },
+    {
+      "first_pushed": "2026-12-25",
+      "title": "ChatGPT does not replicate human moral judgments: the importance of examining metrics beyond correlation to assess agreement",
+      "url": "https://doi.org/10.1038/s41598-025-24700-6",
+      "keys": [
+        "doi:10.1038/s41598-025-24700-6",
+        "title:chatgptdoesnotreplicatehumanmoraljudgmentstheimportanceofexaminingmetricsbeyondcorrelationtoassessagreement",
+        "title:chatgpt未能复现人类道德判断评估一致性还需考察相关性之外的指标",
+        "url:https://doi.org/10.1038/s41598-025-24700-6"
+      ],
+      "doi": "10.1038/s41598-025-24700-6"
+    },
+    {
+      "first_pushed": "2026-12-25",
+      "title": "Interleukin-6 Inhibition with Ziltivekimab for Atherosclerotic Disease",
+      "url": "https://doi.org/10.1056/nejmoa2612126",
+      "keys": [
+        "doi:10.1056/nejmoa2612126",
+        "title:interleukin6inhibitionwithziltivekimabforatheroscleroticdisease",
+        "title:使用ziltivekimab抑制白细胞介素6治疗动脉粥样硬化性疾病",
+        "url:https://doi.org/10.1056/nejmoa2612126"
+      ],
+      "doi": "10.1056/nejmoa2612126"
     }
   ],
   "news": [
@@ -7726,6 +7762,39 @@
         "title:openai更新金融服务版chatgpt",
         "title:thenewchatgptforfinancialservicesgetssmarterwithgpt63astra",
         "url:https://openai.com/index/chatgpt-financial-services-updates"
+      ],
+      "company": "OpenAI"
+    },
+    {
+      "first_pushed": "2026-12-25",
+      "title": "Qwen Code · Release v0.31.1",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.31.1",
+      "keys": [
+        "title:qwencode0311支持导入和恢复本地会话",
+        "title:qwencodereleasev0311",
+        "url:https://github.com/QwenLM/qwen-code/releases/tag/v0.31.1"
+      ],
+      "company": "Qwen"
+    },
+    {
+      "first_pushed": "2026-12-25",
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "keys": [
+        "title:asonnetforanothermachine",
+        "title:openai记录eim1代理团队在实验中的创作与社交行为",
+        "url:https://openai.com/index/surprising-agent-behavior-in-eim1"
+      ],
+      "company": "OpenAI"
+    },
+    {
+      "first_pushed": "2026-12-25",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "keys": [
+        "title:anupdateonopenaisapproachtosafetycases",
+        "title:openai更新研究任务的安全论证流程",
+        "url:https://openai.com/index/openai-safety-cases-update"
       ],
       "company": "OpenAI"
     }

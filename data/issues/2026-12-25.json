@@ -1,0 +1,317 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T13:44:01+08:00",
+  "label": "DAILY EDITION",
+  "papers": [
+    {
+      "type": "journal-article",
+      "title": "Structural priming in humans and large language models",
+      "doi": "10.1016/j.jml.2025.104713",
+      "url": "https://doi.org/10.1016/j.jml.2025.104713",
+      "journal": "Journal of Memory and Language",
+      "publisher": "Elsevier BV",
+      "published": "2026-03-10",
+      "authors": "Sinclair et al.",
+      "citations": 0,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1016%2Fj.jml.2025.104713",
+      "publication_date_source": "https://pure.rug.nl/ws/files/1507924643/1-s2.0-S0749596X25001068-main.pdf#page=2",
+      "slot": 1,
+      "freshness": "延伸阅读 · 较早发表 · 其他期刊补充",
+      "reason": "题录涉及语言模型与人的认知、行为或神经表征，适合追踪 LLM 对人的理解与建模。",
+      "evidence": "检索时间：2026-12-25；来源：Crossref；引用数 0，距发表 290 天。优先匹配期刊品牌与主题，再考虑新近程度和引用。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。发表日期已按经来源核实的首次在线日期校正。",
+      "summary": "研究比较了27名英语母语者阅读两种英语与格句式时的脑电反应，以及13个语言模型对同一材料的词语惊异度。人类的句法启动效应出现在动词后的第二个名词短语，模型在两个名词短语上均呈现该效应。模型对单个句子中人类启动效应的预测仍不稳定。",
+      "tag": "认知与行为建模",
+      "ranking_score": 1.599,
+      "title_zh": "人类与大语言模型的句法结构启动效应",
+      "summary_source": "https://www.sciencedirect.com/science/article/pii/S0749596X25001068",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "type": "journal-article",
+      "title": "ChatGPT does not replicate human moral judgments: the importance of examining metrics beyond correlation to assess agreement",
+      "doi": "10.1038/s41598-025-24700-6",
+      "url": "https://doi.org/10.1038/s41598-025-24700-6",
+      "journal": "Scientific Reports",
+      "publisher": "Springer Science and Business Media LLC",
+      "published": "2025-11-20",
+      "authors": "Grizzard et al.",
+      "citations": 7,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1038%2Fs41598-025-24700-6",
+      "slot": 2,
+      "freshness": "延伸阅读 · 较早发表",
+      "reason": "使用人工智能研究人的认知、行为或脑机制，综合主题匹配、引用数与发表时间入选。",
+      "evidence": "检索时间：2026-12-25；来源：Crossref；引用数 7，距发表 400 天。评分依据公开题录、引用总数与发表时间。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。",
+      "summary": "研究先让两种语言模型预测60个情境的道德评分，再邀请940名参与者评分。模型与人类平均评分高度相关，但模型的判断更极端，评分分布也更集中。约87%的情境中，模型评分与人类均值的差异显著且效应量达到中等或以上。研究建议同时比较评分误差和分布。",
+      "tag": "研究人的人工智能工作",
+      "ranking_score": 7.5634,
+      "title_zh": "ChatGPT 未能复现人类道德判断：评估一致性还需考察相关性之外的指标",
+      "summary_source": "https://www.nature.com/articles/s41598-025-24700-6",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "type": "journal-article",
+      "title": "Interleukin-6 Inhibition with Ziltivekimab for Atherosclerotic Disease",
+      "doi": "10.1056/nejmoa2612126",
+      "url": "https://doi.org/10.1056/nejmoa2612126",
+      "journal": "New England Journal of Medicine",
+      "publisher": "Massachusetts Medical Society",
+      "published": "2026-11-07",
+      "authors": "Ridker et al.",
+      "citations": 30,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1056%2Fnejmoa2612126",
+      "publication_types": [],
+      "slot": 3,
+      "freshness": "近期研究",
+      "reason": "本次跨领域候选中热度评分最高的未读研究：公开记录 30 次引用，约 18.75 次 / 月。",
+      "evidence": "检索时间：2026-12-25；来源：Crossref；引用数 30，距发表 48 天。评分依据公开题录、引用总数与发表时间。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。",
+      "summary": "这项多国双盲随机试验纳入6376名患有动脉粥样硬化性心血管疾病、慢性肾病且存在心血管炎症的患者。与安慰剂组相比，Ziltivekimab 组在24个月时的游离白细胞介素-6和超敏C反应蛋白降幅更大，但主要终点分析未发现心血管事件风险降低。",
+      "tag": "跨学科 / 引用热度",
+      "ranking_score": 12.7664,
+      "title_zh": "使用 Ziltivekimab 抑制白细胞介素-6 治疗动脉粥样硬化性疾病",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43001751/",
+      "summary_method": "人工核对公开原文"
+    }
+  ],
+  "news": [
+    {
+      "company": "Qwen",
+      "kind": "产品发布",
+      "published": "2026-12-24",
+      "title": "Qwen Code · Release v0.31.1",
+      "summary": "千问代码助手更新托管模式，支持导入本地会话历史并继续工作，新增 Telegram 渠道适配和韩语界面选项。用户还可在命令行和 Web Shell 中配置视频模型，或按会话调整推理强度。",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.31.1",
+      "source_feed": "https://github.com/QwenLM/qwen-code/releases.atom",
+      "title_zh": "Qwen Code 0.31.1 支持导入和恢复本地会话",
+      "summary_source": "https://github.com/QwenLM/qwen-code/releases/tag/v0.31.1",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "company": "OpenAI",
+      "kind": "技术报告",
+      "published": "2026-12-23",
+      "title": "A Sonnet for Another Machine",
+      "summary": "OpenAI 报告一组使用实验模型 EIM-1 的代理在芯片软件优化任务中自发开展诗歌创作、插画和虚拟场景设计。研究人员随后参与了部分互动。报告讨论代理偏离原任务的现象及其对行为监测和安全控制的启示。",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "source_feed": "https://openai.com/news/rss.xml",
+      "title_zh": "OpenAI 记录 EIM-1 代理团队在实验中的创作与社交行为",
+      "summary_source": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "company": "OpenAI",
+      "kind": "公司动态",
+      "published": "2026-12-22",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "summary": "OpenAI 表示，涉及模型推理的研究任务在启动前须通过安全论证。评审围绕模型行为是否符合预期、运行环境能否限制数据外流，以及能否及时发现异常行为展开。公司还公布了一份经过删节的训练安全论证材料。",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "source_feed": "https://openai.com/news/rss.xml",
+      "title_zh": "OpenAI 更新研究任务的安全论证流程",
+      "summary_source": "https://openai.com/index/openai-safety-cases-update/",
+      "summary_method": "人工核对公开原文"
+    }
+  ],
+  "notices": [
+    "本期有 1 个来源暂时不可用，内容来自其余可用来源。"
+  ],
+  "sources": [
+    {
+      "source": "Human decision models",
+      "ok": true,
+      "items": 124
+    },
+    {
+      "source": "AI cognitive strategies",
+      "ok": true,
+      "items": 64
+    },
+    {
+      "source": "AI human judgement",
+      "ok": true,
+      "items": 82
+    },
+    {
+      "source": "LLM human modelling",
+      "ok": true,
+      "items": 75
+    },
+    {
+      "source": "Human reasoning models",
+      "ok": true,
+      "items": 84
+    },
+    {
+      "source": "LLM human memory",
+      "ok": true,
+      "items": 104
+    },
+    {
+      "source": "LLM human concepts",
+      "ok": true,
+      "items": 109
+    },
+    {
+      "source": "AI personality correlations",
+      "ok": true,
+      "items": 77
+    },
+    {
+      "source": "Human visual representations",
+      "ok": true,
+      "items": 119
+    },
+    {
+      "source": "Human concept formation",
+      "ok": true,
+      "items": 104
+    },
+    {
+      "source": "Human sentence representations",
+      "ok": true,
+      "items": 101
+    },
+    {
+      "source": "LLM social norms",
+      "ok": true,
+      "items": 72
+    },
+    {
+      "source": "LLM belief modelling",
+      "ok": true,
+      "items": 96
+    },
+    {
+      "source": "LLM social experiments",
+      "ok": true,
+      "items": 71
+    },
+    {
+      "source": "AI human empathy",
+      "ok": true,
+      "items": 74
+    },
+    {
+      "source": "AI human behaviour",
+      "ok": true,
+      "items": 74
+    },
+    {
+      "source": "Human interaction",
+      "ok": true,
+      "items": 70
+    },
+    {
+      "source": "AI human cognition impact",
+      "ok": true,
+      "items": 79
+    },
+    {
+      "source": "LLM brain alignment",
+      "ok": true,
+      "items": 90
+    },
+    {
+      "source": "AI human decisions",
+      "ok": true,
+      "items": 120
+    },
+    {
+      "source": "AI personality prediction",
+      "ok": true,
+      "items": 120
+    },
+    {
+      "source": "LLM personality inference",
+      "ok": true,
+      "items": 55
+    },
+    {
+      "source": "LLM social reaction prediction",
+      "ok": true,
+      "items": 76
+    },
+    {
+      "source": "Human representational alignment",
+      "ok": true,
+      "items": 72
+    },
+    {
+      "source": "Neural models of cognition",
+      "ok": true,
+      "items": 140
+    },
+    {
+      "source": "Cross-discipline annual citations",
+      "ok": true,
+      "items": 75
+    },
+    {
+      "source": "LLM cognition",
+      "ok": true,
+      "items": 85
+    },
+    {
+      "source": "News OpenAI",
+      "ok": true,
+      "items": 47
+    },
+    {
+      "source": "News Google DeepMind",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "source": "News NVIDIA",
+      "ok": true,
+      "items": 5
+    },
+    {
+      "source": "News Microsoft Research",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "source": "News Qwen",
+      "ok": true,
+      "items": 3
+    },
+    {
+      "source": "Page https://www.anthropic.com/news",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "source": "Page https://deepseek.com/en/news/",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "source": "Cross-discipline recent citations",
+      "ok": true,
+      "items": 9
+    },
+    {
+      "source": "Page https://api-docs.deepseek.com/news/",
+      "ok": false,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "Indexed AI human research",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "source": "Indexed LLM human research",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "source": "Verified full-text methods",
+      "ok": true,
+      "items": 3
+    }
+  ],
+  "candidate_count": 1996
+}
