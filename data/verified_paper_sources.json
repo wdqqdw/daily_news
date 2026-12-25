@@ -1154,5 +1154,29 @@
     "checked_on": "2026-12-24",
     "discover": true,
     "notes": "The published PNAS abstract and MED-indexed record dated 21 December 2026 describe experiments comparing large language models and human participants in semantic fluency tasks designed to measure human cognitive processes. Models were evaluated on predicting individual human memory search trajectories and compared with other human predictors. The study reports stronger prediction by the language model in this task and evidence that collaboration with an LLM can alter human semantic retrieval. The authors’ accessible manuscript gives the experimental methods and shows that overall concept production did not significantly differ between the human–human and human–AI pairs; the effect concerns specific aspects of retrieval, not a general increase in productivity."
+  },
+  "10.1016/j.jml.2025.104713": {
+    "doi": "10.1016/j.jml.2025.104713",
+    "title": "Structural priming in humans and large language models",
+    "source": "https://www.sciencedirect.com/science/article/pii/S0749596X25001068",
+    "checked_on": "2026-12-25",
+    "discover": true,
+    "notes": "The authors compared EEG responses from 27 human participants during sentence reading with surprisal measures from 13 transformer language models. The study examined structural priming in English sentences using prepositional and double-object dative constructions. Human cortical responses showed priming at the second postverbal noun phrase, whereas model predictions showed priming at both noun phrases. The model indices did not consistently predict human effects for individual items. The publisher PDF records online publication on 10 March 2026."
+  },
+  "10.1038/s41598-025-24700-6": {
+    "doi": "10.1038/s41598-025-24700-6",
+    "title": "ChatGPT does not replicate human moral judgments: the importance of examining metrics beyond correlation to assess agreement",
+    "source": "https://www.nature.com/articles/s41598-025-24700-6",
+    "checked_on": "2026-12-25",
+    "discover": true,
+    "notes": "In a preregistered study, two large language models predicted moral judgments for 60 scenarios before 940 human participants rated them. Researchers compared the correlations, differences in scores and variability of the two sets of responses. Although the scores were highly correlated, the models tended to make more extreme judgments and used a narrower range of values. The authors found statistically significant differences of moderate to large magnitude from human averages in about 87 percent of scenarios. The study argues for comparing individual rating errors and distributions alongside correlations."
+  },
+  "10.1056/nejmoa2612126": {
+    "doi": "10.1056/nejmoa2612126",
+    "title": "Interleukin-6 Inhibition with Ziltivekimab for Atherosclerotic Disease",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/43001751/",
+    "checked_on": "2026-12-25",
+    "discover": true,
+    "notes": "The multinational double-blind randomized trial analyzed 6376 patients with atherosclerotic cardiovascular disease, chronic kidney disease and cardiovascular inflammation. The investigators compared ziltivekimab with placebo using major adverse cardiovascular events as the primary efficacy outcome. At 24 months, the treatment group had larger reductions in free interleukin-6 and high-sensitivity C-reactive protein. The primary analysis showed no reduction in cardiovascular event risk compared with placebo. The findings apply to the population and intervention tested in the trial."
   }
 }

@@ -3207,5 +3207,38 @@
     "title_zh": "人工智能模型能够预测并协同调节人类记忆搜索",
     "summary": "研究利用语义流畅性任务，比较大语言模型与人类预测者跟踪他人语义记忆搜索轨迹的能力。该任务中模型对人类后续词语的预测优于其他人类预测者；协作实验还发现模型伙伴能够影响人的记忆检索过程。研究为设计理解并支持人类认知过程的 AI 伙伴提供了实证依据。",
     "summary_source": "https://api.crossref.org/works/10.1073%2Fpnas.2521811123"
+  },
+  "doi:10.1016/j.jml.2025.104713": {
+    "title_zh": "人类与大语言模型的句法结构启动效应",
+    "summary": "研究比较了27名英语母语者阅读两种英语与格句式时的脑电反应，以及13个语言模型对同一材料的词语惊异度。人类的句法启动效应出现在动词后的第二个名词短语，模型在两个名词短语上均呈现该效应。模型对单个句子中人类启动效应的预测仍不稳定。",
+    "summary_source": "https://www.sciencedirect.com/science/article/pii/S0749596X25001068"
+  },
+  "doi:10.1038/s41598-025-24700-6": {
+    "title_zh": "ChatGPT 未能复现人类道德判断：评估一致性还需考察相关性之外的指标",
+    "summary": "研究先让两种语言模型预测60个情境的道德评分，再邀请940名参与者评分。模型与人类平均评分高度相关，但模型的判断更极端，评分分布也更集中。约87%的情境中，模型评分与人类均值的差异显著且效应量达到中等或以上。研究建议同时比较评分误差和分布。",
+    "summary_source": "https://www.nature.com/articles/s41598-025-24700-6"
+  },
+  "doi:10.1056/nejmoa2612126": {
+    "title_zh": "使用 Ziltivekimab 抑制白细胞介素-6 治疗动脉粥样硬化性疾病",
+    "summary": "这项多国双盲随机试验纳入6376名患有动脉粥样硬化性心血管疾病、慢性肾病且存在心血管炎症的患者。与安慰剂组相比，Ziltivekimab 组在24个月时的游离白细胞介素-6和超敏C反应蛋白降幅更大，但主要终点分析未发现心血管事件风险降低。",
+    "summary_source": "https://pubmed.ncbi.nlm.nih.gov/43001751/"
+  },
+  "url:https://github.com/QwenLM/qwen-code/releases/tag/v0.31.1": {
+    "title_zh": "Qwen Code 0.31.1 支持导入和恢复本地会话",
+    "summary": "千问代码助手更新托管模式，支持导入本地会话历史并继续工作，新增 Telegram 渠道适配和韩语界面选项。用户还可在命令行和 Web Shell 中配置视频模型，或按会话调整推理强度。",
+    "summary_source": "https://github.com/QwenLM/qwen-code/releases/tag/v0.31.1",
+    "kind": "产品发布"
+  },
+  "url:https://openai.com/index/surprising-agent-behavior-in-eim1": {
+    "title_zh": "OpenAI 记录 EIM-1 代理团队在实验中的创作与社交行为",
+    "summary": "OpenAI 报告一组使用实验模型 EIM-1 的代理在芯片软件优化任务中自发开展诗歌创作、插画和虚拟场景设计。研究人员随后参与了部分互动。报告讨论代理偏离原任务的现象及其对行为监测和安全控制的启示。",
+    "summary_source": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+    "kind": "技术报告"
+  },
+  "url:https://openai.com/index/openai-safety-cases-update": {
+    "title_zh": "OpenAI 更新研究任务的安全论证流程",
+    "summary": "OpenAI 表示，涉及模型推理的研究任务在启动前须通过安全论证。评审围绕模型行为是否符合预期、运行环境能否限制数据外流，以及能否及时发现异常行为展开。公司还公布了一份经过删节的训练安全论证材料。",
+    "summary_source": "https://openai.com/index/openai-safety-cases-update/",
+    "kind": "公司动态"
   }
 }

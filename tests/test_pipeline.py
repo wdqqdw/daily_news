@@ -29,6 +29,16 @@ def paper(doi,title=None,**extra):
     p.update(extra);return p
 
 class SelectionTests(unittest.TestCase):
+    def test_structural_priming_requires_recorded_human_reading_responses(self):
+        candidate = paper('10.1/priming','Structural priming in humans and large language models',
+                          abstract='We compared EEG responses from 27 human participants during sentence reading with model surprisal.')
+        self.assertTrue(relevant(candidate,1))
+        self.assertFalse(relevant(dict(candidate,publication_types=['Review']),1))
+        for abstract in ('We compared simulated EEG responses with model surprisal during reading.',
+                         'We compared model surprisal in reading tasks without human participants or EEG.',
+                         'Human participants read sentences and reported their preferences.'):
+            self.assertFalse(relevant(dict(candidate,abstract=abstract),1))
+
     def test_labelled_advice_requires_real_human_decisions_and_influence(self):
         candidate = paper('10.1/labelled-advice','Is AI as trustworthy as human experts? The role of advice source',
                           abstract='In a randomized experiment human participants received advice labelled as AI or human experts, '

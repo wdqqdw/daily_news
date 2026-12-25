@@ -379,6 +379,15 @@ def relevant(p, slot):
         if LLM_REPORTING_ONLY.search(p.get('abstract','')):return False
         # Require cognition/people in title, LLM signal in title or abstract.
         text = title+' '+p.get('abstract','')[:1200]
+        # Compare model predictions with EEG measurements of human reading.
+        # Simulated signals or model-only priming tests are insufficient.
+        structural_priming = (re.search(r'\b(?:syntactic|structural) priming\b',title,re.I)
+                              and observed_comparison
+                              and re.search(r'\bEEG (?:cortical )?(?:responses?|recordings?|signals?|data)\b[^.!?]{0,90}\b(?:from|in|of) (?:[\d,]+ )?human participants\b',conversation_source,re.I)
+                              and re.search(r'\bsurprisal\b',conversation_source,re.I)
+                              and re.search(r'\b(?:reading|comprehension)\b',conversation_source,re.I)
+                              and re.search(r'\bcompar\w*\b',conversation_source,re.I))
+        if structural_priming and LLM.search(text):return True
         # Context-sensitive moderation judgments can reveal how models approximate
         # people's social evaluations when tested against actual human ratings.
         contextual_judgment = (re.search(r'\bcontext.sensitive hate speech evaluations?\b',title,re.I)

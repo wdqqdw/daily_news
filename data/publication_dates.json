@@ -205,5 +205,15 @@
     "published": "2025-09-01",
     "source": "https://onlinelibrary.wiley.com/doi/10.1111/cogs.70106",
     "reason": "The Wiley version of record explicitly gives first publication on 1 September 2025. Crossref deposits the month without the exact day."
+  },
+  "10.1016/j.jml.2025.104713": {
+    "published": "2026-03-10",
+    "source": "https://pure.rug.nl/ws/files/1507924643/1-s2.0-S0749596X25001068-main.pdf#page=2",
+    "reason": "The publisher PDF records online availability on 10 March 2026, whereas the Crossref record supplies the issue month only."
+  },
+  "10.1007/s11704-025-51382-0": {
+    "published": "2025-11-20",
+    "source": "https://journal.hep.com.cn/fcs/EN/10.1007/s11704-025-51382-0",
+    "reason": "The journal article history lists first online publication on 20 November 2025. The later issue date overstates recency."
   }
 }
