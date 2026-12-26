@@ -215,5 +215,10 @@
     "published": "2025-11-20",
     "source": "https://journal.hep.com.cn/fcs/EN/10.1007/s11704-025-51382-0",
     "reason": "The journal article history lists first online publication on 20 November 2025. The later issue date overstates recency."
+  },
+  "10.1016/j.jebo.2026.107414": {
+    "published": "2026-01-15",
+    "source": "https://api.openalex.org/works/W7124287075",
+    "reason": "OpenAlex gives the exact date for this DOI, consistent with the electronic publication date recorded by Book学术 and the Crossref registration date. The journal issue is dated February 2026."
   }
 }

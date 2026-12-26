@@ -379,6 +379,15 @@ def relevant(p, slot):
         if LLM_REPORTING_ONLY.search(p.get('abstract','')):return False
         # Require cognition/people in title, LLM signal in title or abstract.
         text = title+' '+p.get('abstract','')[:1200]
+        # Compare human and model strategy choices in controlled tasks.
+        solution_bias = (re.search(r'\badditive and subtractive solution strategies\b',title,re.I)
+                         and observed_comparison
+                         and re.search(r'\bhuman participants\b',conversation_source,re.I)
+                         and re.search(r'\bexperiments?\b',conversation_source,re.I)
+                         and re.search(r'\b(?:addition|additive) bias\b',conversation_source,re.I)
+                         and re.search(r'\bsolution efficiency\b',conversation_source,re.I)
+                         and re.search(r'\bcompar\w*\b',conversation_source,re.I))
+        if solution_bias and LLM.search(text):return True
         # Compare model predictions with EEG measurements of human reading.
         # Simulated signals or model-only priming tests are insufficient.
         structural_priming = (re.search(r'\b(?:syntactic|structural) priming\b',title,re.I)
@@ -644,6 +653,16 @@ def relevant(p, slot):
         return bool((COGNITION.search(title) or LANGUAGE_COGNITION.search(title) or human_reactions or human_conversation or human_communication or human_concepts or human_affect or human_imitation or human_language_prediction or empathic_judgement or human_moral_estimation or human_lexical) and (HUMAN_SUBJECT_TITLE.search(title) or empathic_judgement or human_moral_estimation) and (PERSON_TARGET.search(text) or LANGUAGE_COGNITION.search(title) or human_reactions or human_conversation or human_communication or human_concepts or human_affect or human_imitation or human_language_prediction or empathic_judgement or human_moral_estimation or human_lexical) and (MODELLING.search(text) or empathic_judgement or human_moral_estimation or human_lexical) and LLM.search(text))
     if slot == 2:
         text = title + ' ' + p.get('abstract','')[:1400]
+        # Randomized access to generative AI can measure human creative
+        # performance against a control group of people doing the same task.
+        creative_tasks = (re.search(r'\bhuman creative tasks?\b',title,re.I)
+                          and observed_comparison
+                          and re.search(r'\bhuman participants\b',conversation_source,re.I)
+                          and re.search(r'\b(?:randomi[sz]ed|randomly assigned|randomly selected)\b',conversation_source,re.I)
+                          and re.search(r'\bexperiment\b',conversation_source,re.I)
+                          and re.search(r'\baccess to (?:ChatGPT|generative AI|LLMs?)\b',conversation_source,re.I)
+                          and re.search(r'\bcreative performance\b',conversation_source,re.I))
+        if creative_tasks and (AI.search(text) or LLM.search(text)):return p.get('citations',0)>=5
         # Advice-source experiments measure people's adoption of AI advice
         # under randomized human versus AI labels, not model-only outcomes.
         labelled_advice = (re.search(r'\b(?:advice source|AI advice|trustworthy as human experts)\b',title,re.I)

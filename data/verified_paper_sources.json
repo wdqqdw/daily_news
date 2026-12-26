@@ -1178,5 +1178,29 @@
     "checked_on": "2026-12-25",
     "discover": true,
     "notes": "The multinational double-blind randomized trial analyzed 6376 patients with atherosclerotic cardiovascular disease, chronic kidney disease and cardiovascular inflammation. The investigators compared ziltivekimab with placebo using major adverse cardiovascular events as the primary efficacy outcome. At 24 months, the treatment group had larger reductions in free interleukin-6 and high-sensitivity C-reactive protein. The primary analysis showed no reduction in cardiovascular event risk compared with placebo. The findings apply to the population and intervention tested in the trial."
+  },
+  "10.1038/s44271-026-00403-0": {
+    "doi": "10.1038/s44271-026-00403-0",
+    "title": "Influence of solution efficiency and valence of instruction on additive and subtractive solution strategies in humans, GPT-4, and GPT-4o",
+    "source": "https://www.nature.com/articles/s44271-026-00403-0",
+    "checked_on": "2026-12-26",
+    "discover": true,
+    "notes": "The authors compared human participants with GPT-4 in four experiments and GPT-4o in two further experiments. They varied solution efficiency and instruction valence in spatial and linguistic tasks. Both studies found an addition bias, stronger for models than people. Human participants used addition less when subtraction was more efficient. GPT-4 showed the opposite pattern, while GPT-4o matched the human pattern in the language task but showed no efficiency effect in the spatial task. The findings concern these experimental settings."
+  },
+  "10.1016/j.jebo.2026.107414": {
+    "doi": "10.1016/j.jebo.2026.107414",
+    "title": "Generative AI adoption in human creative tasks: Experimental evidence",
+    "source": "https://www.sciencedirect.com/science/article/pii/S0167268126000028",
+    "checked_on": "2026-12-26",
+    "discover": true,
+    "notes": "The preregistered laboratory experiment involved 302 university students as human participants. Researchers randomly selected a subset to receive access to ChatGPT while developing ideas for creative images. Access improved creative performance on average, with the largest effect at intermediate levels of initial creative ability. The comparison with ChatGPT alone did not provide evidence of complementary gains for teams of people and the model. The study also collected subjective reports about the task and attitudes to artificial intelligence."
+  },
+  "10.1038/s44220-026-00637-1": {
+    "doi": "10.1038/s44220-026-00637-1",
+    "title": "Mapping histamine pathway networks in the human brain across cognition and psychiatric disorders",
+    "source": "https://www.nature.com/articles/s44220-026-00637-1",
+    "checked_on": "2026-12-26",
+    "discover": true,
+    "notes": "Researchers integrated transcriptomic, neuroimaging, developmental and functional datasets to map the human brain histamine system. They reported differences between excitatory and inhibitory cell populations in the expression of histamine receptor genes. A regional expression pattern with higher values in frontal and limbic regions predicted H3 receptor binding in independent PET data. Spatial associations with functional maps and structural changes in psychiatric conditions were correlational and do not establish causation."
   }
 }

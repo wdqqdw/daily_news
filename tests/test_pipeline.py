@@ -29,6 +29,23 @@ def paper(doi,title=None,**extra):
     p.update(extra);return p
 
 class SelectionTests(unittest.TestCase):
+    def test_solution_bias_requires_human_strategy_comparisons(self):
+        candidate = paper('10.1/bias','Additive and subtractive solution strategies in humans and GPT-4',
+                          abstract='Experiments compared human participants and models on addition bias and solution efficiency.')
+        self.assertTrue(relevant(candidate,1))
+        self.assertFalse(relevant(dict(candidate,publication_types=['Review']),1))
+        self.assertFalse(relevant(dict(candidate,abstract='LLMs simulate human participants in experiments comparing addition bias and solution efficiency.'),1))
+        self.assertFalse(relevant(dict(candidate,abstract='Experiments compared models on addition bias and solution efficiency.'),1))
+
+    def test_creative_tasks_require_randomized_access_and_measured_performance(self):
+        candidate = paper('10.1/creative','Generative AI adoption in human creative tasks',
+                          abstract='A randomized experiment measured creative performance of human participants with and without access to ChatGPT.',citations=10)
+        self.assertTrue(relevant(candidate,2))
+        self.assertFalse(relevant(dict(candidate,citations=4),2))
+        self.assertFalse(relevant(dict(candidate,publication_types=['Technical Report']),2))
+        self.assertFalse(relevant(dict(candidate,abstract='A randomized experiment measured creative performance of models with access to ChatGPT.'),2))
+        self.assertFalse(relevant(dict(candidate,abstract='Human participants reported their opinions about access to ChatGPT.'),2))
+
     def test_structural_priming_requires_recorded_human_reading_responses(self):
         candidate = paper('10.1/priming','Structural priming in humans and large language models',
                           abstract='We compared EEG responses from 27 human participants during sentence reading with model surprisal.')

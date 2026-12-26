@@ -3240,5 +3240,32 @@
     "summary": "OpenAI 表示，涉及模型推理的研究任务在启动前须通过安全论证。评审围绕模型行为是否符合预期、运行环境能否限制数据外流，以及能否及时发现异常行为展开。公司还公布了一份经过删节的训练安全论证材料。",
     "summary_source": "https://openai.com/index/openai-safety-cases-update/",
     "kind": "公司动态"
+  },
+  "doi:10.1038/s44271-026-00403-0": {
+    "title_zh": "解题效率与指令措辞如何影响人类及 GPT-4、GPT-4o 的加减策略",
+    "summary": "研究通过六项实验比较人类与两种语言模型在空间和语言任务中的解题策略。两者都倾向于增加元素，模型的这一偏好更强。当删减更有效时，人类较少选择增加元素，GPT-4 的变化方向相反。GPT-4o 在语言任务中接近人类表现，在空间任务中则未出现显著的效率效应。",
+    "summary_source": "https://www.nature.com/articles/s44271-026-00403-0"
+  },
+  "doi:10.1016/j.jebo.2026.107414": {
+    "title_zh": "生成式人工智能在创意任务中的应用与实验结果",
+    "summary": "研究让302名大学生构思创意图片，并随机向部分学生开放 ChatGPT。使用 ChatGPT 的学生平均创意表现更好，提升幅度与原有创意能力呈倒 U 形关系，中等水平学生获益最大。与单独使用 ChatGPT 比较时，研究未发现人机合作带来额外优势的证据。",
+    "summary_source": "https://www.sciencedirect.com/science/article/pii/S0167268126000028"
+  },
+  "doi:10.1038/s44220-026-00637-1": {
+    "title_zh": "人脑组胺通路网络与认知及精神障碍的关联",
+    "summary": "研究整合基因表达、脑影像和发育数据，绘制人脑组胺通路的分布。相关基因在额叶和边缘系统的表达较高，空间分布能够预测独立脑影像数据中的 H3 受体结合情况。研究还发现该分布与情绪调节、睡眠、记忆及部分精神障碍的脑结构变化相关，尚不能据此推断因果关系。",
+    "summary_source": "https://www.nature.com/articles/s44220-026-00637-1"
+  },
+  "url:https://openai.com/index/opening-an-openai-office-in-canada": {
+    "title_zh": "OpenAI 宣布在多伦多设立加拿大办公室",
+    "summary": "OpenAI 宣布在多伦多设立办公室并启动当地招聘。公司还介绍了加拿大企业的应用案例，包括零售商 Loblaw 用人工智能助手识别库存与货架陈列问题，以及毕马威加拿大团队利用 Codex 审阅交易文件。",
+    "summary_source": "https://openai.com/index/opening-an-openai-office-in-canada/",
+    "kind": "公司动态"
+  },
+  "url:https://openai.com/index/next-generation-game-development": {
+    "title_zh": "OpenAI 展示 GPT-Ada 辅助游戏开发的两个案例",
+    "summary": "OpenAI 介绍团队在两周内使用 GPT-Ada 制作两款游戏的过程。团队与动画创作者合作，将 CRITTERZ 的场景改编为可互动的游戏，并从零开始制作 Bite Size Town。案例展示了模型如何协助开发者测试玩法和调整场景。",
+    "summary_source": "https://openai.com/index/next-generation-game-development/",
+    "kind": "研究 / 公司动态"
   }
 }
