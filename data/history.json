@@ -3571,6 +3571,42 @@
         "url:https://doi.org/10.1056/nejmoa2612126"
       ],
       "doi": "10.1056/nejmoa2612126"
+    },
+    {
+      "first_pushed": "2026-12-26",
+      "title": "Influence of solution efficiency and valence of instruction on additive and subtractive solution strategies in humans, GPT-4, and GPT-4o",
+      "url": "https://doi.org/10.1038/s44271-026-00403-0",
+      "keys": [
+        "doi:10.1038/s44271-026-00403-0",
+        "title:influenceofsolutionefficiencyandvalenceofinstructiononadditiveandsubtractivesolutionstrategiesinhumansgpt4andgpt4o",
+        "title:解题效率与指令措辞如何影响人类及gpt4gpt4o的加减策略",
+        "url:https://doi.org/10.1038/s44271-026-00403-0"
+      ],
+      "doi": "10.1038/s44271-026-00403-0"
+    },
+    {
+      "first_pushed": "2026-12-26",
+      "title": "Generative AI adoption in human creative tasks: Experimental evidence",
+      "url": "https://doi.org/10.1016/j.jebo.2026.107414",
+      "keys": [
+        "doi:10.1016/j.jebo.2026.107414",
+        "title:generativeaiadoptioninhumancreativetasksexperimentalevidence",
+        "title:生成式人工智能在创意任务中的应用与实验结果",
+        "url:https://doi.org/10.1016/j.jebo.2026.107414"
+      ],
+      "doi": "10.1016/j.jebo.2026.107414"
+    },
+    {
+      "first_pushed": "2026-12-26",
+      "title": "Mapping histamine pathway networks in the human brain across cognition and psychiatric disorders",
+      "url": "https://doi.org/10.1038/s44220-026-00637-1",
+      "keys": [
+        "doi:10.1038/s44220-026-00637-1",
+        "title:mappinghistaminepathwaynetworksinthehumanbrainacrosscognitionandpsychiatricdisorders",
+        "title:人脑组胺通路网络与认知及精神障碍的关联",
+        "url:https://doi.org/10.1038/s44220-026-00637-1"
+      ],
+      "doi": "10.1038/s44220-026-00637-1"
     }
   ],
   "news": [
@@ -7795,6 +7831,39 @@
         "title:anupdateonopenaisapproachtosafetycases",
         "title:openai更新研究任务的安全论证流程",
         "url:https://openai.com/index/openai-safety-cases-update"
+      ],
+      "company": "OpenAI"
+    },
+    {
+      "first_pushed": "2026-12-26",
+      "title": "Qwen Code · Release v0.32.0",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0",
+      "keys": [
+        "title:qwencodereleasev0320",
+        "title:qwencode发布v0320版本",
+        "url:https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0"
+      ],
+      "company": "Qwen"
+    },
+    {
+      "first_pushed": "2026-12-26",
+      "title": "Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "keys": [
+        "title:openai宣布在多伦多设立加拿大办公室",
+        "title:openinganopenaiofficeincanada",
+        "url:https://openai.com/index/opening-an-openai-office-in-canada"
+      ],
+      "company": "OpenAI"
+    },
+    {
+      "first_pushed": "2026-12-26",
+      "title": "The next generation of game development",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "keys": [
+        "title:openai展示gptada辅助游戏开发的两个案例",
+        "title:thenextgenerationofgamedevelopment",
+        "url:https://openai.com/index/next-generation-game-development"
       ],
       "company": "OpenAI"
     }

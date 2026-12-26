@@ -1,0 +1,318 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T15:26:53+08:00",
+  "label": "DAILY EDITION",
+  "papers": [
+    {
+      "type": "journal-article",
+      "title": "Influence of solution efficiency and valence of instruction on additive and subtractive solution strategies in humans, GPT-4, and GPT-4o",
+      "doi": "10.1038/s44271-026-00403-0",
+      "url": "https://doi.org/10.1038/s44271-026-00403-0",
+      "journal": "Communications Psychology",
+      "publisher": "Springer Science and Business Media LLC",
+      "published": "2026-01-28",
+      "authors": "Uhler et al.",
+      "citations": 0,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1038%2Fs44271-026-00403-0",
+      "slot": 1,
+      "freshness": "延伸阅读 · 较早发表 · 其他期刊补充",
+      "reason": "题录涉及语言模型与人的认知、行为或神经表征，适合追踪 LLM 对人的理解与建模。",
+      "evidence": "检索时间：2026-12-26；来源：Crossref；引用数 0，距发表 332 天。优先匹配期刊品牌与主题，再考虑新近程度和引用。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。",
+      "summary": "研究通过六项实验比较人类与两种语言模型在空间和语言任务中的解题策略。两者都倾向于增加元素，模型的这一偏好更强。当删减更有效时，人类较少选择增加元素，GPT-4 的变化方向相反。GPT-4o 在语言任务中接近人类表现，在空间任务中则未出现显著的效率效应。",
+      "tag": "认知与行为建模",
+      "ranking_score": 1.4743,
+      "title_zh": "解题效率与指令措辞如何影响人类及 GPT-4、GPT-4o 的加减策略",
+      "summary_source": "https://www.nature.com/articles/s44271-026-00403-0",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "type": "journal-article",
+      "title": "Generative AI adoption in human creative tasks: Experimental evidence",
+      "doi": "10.1016/j.jebo.2026.107414",
+      "url": "https://doi.org/10.1016/j.jebo.2026.107414",
+      "journal": "Journal of Economic Behavior & Organization",
+      "publisher": "Elsevier BV",
+      "published": "2026-01-15",
+      "authors": "Zhu et al.",
+      "citations": 10,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1016%2Fj.jebo.2026.107414",
+      "publication_date_source": "https://api.openalex.org/works/W7124287075",
+      "slot": 2,
+      "freshness": "延伸阅读 · 较早发表",
+      "reason": "使用人工智能研究人的认知、行为或脑机制，综合主题匹配、引用数与发表时间入选。",
+      "evidence": "检索时间：2026-12-26；来源：Crossref；引用数 10，距发表 345 天。评分依据公开题录、引用总数与发表时间。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。发表日期已按经来源核实的首次在线日期校正。",
+      "summary": "研究让302名大学生构思创意图片，并随机向部分学生开放 ChatGPT。使用 ChatGPT 的学生平均创意表现更好，提升幅度与原有创意能力呈倒 U 形关系，中等水平学生获益最大。与单独使用 ChatGPT 比较时，研究未发现人机合作带来额外优势的证据。",
+      "tag": "研究人的人工智能工作",
+      "ranking_score": 8.635,
+      "title_zh": "生成式人工智能在创意任务中的应用与实验结果",
+      "summary_source": "https://www.sciencedirect.com/science/article/pii/S0167268126000028",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "type": "journal-article",
+      "title": "Mapping histamine pathway networks in the human brain across cognition and psychiatric disorders",
+      "doi": "10.1038/s44220-026-00637-1",
+      "url": "https://doi.org/10.1038/s44220-026-00637-1",
+      "journal": "Nature Mental Health",
+      "publisher": "Springer Science and Business Media LLC",
+      "published": "2026-05-12",
+      "authors": "Martins et al.",
+      "citations": 9,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1038%2Fs44220-026-00637-1",
+      "publication_types": [],
+      "slot": 3,
+      "freshness": "延伸阅读 · 较早发表",
+      "reason": "本次跨领域候选中热度评分最高的未读研究：公开记录 9 次引用，约 1.18 次 / 月。",
+      "evidence": "检索时间：2026-12-26；来源：Crossref；引用数 9，距发表 228 天。评分依据公开题录、引用总数与发表时间。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。",
+      "summary": "研究整合基因表达、脑影像和发育数据，绘制人脑组胺通路的分布。相关基因在额叶和边缘系统的表达较高，空间分布能够预测独立脑影像数据中的 H3 受体结合情况。研究还发现该分布与情绪调节、睡眠、记忆及部分精神障碍的脑结构变化相关，尚不能据此推断因果关系。",
+      "tag": "跨学科 / 引用热度",
+      "ranking_score": 4.7872,
+      "title_zh": "人脑组胺通路网络与认知及精神障碍的关联",
+      "summary_source": "https://www.nature.com/articles/s44220-026-00637-1",
+      "summary_method": "人工核对公开原文"
+    }
+  ],
+  "news": [
+    {
+      "company": "Qwen",
+      "kind": "产品发布",
+      "published": "2026-12-26",
+      "title": "Qwen Code · Release v0.32.0",
+      "summary": "Qwen Code v0.32.0 版本发布，新增了 SSH_LOCAL 存储的会话工作树、隔离的受限线程创建和冷恢复、全球只读的 Ask AI 抽屉等功能。",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0",
+      "source_feed": "https://github.com/QwenLM/qwen-code/releases.atom",
+      "title_zh": "Qwen Code 发布 v0.32.0 版本",
+      "summary_method": "AI 根据官方公告整理",
+      "summary_source": "https://github.com/QwenLM/qwen-code/releases.atom",
+      "summary_model": "Qwen/Qwen2.5-7B-Instruct-GGUF"
+    },
+    {
+      "company": "OpenAI",
+      "kind": "公司动态",
+      "published": "2026-12-22",
+      "title": "Opening an OpenAI Office in Canada",
+      "summary": "OpenAI 宣布在多伦多设立办公室并启动当地招聘。公司还介绍了加拿大企业的应用案例，包括零售商 Loblaw 用人工智能助手识别库存与货架陈列问题，以及毕马威加拿大团队利用 Codex 审阅交易文件。",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "source_feed": "https://openai.com/news/rss.xml",
+      "title_zh": "OpenAI 宣布在多伦多设立加拿大办公室",
+      "summary_source": "https://openai.com/index/opening-an-openai-office-in-canada/",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "company": "OpenAI",
+      "kind": "研究 / 公司动态",
+      "published": "2026-12-21",
+      "title": "The next generation of game development",
+      "summary": "OpenAI 介绍团队在两周内使用 GPT-Ada 制作两款游戏的过程。团队与动画创作者合作，将 CRITTERZ 的场景改编为可互动的游戏，并从零开始制作 Bite Size Town。案例展示了模型如何协助开发者测试玩法和调整场景。",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "source_feed": "https://openai.com/news/rss.xml",
+      "title_zh": "OpenAI 展示 GPT-Ada 辅助游戏开发的两个案例",
+      "summary_source": "https://openai.com/index/next-generation-game-development/",
+      "summary_method": "人工核对公开原文"
+    }
+  ],
+  "notices": [
+    "本期有 1 个来源暂时不可用，内容来自其余可用来源。"
+  ],
+  "sources": [
+    {
+      "source": "AI cognitive strategies",
+      "ok": true,
+      "items": 64
+    },
+    {
+      "source": "Human decision models",
+      "ok": true,
+      "items": 124
+    },
+    {
+      "source": "AI human judgement",
+      "ok": true,
+      "items": 83
+    },
+    {
+      "source": "AI personality correlations",
+      "ok": true,
+      "items": 79
+    },
+    {
+      "source": "LLM human modelling",
+      "ok": true,
+      "items": 75
+    },
+    {
+      "source": "LLM human memory",
+      "ok": true,
+      "items": 103
+    },
+    {
+      "source": "Human reasoning models",
+      "ok": true,
+      "items": 85
+    },
+    {
+      "source": "LLM human concepts",
+      "ok": true,
+      "items": 110
+    },
+    {
+      "source": "Human concept formation",
+      "ok": true,
+      "items": 104
+    },
+    {
+      "source": "Human sentence representations",
+      "ok": true,
+      "items": 101
+    },
+    {
+      "source": "Human visual representations",
+      "ok": true,
+      "items": 119
+    },
+    {
+      "source": "LLM social norms",
+      "ok": true,
+      "items": 72
+    },
+    {
+      "source": "LLM belief modelling",
+      "ok": true,
+      "items": 97
+    },
+    {
+      "source": "LLM social experiments",
+      "ok": true,
+      "items": 71
+    },
+    {
+      "source": "AI human empathy",
+      "ok": true,
+      "items": 73
+    },
+    {
+      "source": "LLM cognition",
+      "ok": true,
+      "items": 86
+    },
+    {
+      "source": "Indexed LLM human research",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "source": "AI human behaviour",
+      "ok": true,
+      "items": 73
+    },
+    {
+      "source": "Indexed AI human research",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "source": "AI human cognition impact",
+      "ok": true,
+      "items": 80
+    },
+    {
+      "source": "Human interaction",
+      "ok": true,
+      "items": 70
+    },
+    {
+      "source": "LLM brain alignment",
+      "ok": true,
+      "items": 90
+    },
+    {
+      "source": "AI human decisions",
+      "ok": true,
+      "items": 119
+    },
+    {
+      "source": "AI personality prediction",
+      "ok": true,
+      "items": 120
+    },
+    {
+      "source": "LLM personality inference",
+      "ok": true,
+      "items": 56
+    },
+    {
+      "source": "LLM social reaction prediction",
+      "ok": true,
+      "items": 75
+    },
+    {
+      "source": "Cross-discipline annual citations",
+      "ok": true,
+      "items": 76
+    },
+    {
+      "source": "News OpenAI",
+      "ok": true,
+      "items": 45
+    },
+    {
+      "source": "News Google DeepMind",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "source": "News NVIDIA",
+      "ok": true,
+      "items": 5
+    },
+    {
+      "source": "News Microsoft Research",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "source": "News Qwen",
+      "ok": true,
+      "items": 3
+    },
+    {
+      "source": "Page https://www.anthropic.com/news",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "source": "Page https://deepseek.com/en/news/",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "source": "Neural models of cognition",
+      "ok": true,
+      "items": 141
+    },
+    {
+      "source": "Cross-discipline recent citations",
+      "ok": true,
+      "items": 9
+    },
+    {
+      "source": "Human representational alignment",
+      "ok": true,
+      "items": 75
+    },
+    {
+      "source": "Page https://api-docs.deepseek.com/news/",
+      "ok": false,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "Verified full-text methods",
+      "ok": true,
+      "items": 3
+    }
+  ],
+  "candidate_count": 2005
+}
