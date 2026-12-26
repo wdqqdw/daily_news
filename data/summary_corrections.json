@@ -3267,5 +3267,11 @@
     "summary": "OpenAI 介绍团队在两周内使用 GPT-Ada 制作两款游戏的过程。团队与动画创作者合作，将 CRITTERZ 的场景改编为可互动的游戏，并从零开始制作 Bite Size Town。案例展示了模型如何协助开发者测试玩法和调整场景。",
     "summary_source": "https://openai.com/index/next-generation-game-development/",
     "kind": "研究 / 公司动态"
+  },
+  "url:https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0": {
+    "title_zh": "Qwen Code 发布 v0.32.0 版本",
+    "summary": "Qwen Code 0.32.0 新增对 SSH_LOCAL 存储中会话工作树的支持。事件收件箱可创建隔离的受限会话并在重启后恢复，Web Shell 新增全局只读的 Ask AI 面板，用户可以结合当前事件的上下文提问。",
+    "summary_source": "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0",
+    "kind": "产品发布"
   }
 }

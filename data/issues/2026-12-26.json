@@ -81,13 +81,12 @@
       "kind": "产品发布",
       "published": "2026-12-26",
       "title": "Qwen Code · Release v0.32.0",
-      "summary": "Qwen Code v0.32.0 版本发布，新增了 SSH_LOCAL 存储的会话工作树、隔离的受限线程创建和冷恢复、全球只读的 Ask AI 抽屉等功能。",
+      "summary": "Qwen Code 0.32.0 新增对 SSH_LOCAL 存储中会话工作树的支持。事件收件箱可创建隔离的受限会话并在重启后恢复，Web Shell 新增全局只读的 Ask AI 面板，用户可以结合当前事件的上下文提问。",
       "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0",
       "source_feed": "https://github.com/QwenLM/qwen-code/releases.atom",
       "title_zh": "Qwen Code 发布 v0.32.0 版本",
-      "summary_method": "AI 根据官方公告整理",
-      "summary_source": "https://github.com/QwenLM/qwen-code/releases.atom",
-      "summary_model": "Qwen/Qwen2.5-7B-Instruct-GGUF"
+      "summary_method": "人工核对公开原文",
+      "summary_source": "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0"
     },
     {
       "company": "OpenAI",
