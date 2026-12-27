@@ -3607,6 +3607,42 @@
         "url:https://doi.org/10.1038/s44220-026-00637-1"
       ],
       "doi": "10.1038/s44220-026-00637-1"
+    },
+    {
+      "first_pushed": "2026-12-27",
+      "title": "When machines judge humanness: findings from an interactive reverse turing test by large language models",
+      "url": "https://doi.org/10.1016/j.chbr.2026.101303",
+      "keys": [
+        "doi:10.1016/j.chbr.2026.101303",
+        "title:whenmachinesjudgehumannessfindingsfromaninteractivereverseturingtestbylargelanguagemodels",
+        "title:机器如何判断对话者是否为人大语言模型的交互式反向图灵测试",
+        "url:https://doi.org/10.1016/j.chbr.2026.101303"
+      ],
+      "doi": "10.1016/j.chbr.2026.101303"
+    },
+    {
+      "first_pushed": "2026-12-27",
+      "title": "Training humans to detect AI-generated faces",
+      "url": "https://doi.org/10.1073/pnas.2602122123",
+      "keys": [
+        "doi:10.1073/pnas.2602122123",
+        "title:traininghumanstodetectaigeneratedfaces",
+        "title:训练人类识别ai生成的人脸",
+        "url:https://doi.org/10.1073/pnas.2602122123"
+      ],
+      "doi": "10.1073/pnas.2602122123"
+    },
+    {
+      "first_pushed": "2026-12-27",
+      "title": "Large reasoning models are autonomous jailbreak agents",
+      "url": "https://doi.org/10.1038/s41467-026-69010-1",
+      "keys": [
+        "doi:10.1038/s41467-026-69010-1",
+        "title:largereasoningmodelsareautonomousjailbreakagents",
+        "title:大型推理模型作为自主越狱代理的安全风险",
+        "url:https://doi.org/10.1038/s41467-026-69010-1"
+      ],
+      "doi": "10.1038/s41467-026-69010-1"
     }
   ],
   "news": [
@@ -7864,6 +7900,28 @@
         "title:openai展示gptada辅助游戏开发的两个案例",
         "title:thenextgenerationofgamedevelopment",
         "url:https://openai.com/index/next-generation-game-development"
+      ],
+      "company": "OpenAI"
+    },
+    {
+      "first_pushed": "2026-12-27",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "keys": [
+        "title:hebbiagetstherightanswerin40fewerstepswithgpt63",
+        "title:hebbia使用gpt63astra简化财务文件分析",
+        "url:https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
+      ],
+      "company": "OpenAI"
+    },
+    {
+      "first_pushed": "2026-12-27",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "keys": [
+        "title:introducinggpt62cyberandcybercriticalmodelsindaybreak",
+        "title:openai在daybreak计划中推出gpt62cyber",
+        "url:https://openai.com/index/introducing-gpt-6-2-cyber"
       ],
       "company": "OpenAI"
     }

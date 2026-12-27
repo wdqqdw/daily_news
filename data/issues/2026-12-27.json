@@ -1,0 +1,305 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T09:44:26+08:00",
+  "label": "DAILY EDITION",
+  "papers": [
+    {
+      "type": "journal-article",
+      "title": "When machines judge humanness: findings from an interactive reverse turing test by large language models",
+      "doi": "10.1016/j.chbr.2026.101303",
+      "url": "https://doi.org/10.1016/j.chbr.2026.101303",
+      "journal": "Computers in Human Behavior Reports",
+      "publisher": "Elsevier BV",
+      "published": "2026-09-12",
+      "authors": "Raynaud et al.",
+      "citations": 0,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1016%2Fj.chbr.2026.101303",
+      "publication_date_source": "https://api.openalex.org/works/W7212366357",
+      "slot": 1,
+      "freshness": "近期研究 · 其他期刊补充",
+      "reason": "题录涉及语言模型与人的认知、行为或神经表征，适合追踪 LLM 对人的理解与建模。",
+      "evidence": "检索时间：2026-12-27；来源：Crossref；引用数 0，距发表 106 天。优先匹配期刊品牌与主题，再考虑新近程度和引用。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。发表日期已按经来源核实的首次在线日期校正。",
+      "summary": "研究让七种大语言模型担任评判者，通过多轮问答判断对方是人还是模型。238 次测试中，模型给 AI 对话者判定为人类的平均概率为 0.88，给真实人类的平均概率为 0.78。结果显示，这些模型在该实验中难以可靠辨别对话者的身份。",
+      "tag": "认知与行为建模",
+      "ranking_score": 2.6648,
+      "title_zh": "机器如何判断对话者是否为人？大语言模型的交互式反向图灵测试",
+      "summary_source": "https://www.sciencedirect.com/science/article/pii/S2451958826003775",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "type": "journal-article",
+      "title": "Training humans to detect AI-generated faces",
+      "doi": "10.1073/pnas.2602122123",
+      "url": "https://doi.org/10.1073/pnas.2602122123",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "publisher": "National Academy of Sciences",
+      "published": "2026-06-29",
+      "authors": "Dawel et al.",
+      "citations": 6,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1073%2Fpnas.2602122123",
+      "publication_types": [],
+      "slot": 2,
+      "freshness": "延伸阅读 · 较早发表",
+      "reason": "使用人工智能研究人的认知、行为或脑机制，综合主题匹配、引用数与发表时间入选。",
+      "evidence": "检索时间：2026-12-27；来源：Crossref；引用数 6，距发表 181 天。评分依据公开题录、引用总数与发表时间。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。",
+      "summary": "研究训练参与者关注面孔的整体视觉印象，并用训练中未出现的人脸测试识别能力。主实验的 45 名参与者表现均有提升，平均准确率接近翻倍，训练后自信程度也更符合实际表现。研究通过重复测试对照和线上复现实验进一步检验了训练效果。",
+      "tag": "研究人的人工智能工作",
+      "ranking_score": 7.9353,
+      "title_zh": "训练人类识别 AI 生成的人脸",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/42372163/",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "type": "journal-article",
+      "title": "Large reasoning models are autonomous jailbreak agents",
+      "doi": "10.1038/s41467-026-69010-1",
+      "url": "https://doi.org/10.1038/s41467-026-69010-1",
+      "journal": "Nature Communications",
+      "publisher": "Springer Science and Business Media LLC",
+      "published": "2026-02-05",
+      "authors": "Hagendorff et al.",
+      "citations": 11,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1038%2Fs41467-026-69010-1",
+      "slot": 3,
+      "freshness": "延伸阅读 · 较早发表",
+      "reason": "本次跨领域候选中热度评分最高的未读研究：公开记录 11 次引用，约 1.02 次 / 月。",
+      "evidence": "检索时间：2026-12-27；来源：Crossref；引用数 11，距发表 325 天。评分依据公开题录、引用总数与发表时间。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。",
+      "summary": "研究评估了四种大型推理模型与九种目标模型交互时的安全风险。结果显示，在所测条件下，目标模型的安全防护多次失效。作者提出，安全评估还应考察模型在多模型交互中是否会促使其他系统产生有害输出。",
+      "tag": "跨学科 / 引用热度",
+      "ranking_score": 4.6695,
+      "title_zh": "大型推理模型作为自主越狱代理的安全风险",
+      "summary_source": "https://www.nature.com/articles/s41467-026-69010-1",
+      "summary_method": "人工核对公开原文"
+    }
+  ],
+  "news": [
+    {
+      "company": "OpenAI",
+      "kind": "合作 / 应用案例",
+      "published": "2026-12-21",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "summary": "OpenAI 介绍了 Hebbia 的企业应用案例。Hebbia 先提取合同和财务报告中的相关信息，再由 GPT-6.3 Astra 结合多份文件进行分析并标明依据。按 Hebbia 的测试，部分分析任务所需步骤从约九步减少到五步。",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "source_feed": "https://openai.com/news/rss.xml",
+      "title_zh": "Hebbia 使用 GPT-6.3 Astra 简化财务文件分析",
+      "summary_source": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra/",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "company": "OpenAI",
+      "kind": "产品发布",
+      "published": "2026-12-21",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "summary": "OpenAI 宣布向部分 Daybreak Red 客户开放 GPT-6.2 Cyber，并扩大其他模型的安全评估试用范围。公司将漏洞修补和防护效果验证列为应用场景，相关模型按客户类别分阶段开放。",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "source_feed": "https://openai.com/news/rss.xml",
+      "title_zh": "OpenAI 在 Daybreak 计划中推出 GPT-6.2 Cyber",
+      "summary_source": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+      "summary_method": "人工核对公开原文"
+    }
+  ],
+  "notices": [
+    "本期有 2 个来源暂时不可用，内容来自其余可用来源。"
+  ],
+  "sources": [
+    {
+      "source": "Human decision models",
+      "ok": true,
+      "items": 124
+    },
+    {
+      "source": "AI human judgement",
+      "ok": true,
+      "items": 83
+    },
+    {
+      "source": "AI personality correlations",
+      "ok": true,
+      "items": 79
+    },
+    {
+      "source": "AI cognitive strategies",
+      "ok": true,
+      "items": 64
+    },
+    {
+      "source": "LLM human modelling",
+      "ok": true,
+      "items": 75
+    },
+    {
+      "source": "LLM human memory",
+      "ok": true,
+      "items": 103
+    },
+    {
+      "source": "LLM human concepts",
+      "ok": true,
+      "items": 110
+    },
+    {
+      "source": "Human visual representations",
+      "ok": true,
+      "items": 118
+    },
+    {
+      "source": "Human concept formation",
+      "ok": true,
+      "items": 104
+    },
+    {
+      "source": "Human sentence representations",
+      "ok": true,
+      "items": 102
+    },
+    {
+      "source": "Indexed LLM human research",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "source": "LLM belief modelling",
+      "ok": true,
+      "items": 95
+    },
+    {
+      "source": "LLM social norms",
+      "ok": true,
+      "items": 73
+    },
+    {
+      "source": "AI human empathy",
+      "ok": true,
+      "items": 74
+    },
+    {
+      "source": "LLM cognition",
+      "ok": true,
+      "items": 85
+    },
+    {
+      "source": "LLM social experiments",
+      "ok": true,
+      "items": 71
+    },
+    {
+      "source": "Human interaction",
+      "ok": true,
+      "items": 70
+    },
+    {
+      "source": "Human reasoning models",
+      "ok": false,
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "source": "AI human cognition impact",
+      "ok": true,
+      "items": 80
+    },
+    {
+      "source": "AI human behaviour",
+      "ok": true,
+      "items": 74
+    },
+    {
+      "source": "AI personality prediction",
+      "ok": true,
+      "items": 120
+    },
+    {
+      "source": "AI human decisions",
+      "ok": true,
+      "items": 120
+    },
+    {
+      "source": "LLM personality inference",
+      "ok": true,
+      "items": 56
+    },
+    {
+      "source": "Human representational alignment",
+      "ok": true,
+      "items": 75
+    },
+    {
+      "source": "Neural models of cognition",
+      "ok": true,
+      "items": 142
+    },
+    {
+      "source": "Indexed AI human research",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "source": "LLM social reaction prediction",
+      "ok": true,
+      "items": 75
+    },
+    {
+      "source": "News OpenAI",
+      "ok": true,
+      "items": 44
+    },
+    {
+      "source": "News Google DeepMind",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "source": "News NVIDIA",
+      "ok": true,
+      "items": 5
+    },
+    {
+      "source": "News Microsoft Research",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "source": "News Qwen",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "source": "Page https://www.anthropic.com/news",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "source": "Page https://deepseek.com/en/news/",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "source": "Cross-discipline annual citations",
+      "ok": true,
+      "items": 76
+    },
+    {
+      "source": "Cross-discipline recent citations",
+      "ok": true,
+      "items": 9
+    },
+    {
+      "source": "Page https://api-docs.deepseek.com/news/",
+      "ok": false,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "LLM brain alignment",
+      "ok": true,
+      "items": 90
+    },
+    {
+      "source": "Verified full-text methods",
+      "ok": true,
+      "items": 3
+    }
+  ],
+  "candidate_count": 1929
+}
