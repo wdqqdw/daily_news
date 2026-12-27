@@ -3273,5 +3273,32 @@
     "summary": "Qwen Code 0.32.0 新增对 SSH_LOCAL 存储中会话工作树的支持。事件收件箱可创建隔离的受限会话并在重启后恢复，Web Shell 新增全局只读的 Ask AI 面板，用户可以结合当前事件的上下文提问。",
     "summary_source": "https://github.com/QwenLM/qwen-code/releases/tag/v0.32.0",
     "kind": "产品发布"
+  },
+  "doi:10.1016/j.chbr.2026.101303": {
+    "title_zh": "机器如何判断对话者是否为人？大语言模型的交互式反向图灵测试",
+    "summary": "研究让七种大语言模型担任评判者，通过多轮问答判断对方是人还是模型。238 次测试中，模型给 AI 对话者判定为人类的平均概率为 0.88，给真实人类的平均概率为 0.78。结果显示，这些模型在该实验中难以可靠辨别对话者的身份。",
+    "summary_source": "https://www.sciencedirect.com/science/article/pii/S2451958826003775"
+  },
+  "doi:10.1073/pnas.2602122123": {
+    "title_zh": "训练人类识别 AI 生成的人脸",
+    "summary": "研究训练参与者关注面孔的整体视觉印象，并用训练中未出现的人脸测试识别能力。主实验的 45 名参与者表现均有提升，平均准确率接近翻倍，训练后自信程度也更符合实际表现。研究通过重复测试对照和线上复现实验进一步检验了训练效果。",
+    "summary_source": "https://pubmed.ncbi.nlm.nih.gov/42372163/"
+  },
+  "doi:10.1038/s41467-026-69010-1": {
+    "title_zh": "大型推理模型作为自主越狱代理的安全风险",
+    "summary": "研究评估了四种大型推理模型与九种目标模型交互时的安全风险。结果显示，在所测条件下，目标模型的安全防护多次失效。作者提出，安全评估还应考察模型在多模型交互中是否会促使其他系统产生有害输出。",
+    "summary_source": "https://www.nature.com/articles/s41467-026-69010-1"
+  },
+  "url:https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra": {
+    "title_zh": "Hebbia 使用 GPT-6.3 Astra 简化财务文件分析",
+    "summary": "OpenAI 介绍了 Hebbia 的企业应用案例。Hebbia 先提取合同和财务报告中的相关信息，再由 GPT-6.3 Astra 结合多份文件进行分析并标明依据。按 Hebbia 的测试，部分分析任务所需步骤从约九步减少到五步。",
+    "summary_source": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra/",
+    "kind": "合作 / 应用案例"
+  },
+  "url:https://openai.com/index/introducing-gpt-6-2-cyber": {
+    "title_zh": "OpenAI 在 Daybreak 计划中推出 GPT-6.2 Cyber",
+    "summary": "OpenAI 宣布向部分 Daybreak Red 客户开放 GPT-6.2 Cyber，并扩大其他模型的安全评估试用范围。公司将漏洞修补和防护效果验证列为应用场景，相关模型按客户类别分阶段开放。",
+    "summary_source": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+    "kind": "产品发布"
   }
 }

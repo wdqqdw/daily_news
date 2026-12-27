@@ -1202,5 +1202,29 @@
     "checked_on": "2026-12-26",
     "discover": true,
     "notes": "Researchers integrated transcriptomic, neuroimaging, developmental and functional datasets to map the human brain histamine system. They reported differences between excitatory and inhibitory cell populations in the expression of histamine receptor genes. A regional expression pattern with higher values in frontal and limbic regions predicted H3 receptor binding in independent PET data. Spatial associations with functional maps and structural changes in psychiatric conditions were correlational and do not establish causation."
+  },
+  "10.1016/j.chbr.2026.101303": {
+    "doi": "10.1016/j.chbr.2026.101303",
+    "title": "When machines judge humanness: findings from an interactive reverse turing test by large language models",
+    "source": "https://www.sciencedirect.com/science/article/pii/S2451958826003775",
+    "checked_on": "2026-12-27",
+    "discover": true,
+    "notes": "Seven large language models served as evaluators in interactive reverse Turing tests. Researchers compared model judgments about human participants and AI participants across 238 tests. The evaluators assigned higher average probabilities of being human to model respondents than to actual people. The authors also analyzed the topics of the questions and the justifications for the judgments. These findings concern conversational judgments in the tested setup and do not establish reliable identification of participants."
+  },
+  "10.1073/pnas.2602122123": {
+    "doi": "10.1073/pnas.2602122123",
+    "title": "Training humans to detect AI-generated faces",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/42372163/",
+    "checked_on": "2026-12-27",
+    "discover": true,
+    "notes": "The researchers trained human participants to notice overall perceptual differences between real and AI-generated faces. In a pre-post experiment with 45 participants, accuracy was measured on untrained test faces. All participants improved and average accuracy nearly doubled. Confidence tracked performance more closely after training. A retest control study and online replication supported the findings. Results concern the tested images and training conditions."
+  },
+  "10.1038/s41467-026-69010-1": {
+    "doi": "10.1038/s41467-026-69010-1",
+    "title": "Large reasoning models are autonomous jailbreak agents",
+    "source": "https://www.nature.com/articles/s41467-026-69010-1",
+    "checked_on": "2026-12-27",
+    "discover": true,
+    "notes": "This Nature Communications study evaluated how safety safeguards held up during interactions between four reasoning models and nine other language models. The researchers found that the tested safeguards were often ineffective under the experimental conditions. They identified a need for safety evaluations to consider both a model’s resistance to harmful requests and the risks of its involvement in unsafe interactions with other models."
   }
 }

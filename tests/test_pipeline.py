@@ -29,6 +29,23 @@ def paper(doi,title=None,**extra):
     p.update(extra);return p
 
 class SelectionTests(unittest.TestCase):
+    def test_reverse_turing_comparison_requires_human_respondents(self):
+        candidate = paper('10.1/reverse','Interactive reverse Turing test by large language models',
+                          abstract='Model evaluators compared judgments of human participants and AI participants.')
+        self.assertTrue(relevant(candidate,1))
+        self.assertFalse(relevant(dict(candidate,publication_types=['Review']),1))
+        self.assertFalse(relevant(dict(candidate,abstract='LLMs simulate human participants and compare judgments of AI participants.'),1))
+        self.assertFalse(relevant(dict(candidate,abstract='Model evaluators compared judgments of human participants only.'),1))
+
+    def test_face_training_requires_human_perceptual_performance(self):
+        candidate = paper('10.1/faces','Training humans to detect AI-generated faces',
+                          abstract='A pre-post experiment measured accuracy of human participants on unseen test faces.',citations=6)
+        self.assertTrue(relevant(candidate,2))
+        self.assertFalse(relevant(dict(candidate,citations=4),2))
+        self.assertFalse(relevant(dict(candidate,publication_types=['Technical Report']),2))
+        self.assertFalse(relevant(dict(candidate,abstract='A pre-post experiment measured model accuracy on unseen test faces.'),2))
+        self.assertFalse(relevant(dict(candidate,abstract='Human participants rated faces without a training experiment.'),2))
+
     def test_solution_bias_requires_human_strategy_comparisons(self):
         candidate = paper('10.1/bias','Additive and subtractive solution strategies in humans and GPT-4',
                           abstract='Experiments compared human participants and models on addition bias and solution efficiency.')

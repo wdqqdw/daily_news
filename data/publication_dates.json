@@ -220,5 +220,10 @@
     "published": "2026-01-15",
     "source": "https://api.openalex.org/works/W7124287075",
     "reason": "OpenAlex gives the exact date for this DOI, consistent with the electronic publication date recorded by Book学术 and the Crossref registration date. The journal issue is dated February 2026."
+  },
+  "10.1016/j.chbr.2026.101303": {
+    "published": "2026-09-12",
+    "source": "https://api.openalex.org/works/W7212366357",
+    "reason": "The OpenAlex record for this DOI lists 12 September 2026, consistent with Crossref registration. Crossref supplies only the December issue month."
   }
 }

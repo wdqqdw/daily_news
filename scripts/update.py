@@ -379,6 +379,15 @@ def relevant(p, slot):
         if LLM_REPORTING_ONLY.search(p.get('abstract','')):return False
         # Require cognition/people in title, LLM signal in title or abstract.
         text = title+' '+p.get('abstract','')[:1200]
+        # Reverse Turing studies evaluate models' judgments of human responses.
+        # Require a comparison with real human participants and model respondents.
+        reverse_turing = (re.search(r'\breverse turing tests?\b',title,re.I)
+                          and observed_comparison
+                          and re.search(r'\bhuman participants\b',conversation_source,re.I)
+                          and re.search(r'\b(?:AI participants|model respondents)\b',conversation_source,re.I)
+                          and re.search(r'\b(?:judg\w*|evaluat\w*)\b',conversation_source,re.I)
+                          and re.search(r'\b(?:compar\w*|probabilit\w*)\b',conversation_source,re.I))
+        if reverse_turing and LLM.search(text):return True
         # Compare human and model strategy choices in controlled tasks.
         solution_bias = (re.search(r'\badditive and subtractive solution strategies\b',title,re.I)
                          and observed_comparison
@@ -653,6 +662,15 @@ def relevant(p, slot):
         return bool((COGNITION.search(title) or LANGUAGE_COGNITION.search(title) or human_reactions or human_conversation or human_communication or human_concepts or human_affect or human_imitation or human_language_prediction or empathic_judgement or human_moral_estimation or human_lexical) and (HUMAN_SUBJECT_TITLE.search(title) or empathic_judgement or human_moral_estimation) and (PERSON_TARGET.search(text) or LANGUAGE_COGNITION.search(title) or human_reactions or human_conversation or human_communication or human_concepts or human_affect or human_imitation or human_language_prediction or empathic_judgement or human_moral_estimation or human_lexical) and (MODELLING.search(text) or empathic_judgement or human_moral_estimation or human_lexical) and LLM.search(text))
     if slot == 2:
         text = title + ' ' + p.get('abstract','')[:1400]
+        # Human perception of generated faces requires a measured change in
+        # participants' performance, including testing on previously unseen faces.
+        face_detection = (re.search(r'\btraining humans to detect AI.generated faces\b',title,re.I)
+                          and observed_comparison
+                          and re.search(r'\bhuman participants\b',conversation_source,re.I)
+                          and re.search(r'\b(?:pre.post|before and after training)\b',conversation_source,re.I)
+                          and re.search(r'\b(?:untrained|unseen) (?:test )?faces\b',conversation_source,re.I)
+                          and re.search(r'\baccuracy\b',conversation_source,re.I))
+        if face_detection and AI.search(title):return p.get('citations',0)>=5
         # Randomized access to generative AI can measure human creative
         # performance against a control group of people doing the same task.
         creative_tasks = (re.search(r'\bhuman creative tasks?\b',title,re.I)
