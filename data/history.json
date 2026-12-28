@@ -3643,6 +3643,42 @@
         "url:https://doi.org/10.1038/s41467-026-69010-1"
       ],
       "doi": "10.1038/s41467-026-69010-1"
+    },
+    {
+      "first_pushed": "2026-12-28",
+      "title": "Do participant-matched LLM personas approximate human survey data?",
+      "url": "https://doi.org/10.1016/j.paid.2026.113915",
+      "keys": [
+        "doi:10.1016/j.paid.2026.113915",
+        "title:doparticipantmatchedllmpersonasapproximatehumansurveydata",
+        "title:与参与者匹配的大语言模型角色能否复现人类问卷数据",
+        "url:https://doi.org/10.1016/j.paid.2026.113915"
+      ],
+      "doi": "10.1016/j.paid.2026.113915"
+    },
+    {
+      "first_pushed": "2026-12-28",
+      "title": "Trust and AI weight: human-AI collaboration in organizational management decision-making",
+      "url": "https://doi.org/10.3389/forgp.2025.1419403",
+      "keys": [
+        "doi:10.3389/forgp.2025.1419403",
+        "title:trustandaiweighthumanaicollaborationinorganizationalmanagementdecisionmaking",
+        "title:信任与ai决策权重组织管理中的人机协作",
+        "url:https://doi.org/10.3389/forgp.2025.1419403"
+      ],
+      "doi": "10.3389/forgp.2025.1419403"
+    },
+    {
+      "first_pushed": "2026-12-28",
+      "title": "Ultra-strong Ionic Hydrogels for Machine Learning Enabled Human Machine Interfaces",
+      "url": "https://doi.org/10.1007/s42765-025-00653-3",
+      "keys": [
+        "doi:10.1007/s42765-025-00653-3",
+        "title:ultrastrongionichydrogelsformachinelearningenabledhumanmachineinterfaces",
+        "title:用于机器学习人机界面的高强度离子水凝胶",
+        "url:https://doi.org/10.1007/s42765-025-00653-3"
+      ],
+      "doi": "10.1007/s42765-025-00653-3"
     }
   ],
   "news": [
@@ -7922,6 +7958,50 @@
         "title:introducinggpt62cyberandcybercriticalmodelsindaybreak",
         "title:openai在daybreak计划中推出gpt62cyber",
         "url:https://openai.com/index/introducing-gpt-6-2-cyber"
+      ],
+      "company": "OpenAI"
+    },
+    {
+      "first_pushed": "2026-12-28",
+      "title": "Qwen Code · Release v0.33.1",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.33.1",
+      "keys": [
+        "title:qwencode0331支持独立命令行程序和会话审批提示",
+        "title:qwencodereleasev0331",
+        "url:https://github.com/QwenLM/qwen-code/releases/tag/v0.33.1"
+      ],
+      "company": "Qwen"
+    },
+    {
+      "first_pushed": "2026-12-28",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "keys": [
+        "title:dedicatedcryptanalysissafeguardsforgemini",
+        "title:googledeepmind为gemini增加密码安全防护",
+        "url:https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini"
+      ],
+      "company": "Google DeepMind"
+    },
+    {
+      "first_pushed": "2026-12-28",
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "keys": [
+        "title:frombettermodelstofasterinferencewithetched",
+        "title:openai与etched合作优化芯片推理软件",
+        "url:https://openai.com/index/faster-inference-with-etched"
+      ],
+      "company": "OpenAI"
+    },
+    {
+      "first_pushed": "2026-12-28",
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "keys": [
+        "title:howmeesholetsaiclearlowriskpullrequests",
+        "title:meesho用codexsdk辅助审查代码变更",
+        "url:https://openai.com/business/customer-stories/meesho-code-review-codex"
       ],
       "company": "OpenAI"
     }

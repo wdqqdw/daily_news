@@ -1,0 +1,329 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T14:05:31+08:00",
+  "label": "DAILY EDITION",
+  "papers": [
+    {
+      "type": "journal-article",
+      "title": "Do participant-matched LLM personas approximate human survey data?",
+      "doi": "10.1016/j.paid.2026.113915",
+      "url": "https://doi.org/10.1016/j.paid.2026.113915",
+      "journal": "Personality and Individual Differences",
+      "publisher": "Elsevier BV",
+      "published": "2026-06-01",
+      "authors": "Stojanov",
+      "citations": 2,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1016%2Fj.paid.2026.113915",
+      "publication_date_source": "https://api.openalex.org/works/W7163006761",
+      "slot": 1,
+      "freshness": "延伸阅读 · 较早发表 · 其他期刊补充",
+      "reason": "题录涉及语言模型与人的认知、行为或神经表征，适合追踪 LLM 对人的理解与建模。",
+      "evidence": "检索时间：2026-12-28；来源：Crossref；引用数 2，距发表 210 天。优先匹配期刊品牌与主题，再考虑新近程度和引用。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。发表日期已按经来源核实的首次在线日期校正。",
+      "summary": "研究将177名参与者在91个心理构念上的问卷回答与 GPT-4o 模拟角色的回答逐一比较。加入大五人格评分后，模拟回答与本人回答的差距略有缩小，但模型仍难以准确反映不同个体之间的差异。期刊勘误修正了部分稳健性分析，主要结论保持一致。",
+      "tag": "认知与行为建模",
+      "ranking_score": 5.23,
+      "title_zh": "与参与者匹配的大语言模型角色能否复现人类问卷数据？",
+      "summary_source": "https://www.sciencedirect.com/science/article/pii/S0191886926002795",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "type": "journal-article",
+      "title": "Trust and AI weight: human-AI collaboration in organizational management decision-making",
+      "doi": "10.3389/forgp.2025.1419403",
+      "url": "https://doi.org/10.3389/forgp.2025.1419403",
+      "journal": "Frontiers in Organizational Psychology",
+      "publisher": "Frontiers Media SA",
+      "published": "2025-06-18",
+      "authors": "Wen et al.",
+      "citations": 50,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.3389%2Fforgp.2025.1419403",
+      "slot": 2,
+      "freshness": "延伸阅读 · 较早发表",
+      "reason": "使用人工智能研究人的认知、行为或脑机制，综合主题匹配、引用数与发表时间入选。",
+      "evidence": "检索时间：2026-12-28；来源：Crossref；引用数 50，距发表 558 天。评分依据公开题录、引用总数与发表时间。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。",
+      "summary": "两项情境调查分别让111名和210名参与者在招聘和员工绩效评估中分配 AI 的决策权重。对 AI 越信任的参与者通常赋予它更高权重，合作意愿在其中起中介作用。当参与者认为 AI 有更多自主意志时，信任与合作意愿之间的关联较弱。",
+      "tag": "研究人的人工智能工作",
+      "ranking_score": 13.9306,
+      "title_zh": "信任与 AI 决策权重：组织管理中的人机协作",
+      "summary_source": "https://www.frontiersin.org/journals/organizational-psychology/articles/10.3389/forgp.2025.1419403/full",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "type": "journal-article",
+      "title": "Ultra-strong Ionic Hydrogels for Machine Learning Enabled Human Machine Interfaces",
+      "doi": "10.1007/s42765-025-00653-3",
+      "url": "https://doi.org/10.1007/s42765-025-00653-3",
+      "journal": "Advanced Fiber Materials",
+      "publisher": "Springer Science and Business Media LLC",
+      "published": "2026-01-30",
+      "authors": "Xie et al.",
+      "citations": 11,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1007%2Fs42765-025-00653-3",
+      "publication_types": [],
+      "slot": 3,
+      "freshness": "延伸阅读 · 较早发表",
+      "reason": "本次跨领域候选中热度评分最高的未读研究：公开记录 11 次引用，约 0.99 次 / 月。",
+      "evidence": "检索时间：2026-12-28；来源：Crossref；引用数 11，距发表 332 天。评分依据公开题录、引用总数与发表时间。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。",
+      "summary": "研究团队利用聚乙烯醇和纤维素纳米纤维构建双网络离子水凝胶。材料经过1000次压缩循环后仍能输出稳定的电阻信号，可用于监测关节弯曲与姿势。团队将水凝胶压力键盘与卷积神经网络结合，在实验条件下对按键动态特征的分类准确率达到95.2%。",
+      "tag": "跨学科 / 引用热度",
+      "ranking_score": 4.6344,
+      "title_zh": "用于机器学习人机界面的高强度离子水凝胶",
+      "summary_source": "https://link.springer.com/article/10.1007/s42765-025-00653-3",
+      "summary_method": "人工核对公开原文"
+    }
+  ],
+  "news": [
+    {
+      "company": "Qwen",
+      "kind": "产品发布",
+      "published": "2026-12-28",
+      "title": "Qwen Code · Release v0.33.1",
+      "summary": "新版提供构建独立命令行程序的脚本，支持部分 macOS 和 Linux 平台，运行时无需另装 Node 或 Bun。托管代理的会话列表现可显示待审批事项和待回答的问题，Web Shell 也支持直接修改模型标识。",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.33.1",
+      "source_feed": "https://github.com/QwenLM/qwen-code/releases.atom",
+      "title_zh": "Qwen Code 0.33.1 支持独立命令行程序和会话审批提示",
+      "summary_source": "https://github.com/QwenLM/qwen-code/releases/tag/v0.33.1",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "company": "Google DeepMind",
+      "kind": "公司动态",
+      "published": "2026-12-27",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "summary": "Google DeepMind 宣布在部分 Gemini 模型中逐步上线专门的安全限制，以防止模型被用于破解广泛使用的密码方案。公司表示，软件安全审查、标准加密库集成和密码学基础教学仍受支持。",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "source_feed": "https://deepmind.google/blog/rss.xml",
+      "title_zh": "Google DeepMind 为 Gemini 增加密码安全防护",
+      "summary_source": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini//",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "company": "OpenAI",
+      "kind": "研究 / 公司动态",
+      "published": "2026-12-18",
+      "title": "From better models to faster inference with Etched",
+      "summary": "OpenAI 介绍了与 Etched 合作开发推理软件的测试结果。团队称，模型在28小时内将 Kimi-K3 的一项计算内核优化至该硬件估算性能上限的97%。这个比例针对特定内核，整套模型的推理表现还取决于其他环节。",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "source_feed": "https://openai.com/news/rss.xml",
+      "title_zh": "OpenAI 与 Etched 合作优化芯片推理软件",
+      "summary_source": "https://openai.com/index/faster-inference-with-etched/",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "company": "OpenAI",
+      "kind": "合作 / 应用案例",
+      "published": "2026-12-15",
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "summary": "OpenAI 介绍印度电商平台 Meesho 的代码审查系统。系统使用 GPT-6.1 Sol 和 Codex SDK 检查代码变更中的缺陷，自动处理低风险的合并请求，并将需要进一步判断的高风险变更提交人工审查。",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "source_feed": "https://openai.com/news/rss.xml",
+      "title_zh": "Meesho 用 Codex SDK 辅助审查代码变更",
+      "summary_source": "https://openai.com/business/customer-stories/meesho-code-review-codex/",
+      "summary_method": "人工核对公开原文"
+    }
+  ],
+  "notices": [
+    "本期有 1 个来源暂时不可用，内容来自其余可用来源。"
+  ],
+  "sources": [
+    {
+      "source": "AI cognitive strategies",
+      "ok": true,
+      "items": 62
+    },
+    {
+      "source": "Human decision models",
+      "ok": true,
+      "items": 124
+    },
+    {
+      "source": "AI human judgement",
+      "ok": true,
+      "items": 82
+    },
+    {
+      "source": "AI personality correlations",
+      "ok": true,
+      "items": 79
+    },
+    {
+      "source": "LLM human modelling",
+      "ok": true,
+      "items": 75
+    },
+    {
+      "source": "Human reasoning models",
+      "ok": true,
+      "items": 81
+    },
+    {
+      "source": "LLM human memory",
+      "ok": true,
+      "items": 103
+    },
+    {
+      "source": "LLM human concepts",
+      "ok": true,
+      "items": 111
+    },
+    {
+      "source": "Human visual representations",
+      "ok": true,
+      "items": 118
+    },
+    {
+      "source": "Human concept formation",
+      "ok": true,
+      "items": 104
+    },
+    {
+      "source": "LLM social norms",
+      "ok": true,
+      "items": 71
+    },
+    {
+      "source": "LLM belief modelling",
+      "ok": true,
+      "items": 98
+    },
+    {
+      "source": "LLM social experiments",
+      "ok": true,
+      "items": 71
+    },
+    {
+      "source": "AI human empathy",
+      "ok": true,
+      "items": 73
+    },
+    {
+      "source": "Human sentence representations",
+      "ok": true,
+      "items": 102
+    },
+    {
+      "source": "Indexed LLM human research",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "source": "AI human behaviour",
+      "ok": true,
+      "items": 74
+    },
+    {
+      "source": "AI human cognition impact",
+      "ok": true,
+      "items": 79
+    },
+    {
+      "source": "Human interaction",
+      "ok": true,
+      "items": 68
+    },
+    {
+      "source": "LLM cognition",
+      "ok": true,
+      "items": 85
+    },
+    {
+      "source": "LLM brain alignment",
+      "ok": true,
+      "items": 90
+    },
+    {
+      "source": "AI human decisions",
+      "ok": true,
+      "items": 119
+    },
+    {
+      "source": "AI personality prediction",
+      "ok": true,
+      "items": 119
+    },
+    {
+      "source": "LLM personality inference",
+      "ok": true,
+      "items": 56
+    },
+    {
+      "source": "Indexed AI human research",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "source": "Human representational alignment",
+      "ok": true,
+      "items": 67
+    },
+    {
+      "source": "Neural models of cognition",
+      "ok": true,
+      "items": 139
+    },
+    {
+      "source": "News OpenAI",
+      "ok": true,
+      "items": 44
+    },
+    {
+      "source": "News Google DeepMind",
+      "ok": true,
+      "items": 11
+    },
+    {
+      "source": "News NVIDIA",
+      "ok": true,
+      "items": 5
+    },
+    {
+      "source": "News Microsoft Research",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "source": "News Qwen",
+      "ok": true,
+      "items": 3
+    },
+    {
+      "source": "Page https://www.anthropic.com/news",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "source": "Page https://deepseek.com/en/news/",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "source": "Cross-discipline annual citations",
+      "ok": true,
+      "items": 76
+    },
+    {
+      "source": "Cross-discipline recent citations",
+      "ok": true,
+      "items": 9
+    },
+    {
+      "source": "Page https://api-docs.deepseek.com/news/",
+      "ok": false,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "LLM social reaction prediction",
+      "ok": true,
+      "items": 76
+    },
+    {
+      "source": "Verified full-text methods",
+      "ok": true,
+      "items": 4
+    }
+  ],
+  "candidate_count": 1988
+}
