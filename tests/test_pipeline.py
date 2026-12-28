@@ -29,6 +29,15 @@ def paper(doi,title=None,**extra):
     p.update(extra);return p
 
 class SelectionTests(unittest.TestCase):
+    def test_matched_personas_require_individual_human_questionnaire_data(self):
+        candidate = paper('10.1/matched','Do participant-matched LLM personas approximate human survey data?',
+                          abstract='Human participants completed questionnaires. We compared individual-level responses with model predictions.')
+        self.assertFalse(relevant(dict(candidate,title='A survey of participant-matched LLM personas'),1))
+        self.assertTrue(relevant(candidate,1))
+        self.assertFalse(relevant(dict(candidate,publication_types=['Review']),1))
+        self.assertFalse(relevant(dict(candidate,abstract='LLMs simulate human participants for individual-level questionnaire comparisons.'),1))
+        self.assertFalse(relevant(dict(candidate,abstract='Human participants completed questionnaires without individual-level comparisons.'),1))
+
     def test_reverse_turing_comparison_requires_human_respondents(self):
         candidate = paper('10.1/reverse','Interactive reverse Turing test by large language models',
                           abstract='Model evaluators compared judgments of human participants and AI participants.')

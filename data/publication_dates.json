@@ -225,5 +225,10 @@
     "published": "2026-09-12",
     "source": "https://api.openalex.org/works/W7212366357",
     "reason": "The OpenAlex record for this DOI lists 12 September 2026, consistent with Crossref registration. Crossref supplies only the December issue month."
+  },
+  "10.1016/j.paid.2026.113915": {
+    "published": "2026-06-01",
+    "source": "https://api.openalex.org/works/W7163006761",
+    "reason": "OpenAlex records 1 June 2026 for the article DOI, consistent with its Crossref registration. Crossref supplies only the October issue month."
   }
 }

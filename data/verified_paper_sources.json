@@ -1226,5 +1226,37 @@
     "checked_on": "2026-12-27",
     "discover": true,
     "notes": "This Nature Communications study evaluated how safety safeguards held up during interactions between four reasoning models and nine other language models. The researchers found that the tested safeguards were often ineffective under the experimental conditions. They identified a need for safety evaluations to consider both a model’s resistance to harmful requests and the risks of its involvement in unsafe interactions with other models."
+  },
+  "10.1016/j.paid.2026.113915": {
+    "doi": "10.1016/j.paid.2026.113915",
+    "title": "Do participant-matched LLM personas approximate human survey data?",
+    "source": "https://www.sciencedirect.com/science/article/pii/S0191886926002795",
+    "checked_on": "2026-12-28",
+    "discover": true,
+    "notes": "The researchers compared the questionnaire responses of 177 human participants with GPT-4o personas matched on demographics, with or without Big Five scores. The individual-level analysis spanned 91 psychological constructs. Providing Big Five scores slightly reduced the distances between people and their model counterparts. Correspondence across people within each construct remained weak. The publisher corrigendum for the replicate-averaged sensitivity analysis states that the main results and conclusions were unchanged."
+  },
+  "10.3389/forgp.2025.1419403": {
+    "doi": "10.3389/forgp.2025.1419403",
+    "title": "Trust and AI weight: human-AI collaboration in organizational management decision-making",
+    "source": "https://www.frontiersin.org/journals/organizational-psychology/articles/10.3389/forgp.2025.1419403/full",
+    "checked_on": "2026-12-28",
+    "discover": true,
+    "notes": "The studies investigated human decision-making in collaboration with artificial intelligence. Two studies of human participants used scenarios involving hiring and employee performance evaluation. The researchers collected 111 responses in the first study and 210 in the second. Participants assigned a decision weight to AI in a hypothetical human-AI collaboration. Higher trust was associated with greater weight given to AI, with willingness to collaborate acting as a mediator in the analysis. Perceived free will of AI moderated the association between trust and willingness to collaborate. The findings are based on survey responses to scenarios."
+  },
+  "10.1038/s41746-026-02353-7": {
+    "doi": "10.1038/s41746-026-02353-7",
+    "title": "Scaling medical device regulatory science using large language models",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41644679/",
+    "checked_on": "2026-12-28",
+    "discover": true,
+    "notes": "The researchers evaluated large language models for structured information extraction from medical device regulatory documents. They used expert annotations and model-based evaluation to assess extraction accuracy across premarket and postmarket records. Accuracy often reached at least 80 percent, depending on the attribute. The study illustrated applications in tracking validation practices, classifying device reports and investigating potential risk factors for adverse events after commercialization."
+  },
+  "10.1007/s42765-025-00653-3": {
+    "doi": "10.1007/s42765-025-00653-3",
+    "title": "Ultra-strong Ionic Hydrogels for Machine Learning Enabled Human Machine Interfaces",
+    "source": "https://link.springer.com/article/10.1007/s42765-025-00653-3",
+    "checked_on": "2026-12-28",
+    "discover": true,
+    "notes": "The team developed an ionic hydrogel for human-machine interfaces using a double network of polyvinyl alcohol and cellulose nanofibers. The material retained stable resistance signals over 1000 compression cycles. The authors demonstrated sensing of movements and posture, and combined a pressure-sensing keyboard with a neural network. In their experiment the system classified keystroke dynamics with 95.2 percent accuracy. The results apply to the reported test conditions."
   }
 }

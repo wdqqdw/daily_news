@@ -3300,5 +3300,49 @@
     "summary": "OpenAI 宣布向部分 Daybreak Red 客户开放 GPT-6.2 Cyber，并扩大其他模型的安全评估试用范围。公司将漏洞修补和防护效果验证列为应用场景，相关模型按客户类别分阶段开放。",
     "summary_source": "https://openai.com/index/introducing-gpt-6-2-cyber/",
     "kind": "产品发布"
+  },
+  "doi:10.1016/j.paid.2026.113915": {
+    "title_zh": "与参与者匹配的大语言模型角色能否复现人类问卷数据？",
+    "summary": "研究将177名参与者在91个心理构念上的问卷回答与 GPT-4o 模拟角色的回答逐一比较。加入大五人格评分后，模拟回答与本人回答的差距略有缩小，但模型仍难以准确反映不同个体之间的差异。期刊勘误修正了部分稳健性分析，主要结论保持一致。",
+    "summary_source": "https://www.sciencedirect.com/science/article/pii/S0191886926002795"
+  },
+  "doi:10.3389/forgp.2025.1419403": {
+    "title_zh": "信任与 AI 决策权重：组织管理中的人机协作",
+    "summary": "两项情境调查分别让111名和210名参与者在招聘和员工绩效评估中分配 AI 的决策权重。对 AI 越信任的参与者通常赋予它更高权重，合作意愿在其中起中介作用。当参与者认为 AI 有更多自主意志时，信任与合作意愿之间的关联较弱。",
+    "summary_source": "https://www.frontiersin.org/journals/organizational-psychology/articles/10.3389/forgp.2025.1419403/full"
+  },
+  "doi:10.1038/s41746-026-02353-7": {
+    "title_zh": "利用大语言模型扩大医疗器械监管数据分析规模",
+    "summary": "研究用专家标注和模型评测检验大语言模型从医疗器械监管文件中提取信息的能力。多项属性的提取准确率达到或超过80%。作者展示了三种应用，包括追踪上市前验证方法、对器械报告编码，以及识别上市后不良事件的潜在风险因素。",
+    "summary_source": "https://pubmed.ncbi.nlm.nih.gov/41644679/"
+  },
+  "url:https://github.com/QwenLM/qwen-code/releases/tag/v0.33.1": {
+    "title_zh": "Qwen Code 0.33.1 支持独立命令行程序和会话审批提示",
+    "summary": "新版提供构建独立命令行程序的脚本，支持部分 macOS 和 Linux 平台，运行时无需另装 Node 或 Bun。托管代理的会话列表现可显示待审批事项和待回答的问题，Web Shell 也支持直接修改模型标识。",
+    "summary_source": "https://github.com/QwenLM/qwen-code/releases/tag/v0.33.1",
+    "kind": "产品发布"
+  },
+  "url:https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini": {
+    "title_zh": "Google DeepMind 为 Gemini 增加密码安全防护",
+    "summary": "Google DeepMind 宣布在部分 Gemini 模型中逐步上线专门的安全限制，以防止模型被用于破解广泛使用的密码方案。公司表示，软件安全审查、标准加密库集成和密码学基础教学仍受支持。",
+    "summary_source": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini//",
+    "kind": "公司动态"
+  },
+  "url:https://openai.com/index/faster-inference-with-etched": {
+    "title_zh": "OpenAI 与 Etched 合作优化芯片推理软件",
+    "summary": "OpenAI 介绍了与 Etched 合作开发推理软件的测试结果。团队称，模型在28小时内将 Kimi-K3 的一项计算内核优化至该硬件估算性能上限的97%。这个比例针对特定内核，整套模型的推理表现还取决于其他环节。",
+    "summary_source": "https://openai.com/index/faster-inference-with-etched/",
+    "kind": "研究 / 公司动态"
+  },
+  "url:https://openai.com/business/customer-stories/meesho-code-review-codex": {
+    "title_zh": "Meesho 用 Codex SDK 辅助审查代码变更",
+    "summary": "OpenAI 介绍印度电商平台 Meesho 的代码审查系统。系统使用 GPT-6.1 Sol 和 Codex SDK 检查代码变更中的缺陷，自动处理低风险的合并请求，并将需要进一步判断的高风险变更提交人工审查。",
+    "summary_source": "https://openai.com/business/customer-stories/meesho-code-review-codex/",
+    "kind": "合作 / 应用案例"
+  },
+  "doi:10.1007/s42765-025-00653-3": {
+    "title_zh": "用于机器学习人机界面的高强度离子水凝胶",
+    "summary": "研究团队利用聚乙烯醇和纤维素纳米纤维构建双网络离子水凝胶。材料经过1000次压缩循环后仍能输出稳定的电阻信号，可用于监测关节弯曲与姿势。团队将水凝胶压力键盘与卷积神经网络结合，在实验条件下对按键动态特征的分类准确率达到95.2%。",
+    "summary_source": "https://link.springer.com/article/10.1007/s42765-025-00653-3"
   }
 }

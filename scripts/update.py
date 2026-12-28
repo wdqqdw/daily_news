@@ -31,7 +31,7 @@ from summarize import enrich, source_text, apply_editorial_corrections, verified
 TZ = ZoneInfo('Asia/Shanghai')
 USER_AGENT = 'daily_news/1.0 (+https://github.com/wdqqdw/daily_news)'
 CROSSREF_SLOTS = threading.BoundedSemaphore(2)
-BAD_TITLE = re.compile(r'(^|\b)(correction|corrigendum|erratum|retraction|retracted|editorial|commentary|perspective(?!-dependent\b)|review|survey|meta.analysis|bibliometric|technical report|system card|model card|study protocol|conceptual analysis|consensus (?:statement|update)|nomenclature for|concise guide to pharmacology|guidelines?|reply to|comment on|news and views)(\b|:)', re.I)
+BAD_TITLE = re.compile(r'(^|\b)(correction|corrigendum|erratum|retraction|retracted|editorial|commentary|perspective(?!-dependent\b)|review|survey(?!\s+data\b)|meta.analysis|bibliometric|technical report|system card|model card|study protocol|conceptual analysis|consensus (?:statement|update)|nomenclature for|concise guide to pharmacology|guidelines?|reply to|comment on|news and views)(\b|:)', re.I)
 # A foundation model can be a vision model (e.g. BrainIAC), not an LLM.
 LLM = re.compile(r'\b(large language model\w*|language model\w*|LLMs?|GPT[ -]?\d|ChatGPT)\b', re.I)
 HUMAN = re.compile(r'\b(human\w*|cogni\w*|behavio\w*|psycholog\w*|theory of mind|mentaliz\w*|mental states?|beliefs?|personality|social cognition|brain\w*|neural|neuronal|decision.making)\b', re.I)
@@ -379,6 +379,16 @@ def relevant(p, slot):
         if LLM_REPORTING_ONLY.search(p.get('abstract','')):return False
         # Require cognition/people in title, LLM signal in title or abstract.
         text = title+' '+p.get('abstract','')[:1200]
+        # Matched personas model individuals only when the study compares
+        # their questionnaire answers with observed responses from people.
+        matched_personas = (re.search(r'\bparticipant.matched\b',title,re.I)
+                            and re.search(r'\b(?:personas?|survey data)\b',title,re.I)
+                            and observed_comparison
+                            and re.search(r'\bhuman participants\b',conversation_source,re.I)
+                            and re.search(r'\bquestionnaires?\b',conversation_source,re.I)
+                            and re.search(r'\b(?:within.pair|individual.level)\b',conversation_source,re.I)
+                            and re.search(r'\bcompar(?:ed|ing|es)\b',conversation_source,re.I))
+        if matched_personas and LLM.search(text):return True
         # Reverse Turing studies evaluate models' judgments of human responses.
         # Require a comparison with real human participants and model respondents.
         reverse_turing = (re.search(r'\breverse turing tests?\b',title,re.I)
