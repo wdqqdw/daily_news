@@ -1258,5 +1258,21 @@
     "checked_on": "2026-12-28",
     "discover": true,
     "notes": "The team developed an ionic hydrogel for human-machine interfaces using a double network of polyvinyl alcohol and cellulose nanofibers. The material retained stable resistance signals over 1000 compression cycles. The authors demonstrated sensing of movements and posture, and combined a pressure-sensing keyboard with a neural network. In their experiment the system classified keystroke dynamics with 95.2 percent accuracy. The results apply to the reported test conditions."
+  },
+  "10.1088/1741-2552/adfab1": {
+    "doi": "10.1088/1741-2552/adfab1",
+    "title": "Brain-to-text decoding with context-aware neural representations and large language models",
+    "source": "https://iopscience.iop.org/article/10.1088/1741-2552/adfab1",
+    "checked_on": "2026-12-29",
+    "discover": true,
+    "notes": "The study analyzed neural activity from one human participant with ALS attempting to speak sentences in the Brain-to-Text 2024 benchmark. The researchers modeled transitions between adjacent phonemes to capture context in human speech production. The phoneme error rate fell from 16.62 percent for the single-phoneme baseline to 15.34 percent. With fine-tuned large language models, the word error rate was 5.77 percent, compared with 8.93 percent for the leading benchmark method."
+  },
+  "10.1073/pnas.2425439122": {
+    "doi": "10.1073/pnas.2425439122",
+    "title": "AI assessment changes human behavior",
+    "source": "https://api.crossref.org/works/10.1073%2Fpnas.2425439122",
+    "checked_on": "2026-12-29",
+    "discover": true,
+    "notes": "The authors examined how AI assessment changes human behavior across twelve studies with 13,342 participants. When people expected AI rather than a human evaluator to assess them, they emphasized analytical qualities and played down intuition and emotion. The authors linked the shift to the belief that AI gives greater weight to analytical qualities during assessment."
   }
 }

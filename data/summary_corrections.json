@@ -3344,5 +3344,33 @@
     "title_zh": "用于机器学习人机界面的高强度离子水凝胶",
     "summary": "研究团队利用聚乙烯醇和纤维素纳米纤维构建双网络离子水凝胶。材料经过1000次压缩循环后仍能输出稳定的电阻信号，可用于监测关节弯曲与姿势。团队将水凝胶压力键盘与卷积神经网络结合，在实验条件下对按键动态特征的分类准确率达到95.2%。",
     "summary_source": "https://link.springer.com/article/10.1007/s42765-025-00653-3"
+  },
+  "doi:10.1088/1741-2552/adfab1": {
+    "title_zh": "用上下文神经表征和大语言模型将脑活动解码为文字",
+    "summary": "研究分析了一名肌萎缩侧索硬化症患者尝试说话时的脑信号，用相邻音素之间的过渡来表征语音上下文。与单音素方法相比，音素错误率从16.62%降至15.34%。结合微调后的大语言模型后，词错误率为5.77%，低于该基准此前领先方法的8.93%。",
+    "summary_source": "https://iopscience.iop.org/article/10.1088/1741-2552/adfab1"
+  },
+  "doi:10.1073/pnas.2425439122": {
+    "title_zh": "AI 评估如何改变人的行为",
+    "summary": "12项研究共涉及13,342名参与者。与预期由人来评估相比，预期由 AI 评估的人更强调自己的分析能力，较少展现直觉和情感方面的特质。研究将这种变化与人们对 AI 的一种看法联系起来，即 AI 在评估时更看重分析能力。",
+    "summary_source": "https://api.crossref.org/works/10.1073%2Fpnas.2425439122"
+  },
+  "url:https://github.com/QwenLM/qwen-code/releases/tag/v0.34.0": {
+    "title_zh": "Qwen Code 0.34.0 支持在新会话中执行已批准的计划",
+    "summary": "新版允许在创建子会话时指定推理强度，并在 Web Shell 中用新的子会话执行已批准的计划。桌面端新增托盘任务中心，可查看后台服务状态、运行中的任务和近期会话。",
+    "kind": "产品发布",
+    "summary_source": "https://github.com/QwenLM/qwen-code/releases/tag/v0.34.0"
+  },
+  "url:https://openai.com/index/norad-tracks-santa-2026": {
+    "title_zh": "OpenAI 与北美防空司令部推出节日互动活动",
+    "summary": "双方在追踪圣诞老人的节日网站上推出三项互动活动。用户可以为小精灵搭配服装、设计自己的玩具，或改编一个经典节日故事。",
+    "kind": "合作 / 应用案例",
+    "summary_source": "https://openai.com/index/norad-tracks-santa-2026/"
+  },
+  "url:https://openai.com/index/meet-skydive": {
+    "title_zh": "OpenAI 介绍可实时操作 Mac 的 Skydive",
+    "summary": "Skydive 让 ChatGPT 实时查看和操作 Mac。用户可以通过文字或语音发送指令，并在任务执行过程中继续指导它完成操作。",
+    "kind": "产品发布",
+    "summary_source": "https://openai.com/index/meet-skydive/"
   }
 }
