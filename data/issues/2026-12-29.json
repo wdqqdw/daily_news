@@ -1,0 +1,316 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T09:51:42+08:00",
+  "label": "DAILY EDITION",
+  "papers": [
+    {
+      "type": "journal-article",
+      "title": "Brain-to-text decoding with context-aware neural representations and large language models",
+      "doi": "10.1088/1741-2552/adfab1",
+      "url": "https://doi.org/10.1088/1741-2552/adfab1",
+      "journal": "Journal of Neural Engineering",
+      "publisher": "IOP Publishing",
+      "published": "2025-10-14",
+      "authors": "Li et al.",
+      "citations": 8,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1088%2F1741-2552%2Fadfab1",
+      "slot": 1,
+      "freshness": "延伸阅读 · 较早发表 · 其他期刊补充",
+      "reason": "题录涉及语言模型与人的认知、行为或神经表征，适合追踪 LLM 对人的理解与建模。",
+      "evidence": "检索时间：2026-12-29；来源：Crossref；引用数 8，距发表 441 天。优先匹配期刊品牌与主题，再考虑新近程度和引用。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。",
+      "summary": "研究分析了一名肌萎缩侧索硬化症患者尝试说话时的脑信号，用相邻音素之间的过渡来表征语音上下文。与单音素方法相比，音素错误率从16.62%降至15.34%。结合微调后的大语言模型后，词错误率为5.77%，低于该基准此前领先方法的8.93%。",
+      "tag": "认知与行为建模",
+      "ranking_score": 8.8506,
+      "title_zh": "用上下文神经表征和大语言模型将脑活动解码为文字",
+      "summary_source": "https://iopscience.iop.org/article/10.1088/1741-2552/adfab1",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "type": "journal-article",
+      "title": "AI assessment changes human behavior",
+      "doi": "10.1073/pnas.2425439122",
+      "url": "https://doi.org/10.1073/pnas.2425439122",
+      "journal": "Proceedings of the National Academy of Sciences",
+      "publisher": "National Academy of Sciences",
+      "published": "2025-06-20",
+      "authors": "Goergen et al.",
+      "citations": 23,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1073%2Fpnas.2425439122",
+      "slot": 2,
+      "freshness": "延伸阅读 · 较早发表",
+      "reason": "使用人工智能研究人的认知、行为或脑机制，综合主题匹配、引用数与发表时间入选。",
+      "evidence": "检索时间：2026-12-29；来源：Crossref；引用数 23，距发表 557 天。评分依据公开题录、引用总数与发表时间。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。",
+      "summary": "12项研究共涉及13,342名参与者。与预期由人来评估相比，预期由 AI 评估的人更强调自己的分析能力，较少展现直觉和情感方面的特质。研究将这种变化与人们对 AI 的一种看法联系起来，即 AI 在评估时更看重分析能力。",
+      "tag": "研究人的人工智能工作",
+      "ranking_score": 11.6701,
+      "title_zh": "AI 评估如何改变人的行为",
+      "summary_source": "https://api.crossref.org/works/10.1073%2Fpnas.2425439122",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "type": "journal-article",
+      "title": "Scaling medical device regulatory science using large language models",
+      "doi": "10.1038/s41746-026-02353-7",
+      "url": "https://doi.org/10.1038/s41746-026-02353-7",
+      "journal": "npj Digital Medicine",
+      "publisher": "Springer Science and Business Media LLC",
+      "published": "2026-02-05",
+      "authors": "Li et al.",
+      "citations": 10,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1038%2Fs41746-026-02353-7",
+      "publication_types": [],
+      "slot": 3,
+      "freshness": "延伸阅读 · 较早发表",
+      "reason": "本次跨领域候选中热度评分最高的未读研究：公开记录 10 次引用，约 0.92 次 / 月。",
+      "evidence": "检索时间：2026-12-29；来源：Crossref；引用数 10，距发表 327 天。评分依据公开题录、引用总数与发表时间。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。",
+      "summary": "研究用专家标注和模型评测检验大语言模型从医疗器械监管文件中提取信息的能力。多项属性的提取准确率达到或超过80%。作者展示了三种应用，包括追踪上市前验证方法、对器械报告编码，以及识别上市后不良事件的潜在风险因素。",
+      "tag": "跨学科 / 引用热度",
+      "ranking_score": 4.4321,
+      "title_zh": "利用大语言模型扩大医疗器械监管数据分析规模",
+      "summary_source": "https://pubmed.ncbi.nlm.nih.gov/41644679/",
+      "summary_method": "人工核对公开原文"
+    }
+  ],
+  "news": [
+    {
+      "company": "Qwen",
+      "kind": "产品发布",
+      "published": "2026-12-29",
+      "title": "Qwen Code · Release v0.34.0",
+      "summary": "新版允许在创建子会话时指定推理强度，并在 Web Shell 中用新的子会话执行已批准的计划。桌面端新增托盘任务中心，可查看后台服务状态、运行中的任务和近期会话。",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.34.0",
+      "source_feed": "https://github.com/QwenLM/qwen-code/releases.atom",
+      "title_zh": "Qwen Code 0.34.0 支持在新会话中执行已批准的计划",
+      "summary_source": "https://github.com/QwenLM/qwen-code/releases/tag/v0.34.0",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "company": "OpenAI",
+      "kind": "合作 / 应用案例",
+      "published": "2026-12-14",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "summary": "双方在追踪圣诞老人的节日网站上推出三项互动活动。用户可以为小精灵搭配服装、设计自己的玩具，或改编一个经典节日故事。",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "source_feed": "https://openai.com/news/rss.xml",
+      "title_zh": "OpenAI 与北美防空司令部推出节日互动活动",
+      "summary_source": "https://openai.com/index/norad-tracks-santa-2026/",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "company": "OpenAI",
+      "kind": "产品发布",
+      "published": "2026-12-14",
+      "title": "Meet Skydive",
+      "summary": "Skydive 让 ChatGPT 实时查看和操作 Mac。用户可以通过文字或语音发送指令，并在任务执行过程中继续指导它完成操作。",
+      "url": "https://openai.com/index/meet-skydive",
+      "source_feed": "https://openai.com/news/rss.xml",
+      "title_zh": "OpenAI 介绍可实时操作 Mac 的 Skydive",
+      "summary_source": "https://openai.com/index/meet-skydive/",
+      "summary_method": "人工核对公开原文"
+    }
+  ],
+  "notices": [
+    "本期有 1 个来源暂时不可用，内容来自其余可用来源。"
+  ],
+  "sources": [
+    {
+      "source": "AI cognitive strategies",
+      "ok": true,
+      "items": 62
+    },
+    {
+      "source": "AI human judgement",
+      "ok": true,
+      "items": 82
+    },
+    {
+      "source": "AI personality correlations",
+      "ok": true,
+      "items": 79
+    },
+    {
+      "source": "LLM human modelling",
+      "ok": true,
+      "items": 75
+    },
+    {
+      "source": "Human decision models",
+      "ok": true,
+      "items": 124
+    },
+    {
+      "source": "Human reasoning models",
+      "ok": true,
+      "items": 82
+    },
+    {
+      "source": "LLM human memory",
+      "ok": true,
+      "items": 103
+    },
+    {
+      "source": "LLM human concepts",
+      "ok": true,
+      "items": 111
+    },
+    {
+      "source": "Human visual representations",
+      "ok": true,
+      "items": 118
+    },
+    {
+      "source": "Human sentence representations",
+      "ok": true,
+      "items": 102
+    },
+    {
+      "source": "LLM social norms",
+      "ok": true,
+      "items": 73
+    },
+    {
+      "source": "Human concept formation",
+      "ok": true,
+      "items": 104
+    },
+    {
+      "source": "LLM social experiments",
+      "ok": true,
+      "items": 71
+    },
+    {
+      "source": "AI human empathy",
+      "ok": true,
+      "items": 73
+    },
+    {
+      "source": "LLM cognition",
+      "ok": true,
+      "items": 86
+    },
+    {
+      "source": "Indexed LLM human research",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "source": "LLM belief modelling",
+      "ok": true,
+      "items": 98
+    },
+    {
+      "source": "AI human behaviour",
+      "ok": true,
+      "items": 73
+    },
+    {
+      "source": "LLM brain alignment",
+      "ok": true,
+      "items": 90
+    },
+    {
+      "source": "Human interaction",
+      "ok": true,
+      "items": 67
+    },
+    {
+      "source": "AI personality prediction",
+      "ok": true,
+      "items": 120
+    },
+    {
+      "source": "AI human cognition impact",
+      "ok": true,
+      "items": 79
+    },
+    {
+      "source": "LLM personality inference",
+      "ok": true,
+      "items": 56
+    },
+    {
+      "source": "Human representational alignment",
+      "ok": true,
+      "items": 75
+    },
+    {
+      "source": "Neural models of cognition",
+      "ok": true,
+      "items": 141
+    },
+    {
+      "source": "AI human decisions",
+      "ok": true,
+      "items": 120
+    },
+    {
+      "source": "LLM social reaction prediction",
+      "ok": true,
+      "items": 76
+    },
+    {
+      "source": "News OpenAI",
+      "ok": true,
+      "items": 44
+    },
+    {
+      "source": "News Google DeepMind",
+      "ok": true,
+      "items": 11
+    },
+    {
+      "source": "News NVIDIA",
+      "ok": true,
+      "items": 3
+    },
+    {
+      "source": "News Microsoft Research",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "source": "News Qwen",
+      "ok": true,
+      "items": 3
+    },
+    {
+      "source": "Page https://www.anthropic.com/news",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "source": "Page https://deepseek.com/en/news/",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "source": "Cross-discipline annual citations",
+      "ok": true,
+      "items": 76
+    },
+    {
+      "source": "Cross-discipline recent citations",
+      "ok": true,
+      "items": 9
+    },
+    {
+      "source": "Page https://api-docs.deepseek.com/news/",
+      "ok": false,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "Indexed AI human research",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "source": "Verified full-text methods",
+      "ok": true,
+      "items": 3
+    }
+  ],
+  "candidate_count": 1999
+}

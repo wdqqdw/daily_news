@@ -3679,6 +3679,42 @@
         "url:https://doi.org/10.1007/s42765-025-00653-3"
       ],
       "doi": "10.1007/s42765-025-00653-3"
+    },
+    {
+      "first_pushed": "2026-12-29",
+      "title": "Brain-to-text decoding with context-aware neural representations and large language models",
+      "url": "https://doi.org/10.1088/1741-2552/adfab1",
+      "keys": [
+        "doi:10.1088/1741-2552/adfab1",
+        "title:braintotextdecodingwithcontextawareneuralrepresentationsandlargelanguagemodels",
+        "title:用上下文神经表征和大语言模型将脑活动解码为文字",
+        "url:https://doi.org/10.1088/1741-2552/adfab1"
+      ],
+      "doi": "10.1088/1741-2552/adfab1"
+    },
+    {
+      "first_pushed": "2026-12-29",
+      "title": "AI assessment changes human behavior",
+      "url": "https://doi.org/10.1073/pnas.2425439122",
+      "keys": [
+        "doi:10.1073/pnas.2425439122",
+        "title:aiassessmentchangeshumanbehavior",
+        "title:ai评估如何改变人的行为",
+        "url:https://doi.org/10.1073/pnas.2425439122"
+      ],
+      "doi": "10.1073/pnas.2425439122"
+    },
+    {
+      "first_pushed": "2026-12-29",
+      "title": "Scaling medical device regulatory science using large language models",
+      "url": "https://doi.org/10.1038/s41746-026-02353-7",
+      "keys": [
+        "doi:10.1038/s41746-026-02353-7",
+        "title:scalingmedicaldeviceregulatoryscienceusinglargelanguagemodels",
+        "title:利用大语言模型扩大医疗器械监管数据分析规模",
+        "url:https://doi.org/10.1038/s41746-026-02353-7"
+      ],
+      "doi": "10.1038/s41746-026-02353-7"
     }
   ],
   "news": [
@@ -8002,6 +8038,39 @@
         "title:howmeesholetsaiclearlowriskpullrequests",
         "title:meesho用codexsdk辅助审查代码变更",
         "url:https://openai.com/business/customer-stories/meesho-code-review-codex"
+      ],
+      "company": "OpenAI"
+    },
+    {
+      "first_pushed": "2026-12-29",
+      "title": "Qwen Code · Release v0.34.0",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.34.0",
+      "keys": [
+        "title:qwencode0340支持在新会话中执行已批准的计划",
+        "title:qwencodereleasev0340",
+        "url:https://github.com/QwenLM/qwen-code/releases/tag/v0.34.0"
+      ],
+      "company": "Qwen"
+    },
+    {
+      "first_pushed": "2026-12-29",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "keys": [
+        "title:openaiandnoradbringmoreholidaymagictonoradtrackssanta",
+        "title:openai与北美防空司令部推出节日互动活动",
+        "url:https://openai.com/index/norad-tracks-santa-2026"
+      ],
+      "company": "OpenAI"
+    },
+    {
+      "first_pushed": "2026-12-29",
+      "title": "Meet Skydive",
+      "url": "https://openai.com/index/meet-skydive",
+      "keys": [
+        "title:meetskydive",
+        "title:openai介绍可实时操作mac的skydive",
+        "url:https://openai.com/index/meet-skydive"
       ],
       "company": "OpenAI"
     }
