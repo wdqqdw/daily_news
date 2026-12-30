@@ -1,0 +1,304 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T09:46:17+08:00",
+  "label": "DAILY EDITION",
+  "papers": [
+    {
+      "type": "journal-article",
+      "title": "Can AI with High Reasoning Ability Replicate Human-like Decision Making in Economic Experiments?",
+      "doi": "10.1007/s10726-025-09946-9",
+      "url": "https://doi.org/10.1007/s10726-025-09946-9",
+      "journal": "Group Decision and Negotiation",
+      "publisher": "Springer Science and Business Media LLC",
+      "published": "2025-09-18",
+      "authors": "Kitadai et al.",
+      "citations": 9,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1007%2Fs10726-025-09946-9",
+      "slot": 1,
+      "freshness": "延伸阅读 · 较早发表 · 其他期刊补充",
+      "reason": "题录涉及语言模型与人的认知、行为或神经表征，适合追踪 LLM 对人的理解与建模。",
+      "evidence": "检索时间：2026-12-30；来源：Crossref；引用数 9，距发表 468 天。优先匹配期刊品牌与主题，再考虑新近程度和引用。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。",
+      "summary": "研究用大语言模型智能体模拟一次性最后通牒博弈，将出价和回应与既有的人类实验数据比较。智能体推理能力越强，模拟结果越接近博弈理论解，却没有更贴近人的实际选择。研究未给智能体设定人口学角色，作者指出这可能影响模拟效果。",
+      "tag": "认知与行为建模",
+      "ranking_score": 9.1306,
+      "title_zh": "推理能力更强的 AI 能复现经济实验中的人类决策吗？",
+      "summary_source": "https://link.springer.com/article/10.1007/s10726-025-09946-9",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "type": "journal-article",
+      "title": "A Comparative Study on Machine Learning Methods for EEG-Based Human Emotion Recognition",
+      "doi": "10.3390/electronics14142744",
+      "url": "https://doi.org/10.3390/electronics14142744",
+      "journal": "Electronics",
+      "publisher": "MDPI AG",
+      "published": "2025-07-08",
+      "authors": "Davarzani et al.",
+      "citations": 7,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.3390%2Felectronics14142744",
+      "slot": 2,
+      "freshness": "延伸阅读 · 较早发表",
+      "reason": "使用人工智能研究人的认知、行为或脑机制，综合主题匹配、引用数与发表时间入选。",
+      "evidence": "检索时间：2026-12-30；来源：Crossref；引用数 7，距发表 540 天。评分依据公开题录、引用总数与发表时间。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。",
+      "summary": "研究使用 DEAP 数据集，按唤醒程度的高低和情绪效价的正负将情绪分为四类。实验中，卷积神经网络和循环神经网络的平均分类准确率分别为90.13%和93.36%，均高于多层感知机、支持向量机和近邻方法。结果适用于该研究的测试条件。",
+      "tag": "研究人的人工智能工作",
+      "ranking_score": 7.3877,
+      "title_zh": "用脑电信号识别人类情绪，比较不同机器学习方法",
+      "summary_source": "https://api.crossref.org/works/10.3390%2Felectronics14142744",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "type": "journal-article",
+      "title": "Effect of Screening with Multicancer Early-Detection Test on Late-Stage Cancer Diagnosis",
+      "doi": "10.1056/nejmoa2505723",
+      "url": "https://doi.org/10.1056/nejmoa2505723",
+      "journal": "New England Journal of Medicine",
+      "publisher": "Massachusetts Medical Society",
+      "published": "2026-09-22",
+      "authors": "Sasieni et al.",
+      "citations": 29,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1056%2Fnejmoa2505723",
+      "publication_date_source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1056%2Fnejmoa2505723&resultType=core&format=json",
+      "slot": 3,
+      "freshness": "近期研究",
+      "reason": "本次跨领域候选中热度评分最高的未读研究：公开记录 29 次引用，约 8.79 次 / 月。",
+      "evidence": "检索时间：2026-12-30；来源：Crossref；引用数 29，距发表 99 天。评分依据公开题录、引用总数与发表时间。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。发表日期已按经来源核实的首次在线日期校正。",
+      "summary": "英国一项随机试验纳入142,250名50至77岁参与者，比较常规照护与在此基础上增加三轮多癌种血液筛查的效果。对预设的12种癌症，筛查组与对照组的Ⅲ期或Ⅳ期癌症合计发生率没有显著差异，发生率比为1.03，95%置信区间为0.92至1.14。",
+      "tag": "跨学科 / 引用热度",
+      "ranking_score": 10.5331,
+      "title_zh": "多癌种血液早筛能否减少晚期癌症的检出？",
+      "summary_source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1056%2Fnejmoa2505723&resultType=core&format=json",
+      "summary_method": "人工核对公开原文"
+    }
+  ],
+  "news": [
+    {
+      "company": "OpenAI",
+      "kind": "研究 / 公司动态",
+      "published": "2026-12-14",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "summary": "OpenAI 介绍了维持人类对 AI 研究的理解和决策能力的做法，包括支持研究人员理解模型的工作方式、明确人类对决策的责任，以及由人类主导 AI 系统的递归自我改进。",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "source_feed": "https://openai.com/news/rss.xml",
+      "title_zh": "OpenAI 提出让人类继续主导 AI 研究",
+      "summary_source": "https://openai.com/index/preserving-human-understanding/",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "company": "OpenAI",
+      "kind": "研究 / 公司动态",
+      "published": "2026-12-14",
+      "title": "Is insurance the answer?",
+      "summary": "Dean Ball 探讨了保险机构如何借助独立技术评估，为前沿 AI 实验室中智能体失控的风险定价。他认为，保费可以反映风险差异，但保险机构仍需要专业评估人员提供依据。文章代表作者个人观点。",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "source_feed": "https://openai.com/news/rss.xml",
+      "title_zh": "保险能否帮助评估前沿 AI 实验室的失控风险？",
+      "summary_source": "https://openai.com/index/is-insurance-the-answer/",
+      "summary_method": "人工核对公开原文"
+    }
+  ],
+  "notices": [
+    "本期有 1 个来源暂时不可用，内容来自其余可用来源。"
+  ],
+  "sources": [
+    {
+      "source": "AI cognitive strategies",
+      "ok": true,
+      "items": 62
+    },
+    {
+      "source": "AI human judgement",
+      "ok": true,
+      "items": 82
+    },
+    {
+      "source": "Human decision models",
+      "ok": true,
+      "items": 125
+    },
+    {
+      "source": "LLM human modelling",
+      "ok": true,
+      "items": 75
+    },
+    {
+      "source": "AI personality correlations",
+      "ok": true,
+      "items": 79
+    },
+    {
+      "source": "Human reasoning models",
+      "ok": true,
+      "items": 82
+    },
+    {
+      "source": "LLM human memory",
+      "ok": true,
+      "items": 103
+    },
+    {
+      "source": "LLM human concepts",
+      "ok": true,
+      "items": 111
+    },
+    {
+      "source": "Human visual representations",
+      "ok": true,
+      "items": 119
+    },
+    {
+      "source": "Human concept formation",
+      "ok": true,
+      "items": 104
+    },
+    {
+      "source": "LLM social norms",
+      "ok": true,
+      "items": 73
+    },
+    {
+      "source": "LLM belief modelling",
+      "ok": true,
+      "items": 97
+    },
+    {
+      "source": "LLM social experiments",
+      "ok": true,
+      "items": 72
+    },
+    {
+      "source": "AI human empathy",
+      "ok": true,
+      "items": 75
+    },
+    {
+      "source": "LLM cognition",
+      "ok": true,
+      "items": 85
+    },
+    {
+      "source": "AI human behaviour",
+      "ok": true,
+      "items": 74
+    },
+    {
+      "source": "Human sentence representations",
+      "ok": true,
+      "items": 99
+    },
+    {
+      "source": "AI human cognition impact",
+      "ok": true,
+      "items": 79
+    },
+    {
+      "source": "Human interaction",
+      "ok": true,
+      "items": 69
+    },
+    {
+      "source": "LLM brain alignment",
+      "ok": true,
+      "items": 90
+    },
+    {
+      "source": "AI personality prediction",
+      "ok": true,
+      "items": 118
+    },
+    {
+      "source": "LLM personality inference",
+      "ok": true,
+      "items": 56
+    },
+    {
+      "source": "LLM social reaction prediction",
+      "ok": true,
+      "items": 76
+    },
+    {
+      "source": "Human representational alignment",
+      "ok": true,
+      "items": 72
+    },
+    {
+      "source": "Neural models of cognition",
+      "ok": true,
+      "items": 128
+    },
+    {
+      "source": "AI human decisions",
+      "ok": true,
+      "items": 121
+    },
+    {
+      "source": "Cross-discipline annual citations",
+      "ok": true,
+      "items": 76
+    },
+    {
+      "source": "News OpenAI",
+      "ok": true,
+      "items": 41
+    },
+    {
+      "source": "Indexed LLM human research",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "source": "News Google DeepMind",
+      "ok": true,
+      "items": 9
+    },
+    {
+      "source": "News NVIDIA",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "source": "News Microsoft Research",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "source": "Page https://www.anthropic.com/news",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "source": "Page https://deepseek.com/en/news/",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "source": "News Qwen",
+      "ok": true,
+      "items": 3
+    },
+    {
+      "source": "Cross-discipline recent citations",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "source": "Indexed AI human research",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "source": "Page https://api-docs.deepseek.com/news/",
+      "ok": false,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "Verified full-text methods",
+      "ok": true,
+      "items": 2
+    }
+  ],
+  "candidate_count": 1989
+}

@@ -3715,6 +3715,42 @@
         "url:https://doi.org/10.1038/s41746-026-02353-7"
       ],
       "doi": "10.1038/s41746-026-02353-7"
+    },
+    {
+      "first_pushed": "2026-12-30",
+      "title": "Can AI with High Reasoning Ability Replicate Human-like Decision Making in Economic Experiments?",
+      "url": "https://doi.org/10.1007/s10726-025-09946-9",
+      "keys": [
+        "doi:10.1007/s10726-025-09946-9",
+        "title:canaiwithhighreasoningabilityreplicatehumanlikedecisionmakingineconomicexperiments",
+        "title:推理能力更强的ai能复现经济实验中的人类决策吗",
+        "url:https://doi.org/10.1007/s10726-025-09946-9"
+      ],
+      "doi": "10.1007/s10726-025-09946-9"
+    },
+    {
+      "first_pushed": "2026-12-30",
+      "title": "A Comparative Study on Machine Learning Methods for EEG-Based Human Emotion Recognition",
+      "url": "https://doi.org/10.3390/electronics14142744",
+      "keys": [
+        "doi:10.3390/electronics14142744",
+        "title:acomparativestudyonmachinelearningmethodsforeegbasedhumanemotionrecognition",
+        "title:用脑电信号识别人类情绪比较不同机器学习方法",
+        "url:https://doi.org/10.3390/electronics14142744"
+      ],
+      "doi": "10.3390/electronics14142744"
+    },
+    {
+      "first_pushed": "2026-12-30",
+      "title": "Effect of Screening with Multicancer Early-Detection Test on Late-Stage Cancer Diagnosis",
+      "url": "https://doi.org/10.1056/nejmoa2505723",
+      "keys": [
+        "doi:10.1056/nejmoa2505723",
+        "title:effectofscreeningwithmulticancerearlydetectiontestonlatestagecancerdiagnosis",
+        "title:多癌种血液早筛能否减少晚期癌症的检出",
+        "url:https://doi.org/10.1056/nejmoa2505723"
+      ],
+      "doi": "10.1056/nejmoa2505723"
     }
   ],
   "news": [
@@ -8071,6 +8107,28 @@
         "title:meetskydive",
         "title:openai介绍可实时操作mac的skydive",
         "url:https://openai.com/index/meet-skydive"
+      ],
+      "company": "OpenAI"
+    },
+    {
+      "first_pushed": "2026-12-30",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "keys": [
+        "title:openai提出让人类继续主导ai研究",
+        "title:preservinghumanunderstandingintheageofsuperintelligence",
+        "url:https://openai.com/index/preserving-human-understanding"
+      ],
+      "company": "OpenAI"
+    },
+    {
+      "first_pushed": "2026-12-30",
+      "title": "Is insurance the answer?",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "keys": [
+        "title:isinsurancetheanswer",
+        "title:保险能否帮助评估前沿ai实验室的失控风险",
+        "url:https://openai.com/index/is-insurance-the-answer"
       ],
       "company": "OpenAI"
     }
