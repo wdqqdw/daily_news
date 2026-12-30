@@ -1274,5 +1274,21 @@
     "checked_on": "2026-12-29",
     "discover": true,
     "notes": "The authors examined how AI assessment changes human behavior across twelve studies with 13,342 participants. When people expected AI rather than a human evaluator to assess them, they emphasized analytical qualities and played down intuition and emotion. The authors linked the shift to the belief that AI gives greater weight to analytical qualities during assessment."
+  },
+  "10.1007/s10726-025-09946-9": {
+    "doi": "10.1007/s10726-025-09946-9",
+    "title": "Can AI with High Reasoning Ability Replicate Human-like Decision Making in Economic Experiments?",
+    "source": "https://link.springer.com/article/10.1007/s10726-025-09946-9",
+    "checked_on": "2026-12-30",
+    "discover": true,
+    "notes": "The authors used large language models to simulate human decision making in a one-shot ultimatum game. They compared the agents’ offers and responses with observed human data reported by Lin and colleagues from MobLab. Increasing reasoning ability moved the simulated results closer to the theoretical solution, without improving their fit to the actual human decisions. The authors discuss the role of persona settings, which were excluded from the experiments."
+  },
+  "10.3390/electronics14142744": {
+    "doi": "10.3390/electronics14142744",
+    "title": "A Comparative Study on Machine Learning Methods for EEG-Based Human Emotion Recognition",
+    "source": "https://api.crossref.org/works/10.3390%2Felectronics14142744",
+    "checked_on": "2026-12-30",
+    "discover": true,
+    "notes": "The researchers compared machine learning methods for human emotion recognition from EEG recordings in the DEAP dataset. They separated emotional states into four categories combining high or low arousal and positive or negative valence. The convolutional neural network achieved 90.13 percent average accuracy and the recurrent network achieved 93.36 percent under the reported test conditions. Both outperformed the shallower algorithms in the comparison."
   }
 }

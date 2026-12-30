@@ -230,5 +230,10 @@
     "published": "2026-06-01",
     "source": "https://api.openalex.org/works/W7163006761",
     "reason": "OpenAlex records 1 June 2026 for the article DOI, consistent with its Crossref registration. Crossref supplies only the October issue month."
+  },
+  "10.1056/nejmoa2505723": {
+    "published": "2026-09-22",
+    "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1056%2Fnejmoa2505723&resultType=core&format=json",
+    "reason": "Europe PMC records 22 September 2026 as the electronic publication date and the first publication date for this DOI. Crossref lists the October print issue."
   }
 }
