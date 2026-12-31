@@ -3399,5 +3399,44 @@
     "title_zh": "多癌种血液早筛能否减少晚期癌症的检出？",
     "summary": "英国一项随机试验纳入142,250名50至77岁参与者，比较常规照护与在此基础上增加三轮多癌种血液筛查的效果。对预设的12种癌症，筛查组与对照组的Ⅲ期或Ⅳ期癌症合计发生率没有显著差异，发生率比为1.03，95%置信区间为0.92至1.14。",
     "summary_source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1056%2Fnejmoa2505723&resultType=core&format=json"
+  },
+  "doi:10.1038/s41598-025-21289-8": {
+    "title_zh": "大语言模型如何揭示心理问卷题目语义与作答之间的关系",
+    "summary": "研究对照了大语言模型计算的题目语义相似度与真实作答数据中的题目相关性。在抑郁、焦虑和压力问卷中，95%的题目与其相关性最高的另一道题位列语义最相近的三题之中。大五人格问卷中这一比例为82%。研究还尝试用一份量表的作答预测另一份量表的回答。",
+    "summary_source": "https://www.nature.com/articles/s41598-025-21289-8"
+  },
+  "doi:10.1108/md-07-2024-1635": {
+    "title_zh": "人机决策中的归因方式如何影响合作满意度？",
+    "summary": "两项情境实验和一项现场实验考察了企业间服务中管理者如何解释合作成功。营销经理更倾向于将 AI 的成功归因于外部因素，将人类代表的成功归因于其自身因素。对 AI 成功的外部归因与较低的预期合作满意度有关。",
+    "summary_source": "https://api.crossref.org/works/10.1108%2Fmd-07-2024-1635"
+  },
+  "url:https://openai.com/business/customer-stories/coderabbit-design-production-codex": {
+    "title_zh": "CodeRabbit 设计师用 Codex 将设计直接上线",
+    "summary": "OpenAI 介绍了 CodeRabbit 设计师 Isabella Wang 的开发流程。她用 Codex 提交了自己的首个生产环境改动，并制作了一段由字符组成的兔子动画。案例展示了设计师如何参与代码实现和上线。",
+    "kind": "合作 / 应用案例",
+    "summary_source": "https://openai.com/business/customer-stories/coderabbit-design-production-codex/"
+  },
+  "url:https://openai.com/business/customer-stories/ollive-ai-decisions-api": {
+    "title_zh": "Ollive AI 用 Decisions API 检查智能体行为",
+    "summary": "Ollive AI 将合同条款转化为对话规则，借助 Decisions API 标记智能体可能违反规则的行为，并用 Codex 测试修复方案。OpenAI 在案例中介绍了团队排查隐私问题的过程。",
+    "kind": "合作 / 应用案例",
+    "summary_source": "https://openai.com/business/customer-stories/ollive-ai-decisions-api/"
+  },
+  "doi:10.1056/nejmoa2609059": {
+    "title_zh": "成年人不同年龄阶段的无症状动脉粥样硬化患病率",
+    "summary": "研究在丹麦和西班牙纳入16,808名18至70岁、无已知动脉粥样硬化性心血管病的成年人。基线影像检查发现，57.1%的参与者存在无症状动脉粥样硬化。18至29岁组中，男性和女性的检出比例分别为8.7%和6.7%。患病率随年龄上升，女性在中年阶段的上升更晚也更陡。",
+    "summary_source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1056%2Fnejmoa2609059&resultType=core&format=json"
+  },
+  "url:https://github.com/QwenLM/qwen-code/releases/tag/v0.35.1": {
+    "title_zh": "Qwen Code 0.35.1 更新 SDK 默认权限和备份功能",
+    "summary": "在支持的命令行版本中，TypeScript 和 Python SDK 的流式 JSON 会话默认先请求权限，显式配置优先。后台服务还可以定时将加密备份写入阿里云 OSS，并为不同备份目标独立重试。",
+    "summary_source": "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.1",
+    "kind": "产品发布"
+  },
+  "url:https://github.com/QwenLM/qwen-code/releases/tag/v0.35.0": {
+    "title_zh": "Qwen Code 0.35.0 增加运行时资源管理和消息即时发送",
+    "summary": "本地服务状态页支持按工作区查找和释放闲置运行时。托管智能体会话可立即发送一条或全部排队消息，打断当前输出。Web Shell 还会标出上下文压缩、模型切换和推理强度变化。",
+    "summary_source": "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.0",
+    "kind": "产品发布"
   }
 }

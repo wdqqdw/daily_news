@@ -354,5 +354,12 @@
     "slots": [1, 2, 3],
     "reason": "Springer 出版方明确标注为 Review，正文综述人格理论与不同技术应用的研究证据，未报告新的人类实证研究。",
     "source": "https://link.springer.com/article/10.1007/s00146-025-02720-0"
+  },
+  "10.1145/3786771": {
+    "slots": [
+      3
+    ],
+    "reason": "作者在摘要中明确说明本文回顾了291套软件工程评测基准，属于综述。",
+    "source": "https://api.crossref.org/works/10.1145%2F3786771"
   }
 }

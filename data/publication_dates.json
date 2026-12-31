@@ -235,5 +235,10 @@
     "published": "2026-09-22",
     "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1056%2Fnejmoa2505723&resultType=core&format=json",
     "reason": "Europe PMC records 22 September 2026 as the electronic publication date and the first publication date for this DOI. Crossref lists the October print issue."
+  },
+  "10.1056/nejmoa2609059": {
+    "published": "2026-08-29",
+    "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1056%2Fnejmoa2609059&resultType=core&format=json",
+    "reason": "The Europe PMC entry lists 29 August 2026 for electronic and first publication. Crossref supplies the print date."
   }
 }

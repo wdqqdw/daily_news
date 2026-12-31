@@ -1290,5 +1290,21 @@
     "checked_on": "2026-12-30",
     "discover": true,
     "notes": "The researchers compared machine learning methods for human emotion recognition from EEG recordings in the DEAP dataset. They separated emotional states into four categories combining high or low arousal and positive or negative valence. The convolutional neural network achieved 90.13 percent average accuracy and the recurrent network achieved 93.36 percent under the reported test conditions. Both outperformed the shallower algorithms in the comparison."
+  },
+  "10.1038/s41598-025-21289-8": {
+    "doi": "10.1038/s41598-025-21289-8",
+    "title": "Rethinking psychometrics through LLMs: how item semantics shape measurement and prediction in psychological questionnaires",
+    "source": "https://www.nature.com/articles/s41598-025-21289-8",
+    "checked_on": "2026-12-31",
+    "discover": true,
+    "notes": "The authors compared semantic similarity estimated by large language models with correlations in human questionnaire responses. They used Big Five data from 1,015,341 respondents and DASS data from 39,775 respondents. The most strongly correlated item ranked among the three most semantically similar items for 95 percent of DASS items and 82 percent of Big Five items. A proof of concept also used human responses to the GAD-7 and PHQ-9 to predict answers across scales."
+  },
+  "10.1108/md-07-2024-1635": {
+    "doi": "10.1108/md-07-2024-1635",
+    "title": "How locus of causality shapes human-AI decision-making",
+    "source": "https://api.crossref.org/works/10.1108%2Fmd-07-2024-1635",
+    "checked_on": "2026-12-31",
+    "discover": true,
+    "notes": "Two vignette experiments and a field experiment investigated how marketing managers with business-to-business experience attribute success in human-AI decision-making. The study examines the psychology of human-AI collaboration. Participants evaluated service interactions with either a human or an AI representative. Managers tended to attribute AI success to external factors and human success to internal factors. External attribution of AI success was associated with lower anticipated satisfaction with AI collaboration."
   }
 }
