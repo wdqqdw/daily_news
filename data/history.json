@@ -3751,6 +3751,42 @@
         "url:https://doi.org/10.1056/nejmoa2505723"
       ],
       "doi": "10.1056/nejmoa2505723"
+    },
+    {
+      "first_pushed": "2026-12-31",
+      "title": "Rethinking psychometrics through LLMs: how item semantics shape measurement and prediction in psychological questionnaires",
+      "url": "https://doi.org/10.1038/s41598-025-21289-8",
+      "keys": [
+        "doi:10.1038/s41598-025-21289-8",
+        "title:rethinkingpsychometricsthroughllmshowitemsemanticsshapemeasurementandpredictioninpsychologicalquestionnaires",
+        "title:大语言模型如何揭示心理问卷题目语义与作答之间的关系",
+        "url:https://doi.org/10.1038/s41598-025-21289-8"
+      ],
+      "doi": "10.1038/s41598-025-21289-8"
+    },
+    {
+      "first_pushed": "2026-12-31",
+      "title": "How locus of causality shapes human-AI decision-making",
+      "url": "https://doi.org/10.1108/md-07-2024-1635",
+      "keys": [
+        "doi:10.1108/md-07-2024-1635",
+        "title:howlocusofcausalityshapeshumanaidecisionmaking",
+        "title:人机决策中的归因方式如何影响合作满意度",
+        "url:https://doi.org/10.1108/md-07-2024-1635"
+      ],
+      "doi": "10.1108/md-07-2024-1635"
+    },
+    {
+      "first_pushed": "2026-12-31",
+      "title": "Prevalence of Silent Atherosclerosis across Adult Life",
+      "url": "https://doi.org/10.1056/nejmoa2609059",
+      "keys": [
+        "doi:10.1056/nejmoa2609059",
+        "title:prevalenceofsilentatherosclerosisacrossadultlife",
+        "title:成年人不同年龄阶段的无症状动脉粥样硬化患病率",
+        "url:https://doi.org/10.1056/nejmoa2609059"
+      ],
+      "doi": "10.1056/nejmoa2609059"
     }
   ],
   "news": [
@@ -8129,6 +8165,50 @@
         "title:isinsurancetheanswer",
         "title:保险能否帮助评估前沿ai实验室的失控风险",
         "url:https://openai.com/index/is-insurance-the-answer"
+      ],
+      "company": "OpenAI"
+    },
+    {
+      "first_pushed": "2026-12-31",
+      "title": "Qwen Code · Release v0.35.1",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.1",
+      "keys": [
+        "title:qwencode0351更新sdk默认权限和备份功能",
+        "title:qwencodereleasev0351",
+        "url:https://github.com/QwenLM/qwen-code/releases/tag/v0.35.1"
+      ],
+      "company": "Qwen"
+    },
+    {
+      "first_pushed": "2026-12-31",
+      "title": "Qwen Code · Release v0.35.0",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.0",
+      "keys": [
+        "title:qwencode0350增加运行时资源管理和消息即时发送",
+        "title:qwencodereleasev0350",
+        "url:https://github.com/QwenLM/qwen-code/releases/tag/v0.35.0"
+      ],
+      "company": "Qwen"
+    },
+    {
+      "first_pushed": "2026-12-31",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "keys": [
+        "title:atcoderabbitadesignerturnsideasintosoftwarewithcodex",
+        "title:coderabbit设计师用codex将设计直接上线",
+        "url:https://openai.com/business/customer-stories/coderabbit-design-production-codex"
+      ],
+      "company": "OpenAI"
+    },
+    {
+      "first_pushed": "2026-12-31",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "keys": [
+        "title:olliveaikeepsagentsincheckwiththedecisionsapiandcodex",
+        "title:olliveai用decisionsapi检查智能体行为",
+        "url:https://openai.com/business/customer-stories/ollive-ai-decisions-api"
       ],
       "company": "OpenAI"
     }

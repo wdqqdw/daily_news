@@ -1,0 +1,328 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T09:52:07+08:00",
+  "label": "DAILY EDITION",
+  "papers": [
+    {
+      "type": "journal-article",
+      "title": "Rethinking psychometrics through LLMs: how item semantics shape measurement and prediction in psychological questionnaires",
+      "doi": "10.1038/s41598-025-21289-8",
+      "url": "https://doi.org/10.1038/s41598-025-21289-8",
+      "journal": "Scientific Reports",
+      "publisher": "Springer Science and Business Media LLC",
+      "published": "2025-10-24",
+      "authors": "Ravenda et al.",
+      "citations": 13,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1038%2Fs41598-025-21289-8",
+      "slot": 1,
+      "freshness": "延伸阅读 · 较早发表 · 其他期刊补充",
+      "reason": "题录涉及语言模型与人的认知、行为或神经表征，适合追踪 LLM 对人的理解与建模。",
+      "evidence": "检索时间：2026-12-31；来源：Crossref；引用数 13，距发表 433 天。优先匹配期刊品牌与主题，再考虑新近程度和引用。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。",
+      "summary": "研究对照了大语言模型计算的题目语义相似度与真实作答数据中的题目相关性。在抑郁、焦虑和压力问卷中，95%的题目与其相关性最高的另一道题位列语义最相近的三题之中。大五人格问卷中这一比例为82%。研究还尝试用一份量表的作答预测另一份量表的回答。",
+      "tag": "认知与行为建模",
+      "ranking_score": 9.1878,
+      "title_zh": "大语言模型如何揭示心理问卷题目语义与作答之间的关系",
+      "summary_source": "https://www.nature.com/articles/s41598-025-21289-8",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "type": "journal-article",
+      "title": "How locus of causality shapes human-AI decision-making",
+      "doi": "10.1108/md-07-2024-1635",
+      "url": "https://doi.org/10.1108/md-07-2024-1635",
+      "journal": "Management Decision",
+      "publisher": "Emerald",
+      "published": "2025-06-27",
+      "authors": "Gaczek et al.",
+      "citations": 11,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1108%2Fmd-07-2024-1635",
+      "slot": 2,
+      "freshness": "延伸阅读 · 较早发表",
+      "reason": "使用人工智能研究人的认知、行为或脑机制，综合主题匹配、引用数与发表时间入选。",
+      "evidence": "检索时间：2026-12-31；来源：Crossref；引用数 11，距发表 552 天。评分依据公开题录、引用总数与发表时间。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。",
+      "summary": "两项情境实验和一项现场实验考察了企业间服务中管理者如何解释合作成功。营销经理更倾向于将 AI 的成功归因于外部因素，将人类代表的成功归因于其自身因素。对 AI 成功的外部归因与较低的预期合作满意度有关。",
+      "tag": "研究人的人工智能工作",
+      "ranking_score": 9.5944,
+      "title_zh": "人机决策中的归因方式如何影响合作满意度？",
+      "summary_source": "https://api.crossref.org/works/10.1108%2Fmd-07-2024-1635",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "type": "journal-article",
+      "title": "Prevalence of Silent Atherosclerosis across Adult Life",
+      "doi": "10.1056/nejmoa2609059",
+      "url": "https://doi.org/10.1056/nejmoa2609059",
+      "journal": "New England Journal of Medicine",
+      "publisher": "Massachusetts Medical Society",
+      "published": "2026-08-29",
+      "authors": "Bundgaard et al.",
+      "citations": 27,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1056%2Fnejmoa2609059",
+      "publication_date_source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1056%2Fnejmoa2609059&resultType=core&format=json",
+      "slot": 3,
+      "freshness": "近期研究",
+      "reason": "本次跨领域候选中热度评分最高的未读研究：公开记录 27 次引用，约 6.53 次 / 月。",
+      "evidence": "检索时间：2026-12-31；来源：Crossref；引用数 27，距发表 124 天。评分依据公开题录、引用总数与发表时间。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。发表日期已按经来源核实的首次在线日期校正。",
+      "summary": "研究在丹麦和西班牙纳入16,808名18至70岁、无已知动脉粥样硬化性心血管病的成年人。基线影像检查发现，57.1%的参与者存在无症状动脉粥样硬化。18至29岁组中，男性和女性的检出比例分别为8.7%和6.7%。患病率随年龄上升，女性在中年阶段的上升更晚也更陡。",
+      "tag": "跨学科 / 引用热度",
+      "ranking_score": 9.6409,
+      "title_zh": "成年人不同年龄阶段的无症状动脉粥样硬化患病率",
+      "summary_source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1056%2Fnejmoa2609059&resultType=core&format=json",
+      "summary_method": "人工核对公开原文"
+    }
+  ],
+  "news": [
+    {
+      "company": "Qwen",
+      "kind": "产品发布",
+      "published": "2026-12-31",
+      "title": "Qwen Code · Release v0.35.1",
+      "summary": "在支持的命令行版本中，TypeScript 和 Python SDK 的流式 JSON 会话默认先请求权限，显式配置优先。后台服务还可以定时将加密备份写入阿里云 OSS，并为不同备份目标独立重试。",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.1",
+      "source_feed": "https://github.com/QwenLM/qwen-code/releases.atom",
+      "title_zh": "Qwen Code 0.35.1 更新 SDK 默认权限和备份功能",
+      "summary_source": "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.1",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "company": "Qwen",
+      "kind": "产品发布",
+      "published": "2026-12-30",
+      "title": "Qwen Code · Release v0.35.0",
+      "summary": "本地服务状态页支持按工作区查找和释放闲置运行时。托管智能体会话可立即发送一条或全部排队消息，打断当前输出。Web Shell 还会标出上下文压缩、模型切换和推理强度变化。",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.0",
+      "source_feed": "https://github.com/QwenLM/qwen-code/releases.atom",
+      "title_zh": "Qwen Code 0.35.0 增加运行时资源管理和消息即时发送",
+      "summary_source": "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.0",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "company": "OpenAI",
+      "kind": "合作 / 应用案例",
+      "published": "2026-12-14",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "summary": "OpenAI 介绍了 CodeRabbit 设计师 Isabella Wang 的开发流程。她用 Codex 提交了自己的首个生产环境改动，并制作了一段由字符组成的兔子动画。案例展示了设计师如何参与代码实现和上线。",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "source_feed": "https://openai.com/news/rss.xml",
+      "title_zh": "CodeRabbit 设计师用 Codex 将设计直接上线",
+      "summary_source": "https://openai.com/business/customer-stories/coderabbit-design-production-codex/",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "company": "OpenAI",
+      "kind": "合作 / 应用案例",
+      "published": "2026-12-14",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "summary": "Ollive AI 将合同条款转化为对话规则，借助 Decisions API 标记智能体可能违反规则的行为，并用 Codex 测试修复方案。OpenAI 在案例中介绍了团队排查隐私问题的过程。",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "source_feed": "https://openai.com/news/rss.xml",
+      "title_zh": "Ollive AI 用 Decisions API 检查智能体行为",
+      "summary_source": "https://openai.com/business/customer-stories/ollive-ai-decisions-api/",
+      "summary_method": "人工核对公开原文"
+    }
+  ],
+  "notices": [
+    "本期有 1 个来源暂时不可用，内容来自其余可用来源。"
+  ],
+  "sources": [
+    {
+      "source": "Human decision models",
+      "ok": true,
+      "items": 124
+    },
+    {
+      "source": "AI cognitive strategies",
+      "ok": true,
+      "items": 62
+    },
+    {
+      "source": "AI human judgement",
+      "ok": true,
+      "items": 82
+    },
+    {
+      "source": "AI personality correlations",
+      "ok": true,
+      "items": 80
+    },
+    {
+      "source": "LLM human modelling",
+      "ok": true,
+      "items": 75
+    },
+    {
+      "source": "LLM human memory",
+      "ok": true,
+      "items": 101
+    },
+    {
+      "source": "Human reasoning models",
+      "ok": true,
+      "items": 79
+    },
+    {
+      "source": "Human visual representations",
+      "ok": true,
+      "items": 118
+    },
+    {
+      "source": "LLM human concepts",
+      "ok": true,
+      "items": 109
+    },
+    {
+      "source": "Human sentence representations",
+      "ok": true,
+      "items": 101
+    },
+    {
+      "source": "Indexed LLM human research",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "source": "LLM social norms",
+      "ok": true,
+      "items": 72
+    },
+    {
+      "source": "Human concept formation",
+      "ok": true,
+      "items": 104
+    },
+    {
+      "source": "LLM social experiments",
+      "ok": true,
+      "items": 71
+    },
+    {
+      "source": "LLM belief modelling",
+      "ok": true,
+      "items": 97
+    },
+    {
+      "source": "LLM cognition",
+      "ok": true,
+      "items": 85
+    },
+    {
+      "source": "AI human behaviour",
+      "ok": true,
+      "items": 74
+    },
+    {
+      "source": "AI human cognition impact",
+      "ok": true,
+      "items": 80
+    },
+    {
+      "source": "AI human empathy",
+      "ok": true,
+      "items": 74
+    },
+    {
+      "source": "AI human decisions",
+      "ok": true,
+      "items": 121
+    },
+    {
+      "source": "LLM brain alignment",
+      "ok": true,
+      "items": 90
+    },
+    {
+      "source": "AI personality prediction",
+      "ok": true,
+      "items": 119
+    },
+    {
+      "source": "LLM social reaction prediction",
+      "ok": true,
+      "items": 76
+    },
+    {
+      "source": "Human interaction",
+      "ok": true,
+      "items": 69
+    },
+    {
+      "source": "Human representational alignment",
+      "ok": true,
+      "items": 73
+    },
+    {
+      "source": "Neural models of cognition",
+      "ok": true,
+      "items": 140
+    },
+    {
+      "source": "LLM personality inference",
+      "ok": true,
+      "items": 56
+    },
+    {
+      "source": "News OpenAI",
+      "ok": true,
+      "items": 38
+    },
+    {
+      "source": "News Google DeepMind",
+      "ok": true,
+      "items": 9
+    },
+    {
+      "source": "News NVIDIA",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "source": "News Microsoft Research",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "source": "News Qwen",
+      "ok": true,
+      "items": 3
+    },
+    {
+      "source": "Page https://www.anthropic.com/news",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "source": "Page https://deepseek.com/en/news/",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "source": "Cross-discipline recent citations",
+      "ok": true,
+      "items": 16
+    },
+    {
+      "source": "Indexed AI human research",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "source": "Page https://api-docs.deepseek.com/news/",
+      "ok": false,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "Cross-discipline annual citations",
+      "ok": true,
+      "items": 75
+    },
+    {
+      "source": "Verified full-text methods",
+      "ok": true,
+      "items": 2
+    }
+  ],
+  "candidate_count": 2002
+}
