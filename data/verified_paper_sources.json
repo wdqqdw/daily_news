@@ -1306,5 +1306,29 @@
     "checked_on": "2026-12-31",
     "discover": true,
     "notes": "Two vignette experiments and a field experiment investigated how marketing managers with business-to-business experience attribute success in human-AI decision-making. The study examines the psychology of human-AI collaboration. Participants evaluated service interactions with either a human or an AI representative. Managers tended to attribute AI success to external factors and human success to internal factors. External attribution of AI success was associated with lower anticipated satisfaction with AI collaboration."
+  },
+  "10.1002/dad2.70248": {
+    "doi": "10.1002/dad2.70248",
+    "title": "Human and large language model judgments of cognitive impairment from language: An explainable artificial intelligence approach",
+    "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1002%2Fdad2.70248&resultType=core&format=json",
+    "checked_on": "2027-01-01",
+    "discover": true,
+    "notes": "The study compared human judgments and large language models on transcripts of picture descriptions from patients with dementia and healthy controls. Young adults without dementia expertise and the models judged the source of the descriptions. Logistic regression on expert-guided linguistic features revealed that the models used a broader set of cues more closely aligned with diagnoses. Both groups missed some cases."
+  },
+  "10.2196/75347": {
+    "doi": "10.2196/75347",
+    "title": "Psychometric Evaluation of Large Language Model Embeddings for Personality Trait Prediction",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12262148/",
+    "checked_on": "2027-01-01",
+    "discover": true,
+    "notes": "The authors used Reddit posts from the PANDORA dataset to predict human personality traits. The final sample contained 935,102 posts with user-level Big Five labels. The authors linked the posts to the personality scores of human subjects in the dataset. They compared a bidirectional recurrent model trained on large language model embeddings with zero-shot prompts. The study reported an average improvement of 45 percent over zero-shot methods and a mean Cronbach alpha of 0.63."
+  },
+  "10.1038/s41598-025-95587-6": {
+    "doi": "10.1038/s41598-025-95587-6",
+    "title": "Influence of AI behavior on human moral decisions, agency, and responsibility",
+    "source": "https://www.nature.com/articles/s41598-025-95587-6",
+    "checked_on": "2027-01-01",
+    "discover": true,
+    "notes": "The researchers studied human decisions in a simulated moral dilemma task with military academy students and officers. Participants made choices with no AI advice or with advice from one of two artificial intelligence systems. The AI recommendations influenced choices in the morally difficult trials. The authors reported a stronger implicit sense of agency and lower explicit responsibility ratings during interaction with the two AI systems."
   }
 }

@@ -3438,5 +3438,31 @@
     "summary": "本地服务状态页支持按工作区查找和释放闲置运行时。托管智能体会话可立即发送一条或全部排队消息，打断当前输出。Web Shell 还会标出上下文压缩、模型切换和推理强度变化。",
     "summary_source": "https://github.com/QwenLM/qwen-code/releases/tag/v0.35.0",
     "kind": "产品发布"
+  },
+  "doi:10.1002/dad2.70248": {
+    "title_zh": "人和大语言模型如何从语言中识别认知损害？",
+    "summary": "研究让缺乏痴呆相关专业知识的年轻人和大语言模型判断图片描述文本来自痴呆患者还是健康对照者。研究者用逻辑回归分析判断依据，发现人类判断较不一致，所依赖的线索较少。模型使用的线索更丰富，也更贴近临床诊断。两者都存在漏判。",
+    "summary_source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.1002%2Fdad2.70248&resultType=core&format=json"
+  },
+  "doi:10.2196/75347": {
+    "title_zh": "用大语言模型的文本向量预测人格特质，心理测量表现如何？",
+    "summary": "研究利用 PANDORA 数据集中的935,102条 Reddit 帖子及对应的大五人格评分，比较基于文本向量训练的双向长短期记忆网络与零样本提示方法。作者报告，前者在五项人格特质上的预测表现平均提高45%，但平均 Cronbach α 为0.63，信度处于中等水平。",
+    "summary_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12262148/"
+  },
+  "doi:10.1038/s41598-025-95587-6": {
+    "title_zh": "AI 建议如何影响人的道德决策与责任感？",
+    "summary": "研究让军校学员和军官在模拟情境中面对道德两难，比较无 AI 建议和两种不同倾向的 AI 建议下的选择。AI 建议影响了参与者的决策。在与两种 AI 互动时，参与者的内隐能动感增强，但自评责任感下降。",
+    "summary_source": "https://www.nature.com/articles/s41598-025-95587-6"
+  },
+  "url:https://openai.com/business/customer-stories/mixi-codex": {
+    "title_zh": "MIXI 用 Codex 测试手机游戏并开发内部工具",
+    "summary": "OpenAI 介绍了 MIXI 各团队使用 Codex 的案例。除了手机游戏测试和工具开发，一名此前没有编程经验的员工还在约一周内完成了机器人与传感器的连接测试。",
+    "summary_source": "https://openai.com/business/customer-stories/mixi-codex/",
+    "kind": "合作 / 应用案例"
+  },
+  "doi:10.1093/nar/gkag469": {
+    "title_zh": "Galaxy 科研数据分析平台的 2026 年更新",
+    "summary": "论文介绍了开源科研平台 Galaxy 在数据管理和分析流程方面的改进。用户可以集中查看数据集、搜索工作流中的步骤、撤销编辑，并通过图形界面追踪流程执行情况。作者报告，主要公共服务器每月为约2万名用户处理约200万个分析任务。",
+    "summary_source": "https://doi.org/10.1093/nar/gkag469"
   }
 }
