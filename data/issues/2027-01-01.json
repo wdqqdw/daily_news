@@ -1,0 +1,291 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T09:39:53+08:00",
+  "label": "DAILY EDITION",
+  "papers": [
+    {
+      "type": "journal-article",
+      "title": "Psychometric Evaluation of Large Language Model Embeddings for Personality Trait Prediction",
+      "doi": "10.2196/75347",
+      "url": "https://doi.org/10.2196/75347",
+      "journal": "Journal of Medical Internet Research",
+      "publisher": "JMIR Publications Inc.",
+      "published": "2025-07-08",
+      "authors": "Maharjan et al.",
+      "citations": 33,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.2196%2F75347",
+      "slot": 1,
+      "freshness": "延伸阅读 · 较早发表 · 其他期刊补充",
+      "reason": "题录涉及语言模型与人的认知、行为或神经表征，适合追踪 LLM 对人的理解与建模。",
+      "evidence": "检索时间：2027-01-01；来源：Crossref；引用数 33，距发表 542 天。优先匹配期刊品牌与主题，再考虑新近程度和引用。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。",
+      "summary": "研究利用 PANDORA 数据集中的935,102条 Reddit 帖子及对应的大五人格评分，比较基于文本向量训练的双向长短期记忆网络与零样本提示方法。作者报告，前者在五项人格特质上的预测表现平均提高45%，但平均 Cronbach α 为0.63，信度处于中等水平。",
+      "tag": "认知与行为建模",
+      "ranking_score": 11.7268,
+      "title_zh": "用大语言模型的文本向量预测人格特质，心理测量表现如何？",
+      "summary_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12262148/",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "type": "journal-article",
+      "title": "Influence of AI behavior on human moral decisions, agency, and responsibility",
+      "doi": "10.1038/s41598-025-95587-6",
+      "url": "https://doi.org/10.1038/s41598-025-95587-6",
+      "journal": "Scientific Reports",
+      "publisher": "Springer Science and Business Media LLC",
+      "published": "2025-04-10",
+      "authors": "Salatino et al.",
+      "citations": 54,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1038%2Fs41598-025-95587-6",
+      "slot": 2,
+      "freshness": "延伸阅读 · 较早发表",
+      "reason": "使用人工智能研究人的认知、行为或脑机制，综合主题匹配、引用数与发表时间入选。",
+      "evidence": "检索时间：2027-01-01；来源：Crossref；引用数 54，距发表 631 天。评分依据公开题录、引用总数与发表时间。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。",
+      "summary": "研究让军校学员和军官在模拟情境中面对道德两难，比较无 AI 建议和两种不同倾向的 AI 建议下的选择。AI 建议影响了参与者的决策。在与两种 AI 互动时，参与者的内隐能动感增强，但自评责任感下降。",
+      "tag": "研究人的人工智能工作",
+      "ranking_score": 14.1121,
+      "title_zh": "AI 建议如何影响人的道德决策与责任感？",
+      "summary_source": "https://www.nature.com/articles/s41598-025-95587-6",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "type": "journal-article",
+      "title": "Galaxy for accessible, reproducible, and collaborative data analyses: 2026 update",
+      "doi": "10.1093/nar/gkag469",
+      "url": "https://doi.org/10.1093/nar/gkag469",
+      "journal": "Nucleic Acids Research",
+      "publisher": "Oxford University Press (OUP)",
+      "published": "2026-06-09",
+      "authors": "The Galaxy Community et al.",
+      "citations": 113,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1093%2Fnar%2Fgkag469",
+      "slot": 3,
+      "freshness": "延伸阅读 · 较早发表",
+      "reason": "本次跨领域候选中热度评分最高的未读研究：公开记录 113 次引用，约 16.46 次 / 月。",
+      "evidence": "检索时间：2027-01-01；来源：Crossref；引用数 113，距发表 206 天。评分依据公开题录、引用总数与发表时间。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。",
+      "summary": "论文介绍了开源科研平台 Galaxy 在数据管理和分析流程方面的改进。用户可以集中查看数据集、搜索工作流中的步骤、撤销编辑，并通过图形界面追踪流程执行情况。作者报告，主要公共服务器每月为约2万名用户处理约200万个分析任务。",
+      "tag": "跨学科 / 引用热度",
+      "ranking_score": 13.4745,
+      "title_zh": "Galaxy 科研数据分析平台的 2026 年更新",
+      "summary_source": "https://doi.org/10.1093/nar/gkag469",
+      "summary_method": "人工核对公开原文"
+    }
+  ],
+  "news": [
+    {
+      "company": "OpenAI",
+      "kind": "合作 / 应用案例",
+      "published": "2026-12-14",
+      "title": "How teams across MIXI build software with Codex",
+      "summary": "OpenAI 介绍了 MIXI 各团队使用 Codex 的案例。除了手机游戏测试和工具开发，一名此前没有编程经验的员工还在约一周内完成了机器人与传感器的连接测试。",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "source_feed": "https://openai.com/news/rss.xml",
+      "title_zh": "MIXI 用 Codex 测试手机游戏并开发内部工具",
+      "summary_source": "https://openai.com/business/customer-stories/mixi-codex/",
+      "summary_method": "人工核对公开原文"
+    }
+  ],
+  "notices": [
+    "本期有 1 个来源暂时不可用，内容来自其余可用来源。"
+  ],
+  "sources": [
+    {
+      "source": "AI cognitive strategies",
+      "ok": true,
+      "items": 60
+    },
+    {
+      "source": "Human decision models",
+      "ok": true,
+      "items": 123
+    },
+    {
+      "source": "AI human judgement",
+      "ok": true,
+      "items": 81
+    },
+    {
+      "source": "LLM human modelling",
+      "ok": true,
+      "items": 75
+    },
+    {
+      "source": "Human reasoning models",
+      "ok": true,
+      "items": 80
+    },
+    {
+      "source": "LLM human memory",
+      "ok": true,
+      "items": 99
+    },
+    {
+      "source": "AI personality correlations",
+      "ok": true,
+      "items": 79
+    },
+    {
+      "source": "Human visual representations",
+      "ok": true,
+      "items": 116
+    },
+    {
+      "source": "Human concept formation",
+      "ok": true,
+      "items": 103
+    },
+    {
+      "source": "Human sentence representations",
+      "ok": true,
+      "items": 99
+    },
+    {
+      "source": "LLM social norms",
+      "ok": true,
+      "items": 72
+    },
+    {
+      "source": "LLM human concepts",
+      "ok": true,
+      "items": 109
+    },
+    {
+      "source": "Indexed LLM human research",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "source": "LLM belief modelling",
+      "ok": true,
+      "items": 97
+    },
+    {
+      "source": "AI human empathy",
+      "ok": true,
+      "items": 73
+    },
+    {
+      "source": "AI human behaviour",
+      "ok": true,
+      "items": 73
+    },
+    {
+      "source": "Human interaction",
+      "ok": true,
+      "items": 68
+    },
+    {
+      "source": "AI human cognition impact",
+      "ok": true,
+      "items": 80
+    },
+    {
+      "source": "LLM cognition",
+      "ok": true,
+      "items": 86
+    },
+    {
+      "source": "AI human decisions",
+      "ok": true,
+      "items": 120
+    },
+    {
+      "source": "LLM brain alignment",
+      "ok": true,
+      "items": 90
+    },
+    {
+      "source": "LLM personality inference",
+      "ok": true,
+      "items": 54
+    },
+    {
+      "source": "LLM social reaction prediction",
+      "ok": true,
+      "items": 75
+    },
+    {
+      "source": "Human representational alignment",
+      "ok": true,
+      "items": 72
+    },
+    {
+      "source": "Neural models of cognition",
+      "ok": true,
+      "items": 139
+    },
+    {
+      "source": "LLM social experiments",
+      "ok": true,
+      "items": 71
+    },
+    {
+      "source": "AI personality prediction",
+      "ok": true,
+      "items": 119
+    },
+    {
+      "source": "News OpenAI",
+      "ok": true,
+      "items": 33
+    },
+    {
+      "source": "News Google DeepMind",
+      "ok": true,
+      "items": 7
+    },
+    {
+      "source": "News NVIDIA",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "source": "News Microsoft Research",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "source": "Cross-discipline annual citations",
+      "ok": true,
+      "items": 77
+    },
+    {
+      "source": "News Qwen",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "source": "Page https://www.anthropic.com/news",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "source": "Indexed AI human research",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "source": "Page https://deepseek.com/en/news/",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "source": "Page https://api-docs.deepseek.com/news/",
+      "ok": false,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "Cross-discipline recent citations",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "source": "Verified full-text methods",
+      "ok": true,
+      "items": 3
+    }
+  ],
+  "candidate_count": 1983
+}

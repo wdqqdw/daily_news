@@ -3787,6 +3787,42 @@
         "url:https://doi.org/10.1056/nejmoa2609059"
       ],
       "doi": "10.1056/nejmoa2609059"
+    },
+    {
+      "first_pushed": "2027-01-01",
+      "title": "Psychometric Evaluation of Large Language Model Embeddings for Personality Trait Prediction",
+      "url": "https://doi.org/10.2196/75347",
+      "keys": [
+        "doi:10.2196/75347",
+        "title:psychometricevaluationoflargelanguagemodelembeddingsforpersonalitytraitprediction",
+        "title:用大语言模型的文本向量预测人格特质心理测量表现如何",
+        "url:https://doi.org/10.2196/75347"
+      ],
+      "doi": "10.2196/75347"
+    },
+    {
+      "first_pushed": "2027-01-01",
+      "title": "Influence of AI behavior on human moral decisions, agency, and responsibility",
+      "url": "https://doi.org/10.1038/s41598-025-95587-6",
+      "keys": [
+        "doi:10.1038/s41598-025-95587-6",
+        "title:ai建议如何影响人的道德决策与责任感",
+        "title:influenceofaibehavioronhumanmoraldecisionsagencyandresponsibility",
+        "url:https://doi.org/10.1038/s41598-025-95587-6"
+      ],
+      "doi": "10.1038/s41598-025-95587-6"
+    },
+    {
+      "first_pushed": "2027-01-01",
+      "title": "Galaxy for accessible, reproducible, and collaborative data analyses: 2026 update",
+      "url": "https://doi.org/10.1093/nar/gkag469",
+      "keys": [
+        "doi:10.1093/nar/gkag469",
+        "title:galaxyforaccessiblereproducibleandcollaborativedataanalyses2026update",
+        "title:galaxy科研数据分析平台的2026年更新",
+        "url:https://doi.org/10.1093/nar/gkag469"
+      ],
+      "doi": "10.1093/nar/gkag469"
     }
   ],
   "news": [
@@ -8209,6 +8245,17 @@
         "title:olliveaikeepsagentsincheckwiththedecisionsapiandcodex",
         "title:olliveai用decisionsapi检查智能体行为",
         "url:https://openai.com/business/customer-stories/ollive-ai-decisions-api"
+      ],
+      "company": "OpenAI"
+    },
+    {
+      "first_pushed": "2027-01-01",
+      "title": "How teams across MIXI build software with Codex",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "keys": [
+        "title:howteamsacrossmixibuildsoftwarewithcodex",
+        "title:mixi用codex测试手机游戏并开发内部工具",
+        "url:https://openai.com/business/customer-stories/mixi-codex"
       ],
       "company": "OpenAI"
     }
