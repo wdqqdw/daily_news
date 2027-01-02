@@ -361,5 +361,12 @@
     ],
     "reason": "作者在摘要中明确说明本文回顾了291套软件工程评测基准，属于综述。",
     "source": "https://api.crossref.org/works/10.1145%2F3786771"
+  },
+  "10.1038/s41591-026-04438-y": {
+    "slots": [
+      3
+    ],
+    "reason": "Nature Medicine 将该文标注为 Perspective，文章讨论医学教育中使用人工智能的风险，未报告新的实证研究。",
+    "source": "https://www.nature.com/articles/s41591-026-04438-y"
   }
 }

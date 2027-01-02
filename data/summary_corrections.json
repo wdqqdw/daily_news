@@ -3464,5 +3464,31 @@
     "title_zh": "Galaxy 科研数据分析平台的 2026 年更新",
     "summary": "论文介绍了开源科研平台 Galaxy 在数据管理和分析流程方面的改进。用户可以集中查看数据集、搜索工作流中的步骤、撤销编辑，并通过图形界面追踪流程执行情况。作者报告，主要公共服务器每月为约2万名用户处理约200万个分析任务。",
     "summary_source": "https://doi.org/10.1093/nar/gkag469"
+  },
+  "doi:10.1007/s44163-026-01373-2": {
+    "title_zh": "如何让 AI 智能体在自主执行与人工监督之间取得平衡？",
+    "summary": "研究提出一种动态干预框架，监督智能体根据每一步决策的置信度，选择直接执行、事后审查或暂停并交由人工处理。在5000个合成企业任务中，框架的任务成功率为98.2%，有14.5%的决策步骤需要人工介入。",
+    "summary_source": "https://link.springer.com/article/10.1007/s44163-026-01373-2"
+  },
+  "doi:10.1080/13875868.2026.2730164": {
+    "title_zh": "大语言模型能否代替人类调查划分地理区域？",
+    "summary": "研究以美国俄亥俄州中部为例，比较人类调查结果与商业及开源大语言模型对区域归属的判断。模型大体能复现人们的集体判断，但往往把区域边界划得更宽。较新的商业模型给出的答案比人类更一致，加入人物设定对结果影响很小。",
+    "summary_source": "https://api.openalex.org/works/https://doi.org/10.1080/13875868.2026.2730164"
+  },
+  "doi:10.70478/psicothema.2025.37.21": {
+    "title_zh": "用 ChatGPT 模拟患者开展心理学临床训练",
+    "summary": "31名心理学专业大三学生使用 ChatGPT 模拟患者练习临床沟通。研究者对比训练前后的问卷，并结合开放式回答与焦点小组访谈。训练后，学生的负面情绪显著减少，对自身知识和技能的评价提高，沟通态度没有显著变化。",
+    "summary_source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.70478%2Fpsicothema.2025.37.21&format=json&resultType=core"
+  },
+  "doi:10.1038/s41591-026-04431-5": {
+    "title_zh": "通用大语言模型与专用临床 AI 工具的三项基准比较",
+    "summary": "研究比较了三款通用大语言模型与两款专用临床 AI 工具。测试包括500道医学知识题、500项 HealthBench 任务和100条去标识化的真实临床提问。12名美国临床医生对真实提问的回答进行盲评。三项评测中，通用模型均优于专用工具。",
+    "summary_source": "https://www.nature.com/articles/s41591-026-04431-5"
+  },
+  "url:https://github.com/QwenLM/qwen-code/releases/tag/v0.36.0": {
+    "title_zh": "Qwen Code v0.36.0 支持调节推理强度",
+    "summary": "新版本允许用户在托管会话中调整推理强度或开关思考功能。工作区繁忙时，界面会显示等待时间。Web Shell 重新加载运行环境后，已有会话也能应用新的权限、工具和审批设置。",
+    "summary_source": "https://github.com/QwenLM/qwen-code/releases/tag/v0.36.0",
+    "kind": "产品发布"
   }
 }

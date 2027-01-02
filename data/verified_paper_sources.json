@@ -1330,5 +1330,21 @@
     "checked_on": "2027-01-01",
     "discover": true,
     "notes": "The researchers studied human decisions in a simulated moral dilemma task with military academy students and officers. Participants made choices with no AI advice or with advice from one of two artificial intelligence systems. The AI recommendations influenced choices in the morally difficult trials. The authors reported a stronger implicit sense of agency and lower explicit responsibility ratings during interaction with the two AI systems."
+  },
+  "10.1080/13875868.2026.2730164": {
+    "doi": "10.1080/13875868.2026.2730164",
+    "title": "Can large language models replace human surveys in geospatial studies? A case of vague cognitive regions",
+    "source": "https://api.openalex.org/works/https://doi.org/10.1080/13875868.2026.2730164",
+    "checked_on": "2027-01-02",
+    "discover": true,
+    "notes": "The study compared human participants’ survey responses with the judgments of commercial and open-source large language models about which places belong to Central Ohio. The models approximated collective human judgments but tended to include areas beyond the boundaries indicated by the survey. Newer commercial models showed less variation than people. Persona prompts had little effect."
+  },
+  "10.70478/psicothema.2025.37.21": {
+    "doi": "10.70478/psicothema.2025.37.21",
+    "title": "ChatGPT Simulated Patient: Use in Clinical Training in Psychology",
+    "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.70478%2Fpsicothema.2025.37.21&format=json&resultType=core",
+    "checked_on": "2027-01-02",
+    "discover": true,
+    "notes": "The study involved 31 third-year psychology students who practiced with ChatGPT as a simulated patient. The researchers compared participants’ questionnaire responses before and after training and also collected qualitative feedback. Negative affect decreased and perceived knowledge and skills increased, while communication attitudes showed no significant change."
   }
 }
