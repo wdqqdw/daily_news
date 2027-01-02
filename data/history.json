@@ -3823,6 +3823,42 @@
         "url:https://doi.org/10.1093/nar/gkag469"
       ],
       "doi": "10.1093/nar/gkag469"
+    },
+    {
+      "first_pushed": "2027-01-02",
+      "title": "Can large language models replace human surveys in geospatial studies? A case of vague cognitive regions",
+      "url": "https://doi.org/10.1080/13875868.2026.2730164",
+      "keys": [
+        "doi:10.1080/13875868.2026.2730164",
+        "title:canlargelanguagemodelsreplacehumansurveysingeospatialstudiesacaseofvaguecognitiveregions",
+        "title:大语言模型能否代替人类调查划分地理区域",
+        "url:https://doi.org/10.1080/13875868.2026.2730164"
+      ],
+      "doi": "10.1080/13875868.2026.2730164"
+    },
+    {
+      "first_pushed": "2027-01-02",
+      "title": "ChatGPT Simulated Patient: Use in Clinical Training in Psychology",
+      "url": "https://doi.org/10.70478/psicothema.2025.37.21",
+      "keys": [
+        "doi:10.70478/psicothema.2025.37.21",
+        "title:chatgptsimulatedpatientuseinclinicaltraininginpsychology",
+        "title:用chatgpt模拟患者开展心理学临床训练",
+        "url:https://doi.org/10.70478/psicothema.2025.37.21"
+      ],
+      "doi": "10.70478/psicothema.2025.37.21"
+    },
+    {
+      "first_pushed": "2027-01-02",
+      "title": "General-purpose large language models outperform specialized clinical AI tools on medical benchmarks",
+      "url": "https://doi.org/10.1038/s41591-026-04431-5",
+      "keys": [
+        "doi:10.1038/s41591-026-04431-5",
+        "title:generalpurposelargelanguagemodelsoutperformspecializedclinicalaitoolsonmedicalbenchmarks",
+        "title:通用大语言模型与专用临床ai工具的三项基准比较",
+        "url:https://doi.org/10.1038/s41591-026-04431-5"
+      ],
+      "doi": "10.1038/s41591-026-04431-5"
     }
   ],
   "news": [
@@ -8258,6 +8294,17 @@
         "url:https://openai.com/business/customer-stories/mixi-codex"
       ],
       "company": "OpenAI"
+    },
+    {
+      "first_pushed": "2027-01-02",
+      "title": "Qwen Code · Release v0.36.0",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.36.0",
+      "keys": [
+        "title:qwencodereleasev0360",
+        "title:qwencodev0360支持调节推理强度",
+        "url:https://github.com/QwenLM/qwen-code/releases/tag/v0.36.0"
+      ],
+      "company": "Qwen"
     }
   ]
 }

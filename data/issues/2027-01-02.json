@@ -1,0 +1,291 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T09:38:16+08:00",
+  "label": "DAILY EDITION",
+  "papers": [
+    {
+      "type": "journal-article",
+      "title": "Can large language models replace human surveys in geospatial studies? A case of vague cognitive regions",
+      "doi": "10.1080/13875868.2026.2730164",
+      "url": "https://doi.org/10.1080/13875868.2026.2730164",
+      "journal": "Spatial Cognition & Computation",
+      "publisher": "Informa UK Limited",
+      "published": "2026-09-08",
+      "authors": "Lin et al.",
+      "citations": 0,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1080%2F13875868.2026.2730164",
+      "slot": 1,
+      "freshness": "近期研究 · 其他期刊补充",
+      "reason": "题录涉及语言模型与人的认知、行为或神经表征，适合追踪 LLM 对人的理解与建模。",
+      "evidence": "检索时间：2027-01-02；来源：Crossref；引用数 0，距发表 116 天。优先匹配期刊品牌与主题，再考虑新近程度和引用。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。",
+      "summary": "研究以美国俄亥俄州中部为例，比较人类调查结果与商业及开源大语言模型对区域归属的判断。模型大体能复现人们的集体判断，但往往把区域边界划得更宽。较新的商业模型给出的答案比人类更一致，加入人物设定对结果影响很小。",
+      "tag": "认知与行为建模",
+      "ranking_score": 3.5749,
+      "title_zh": "大语言模型能否代替人类调查划分地理区域？",
+      "summary_source": "https://api.openalex.org/works/https://doi.org/10.1080/13875868.2026.2730164",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "type": "journal-article",
+      "title": "ChatGPT Simulated Patient: Use in Clinical Training in Psychology",
+      "doi": "10.70478/psicothema.2025.37.21",
+      "url": "https://doi.org/10.70478/psicothema.2025.37.21",
+      "journal": "Psicothema",
+      "publisher": "Grupo Editorial Psicofundación",
+      "published": "2025-06-01",
+      "authors": "Sanz et al.",
+      "citations": 26,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.70478%2Fpsicothema.2025.37.21",
+      "slot": 2,
+      "freshness": "延伸阅读 · 较早发表",
+      "reason": "使用人工智能研究人的认知、行为或脑机制，综合主题匹配、引用数与发表时间入选。",
+      "evidence": "检索时间：2027-01-02；来源：Crossref；引用数 26，距发表 580 天。评分依据公开题录、引用总数与发表时间。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。",
+      "summary": "31名心理学专业大三学生使用 ChatGPT 模拟患者练习临床沟通。研究者对比训练前后的问卷，并结合开放式回答与焦点小组访谈。训练后，学生的负面情绪显著减少，对自身知识和技能的评价提高，沟通态度没有显著变化。",
+      "tag": "研究人的人工智能工作",
+      "ranking_score": 11.0071,
+      "title_zh": "用 ChatGPT 模拟患者开展心理学临床训练",
+      "summary_source": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A10.70478%2Fpsicothema.2025.37.21&format=json&resultType=core",
+      "summary_method": "人工核对公开原文"
+    },
+    {
+      "type": "journal-article",
+      "title": "General-purpose large language models outperform specialized clinical AI tools on medical benchmarks",
+      "doi": "10.1038/s41591-026-04431-5",
+      "url": "https://doi.org/10.1038/s41591-026-04431-5",
+      "journal": "Nature Medicine",
+      "publisher": "Springer Science and Business Media LLC",
+      "published": "2026-06-12",
+      "authors": "Vishwanath et al.",
+      "citations": 107,
+      "metadata_source": "Crossref",
+      "metadata_url": "https://api.crossref.org/works/10.1038%2Fs41591-026-04431-5",
+      "slot": 3,
+      "freshness": "延伸阅读 · 较早发表",
+      "reason": "本次跨领域候选中热度评分最高的未读研究：公开记录 107 次引用，约 15.74 次 / 月。",
+      "evidence": "检索时间：2027-01-02；来源：Crossref；引用数 107，距发表 204 天。评分依据公开题录、引用总数与发表时间。引用统计可能滞后且存在学科偏差。题录规则筛选未替代人工阅读全文，请以原文为准。",
+      "summary": "研究比较了三款通用大语言模型与两款专用临床 AI 工具。测试包括500道医学知识题、500项 HealthBench 任务和100条去标识化的真实临床提问。12名美国临床医生对真实提问的回答进行盲评。三项评测中，通用模型均优于专用工具。",
+      "tag": "跨学科 / 引用热度",
+      "ranking_score": 13.2957,
+      "title_zh": "通用大语言模型与专用临床 AI 工具的三项基准比较",
+      "summary_source": "https://www.nature.com/articles/s41591-026-04431-5",
+      "summary_method": "人工核对公开原文"
+    }
+  ],
+  "news": [
+    {
+      "company": "Qwen",
+      "kind": "产品发布",
+      "published": "2027-01-01",
+      "title": "Qwen Code · Release v0.36.0",
+      "summary": "新版本允许用户在托管会话中调整推理强度或开关思考功能。工作区繁忙时，界面会显示等待时间。Web Shell 重新加载运行环境后，已有会话也能应用新的权限、工具和审批设置。",
+      "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.36.0",
+      "source_feed": "https://github.com/QwenLM/qwen-code/releases.atom",
+      "title_zh": "Qwen Code v0.36.0 支持调节推理强度",
+      "summary_source": "https://github.com/QwenLM/qwen-code/releases/tag/v0.36.0",
+      "summary_method": "人工核对公开原文"
+    }
+  ],
+  "notices": [
+    "本期有 1 个来源暂时不可用，内容来自其余可用来源。"
+  ],
+  "sources": [
+    {
+      "source": "AI cognitive strategies",
+      "ok": true,
+      "items": 66
+    },
+    {
+      "source": "Human decision models",
+      "ok": true,
+      "items": 131
+    },
+    {
+      "source": "AI personality correlations",
+      "ok": true,
+      "items": 83
+    },
+    {
+      "source": "AI human judgement",
+      "ok": true,
+      "items": 82
+    },
+    {
+      "source": "Human reasoning models",
+      "ok": true,
+      "items": 82
+    },
+    {
+      "source": "LLM human modelling",
+      "ok": true,
+      "items": 78
+    },
+    {
+      "source": "LLM human memory",
+      "ok": true,
+      "items": 102
+    },
+    {
+      "source": "LLM human concepts",
+      "ok": true,
+      "items": 109
+    },
+    {
+      "source": "Human visual representations",
+      "ok": true,
+      "items": 124
+    },
+    {
+      "source": "Human concept formation",
+      "ok": true,
+      "items": 119
+    },
+    {
+      "source": "Human sentence representations",
+      "ok": true,
+      "items": 100
+    },
+    {
+      "source": "LLM social norms",
+      "ok": true,
+      "items": 71
+    },
+    {
+      "source": "LLM social experiments",
+      "ok": true,
+      "items": 72
+    },
+    {
+      "source": "AI human empathy",
+      "ok": true,
+      "items": 78
+    },
+    {
+      "source": "LLM cognition",
+      "ok": true,
+      "items": 88
+    },
+    {
+      "source": "LLM belief modelling",
+      "ok": true,
+      "items": 99
+    },
+    {
+      "source": "AI human behaviour",
+      "ok": true,
+      "items": 82
+    },
+    {
+      "source": "AI human cognition impact",
+      "ok": true,
+      "items": 85
+    },
+    {
+      "source": "Human interaction",
+      "ok": true,
+      "items": 79
+    },
+    {
+      "source": "AI human decisions",
+      "ok": true,
+      "items": 125
+    },
+    {
+      "source": "LLM brain alignment",
+      "ok": true,
+      "items": 93
+    },
+    {
+      "source": "Indexed LLM human research",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "source": "LLM social reaction prediction",
+      "ok": true,
+      "items": 77
+    },
+    {
+      "source": "LLM personality inference",
+      "ok": true,
+      "items": 57
+    },
+    {
+      "source": "Neural models of cognition",
+      "ok": true,
+      "items": 143
+    },
+    {
+      "source": "Human representational alignment",
+      "ok": true,
+      "items": 77
+    },
+    {
+      "source": "Cross-discipline recent citations",
+      "ok": true,
+      "items": 15
+    },
+    {
+      "source": "News OpenAI",
+      "ok": true,
+      "items": 31
+    },
+    {
+      "source": "News Google DeepMind",
+      "ok": true,
+      "items": 6
+    },
+    {
+      "source": "News NVIDIA",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "source": "News Microsoft Research",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "source": "News Qwen",
+      "ok": true,
+      "items": 3
+    },
+    {
+      "source": "Page https://www.anthropic.com/news",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "source": "Page https://deepseek.com/en/news/",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "source": "Cross-discipline annual citations",
+      "ok": true,
+      "items": 88
+    },
+    {
+      "source": "Indexed AI human research",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "source": "Page https://api-docs.deepseek.com/news/",
+      "ok": false,
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "source": "AI personality prediction",
+      "ok": true,
+      "items": 121
+    },
+    {
+      "source": "Verified full-text methods",
+      "ok": true,
+      "items": 3
+    }
+  ],
+  "candidate_count": 2099
+}
